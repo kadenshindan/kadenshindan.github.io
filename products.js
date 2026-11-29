@@ -760,7 +760,7 @@ const PRODUCTS = [
     "maker": "ダイソン",
     "model": "PencilVac Fluffycones SV50 FC",
     "name": "Dyson PencilVac Fluffycones",
-    "price": 74800,
+    "price": 61290,
     "size": [
       "s",
       "m"
@@ -1291,7 +1291,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/alljapan-online-shop/cabinet/kaden/08229209/imgrc0096194198.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmedicell51%2F4549980652961%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmedicell51%2F4549980652961%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20EH-NA0J&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%83%98%E3%82%A2%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC%20%E3%83%8A%E3%83%8E%E3%82%B1%E3%82%A2%20EH-NA0J&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/hair/products/EH-NA0J.html"
   },
   {
@@ -2493,7 +2493,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001881/4951272037170_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4951272037170%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4951272037170%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0HQNVT2T5?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%80%E3%82%A4%E3%83%8B%E3%83%81%20%E5%8A%A0%E6%B9%BF%E5%99%A8%20HD-RXT926&tag=tanosiikitaic-22",
     "officialUrl": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/"
   },
   {
@@ -2680,7 +2680,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "RZ-V100JM",
     "name": "圧力&スチームIH炊飯器 ふっくら御膳 RZ-V100JM 5.5合",
-    "price": 31460,
+    "price": 36058,
     "size": [
       "m",
       "l"
@@ -2701,7 +2701,7 @@ const PRODUCTS = [
       "日立の人気シリーズ"
     ],
     "img": "https://tshop.r10s.jp/ai-corporation/cabinet/compass1751975060.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000912135%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000912135%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farc-market-kaden%2F4549873213705%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Farc-market-kaden%2F4549873213705%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FC655FF7?tag=tanosiikitaic-22",
     "officialUrl": "https://kadenfan.hitachi.co.jp/kitchen/lineup/rzv100jm/"
   },
@@ -3859,7 +3859,7 @@ const PRODUCTS = [
     "maker": "SwitchBot",
     "model": "S10",
     "name": "SwitchBot S10",
-    "price": 119800,
+    "price": 58512,
     "size": [
       "m",
       "l"
@@ -4291,7 +4291,7 @@ const PRODUCTS = [
     "maker": "コロナ",
     "model": "DH-1225R",
     "name": "遠赤外線暖房機 コアヒート",
-    "price": 27800,
+    "price": 28000,
     "size": [
       "s"
     ],
@@ -4304,7 +4304,7 @@ const PRODUCTS = [
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_500/4906128560937_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4906128560937%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4906128560937%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-rainbow%2F4906128560937%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-rainbow%2F4906128560937%2F",
     "point": "シーズヒーターの遠赤外線でからだのしんまで温かい。省エネ機能も充実",
     "features": [
       "暖房出力1150W・温度調節11段階",
@@ -4534,7 +4534,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "RF-FB20",
     "name": "ふとん乾燥機 スマートドライ（パワフルモデル）",
-    "price": 15000,
+    "price": 14960,
     "size": [
       "s",
       "m"
@@ -4555,7 +4555,7 @@ const PRODUCTS = [
       "衣類・くつ乾燥はアタッチメントなしで"
     ],
     "img": "https://tshop.r10s.jp/telaffy/cabinet/2023/08/rf-fb20-wa.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftelaffy%2Frf-fb20-wa%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftelaffy%2Frf-fb20-wa%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flittle-trees%2Frffb20%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Flittle-trees%2Frffb20%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0CD3KPHLQ?tag=tanosiikitaic-22",
     "officialUrl": "https://www.zojirushi.co.jp/syohin/life/coverlet-dryer/rf-fb/"
   },
@@ -5188,7 +5188,7 @@ const PRODUCTS = [
     "maker": "東芝",
     "model": "ER-S6C",
     "name": "単機能電子レンジ 19L",
-    "price": 23778,
+    "price": 23600,
     "size": [
       "s",
       "m"
@@ -5209,7 +5209,7 @@ const PRODUCTS = [
       "幅46.9cm・約11kg"
     ],
     "img": "https://tshop.r10s.jp/winkstore/cabinet/278000/277612.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530146558%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530146558%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530146558%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530146558%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HQ1BH5KR?tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/microwaves/er-s6c"
   },
@@ -5248,7 +5248,7 @@ const PRODUCTS = [
     "maker": "東芝",
     "model": "ER-D100C",
     "name": "石窯ドーム 角皿式スチームオーブンレンジ 30L",
-    "price": 48420,
+    "price": 51100,
     "size": [
       "m",
       "l"
@@ -5261,7 +5261,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
-    "point": "30Lの大容量を4万円台で。家族の料理にも余裕",
+    "point": "30Lの大容量を5万円台で。家族の料理にも余裕",
     "features": [
       "30Lのワイド＆フラット庫内",
       "石窯ドームオーブン（上下ヒーター）最高250℃",
@@ -5269,7 +5269,7 @@ const PRODUCTS = [
       "2026年8月発売"
     ],
     "img": "https://tshop.r10s.jp/hows01/cabinet/img07/4904530145278.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000982415%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000982415%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530145278%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530145278%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FPR3N32S?tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/microwaves/er-d100c/function"
   },
