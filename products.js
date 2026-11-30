@@ -5512,5 +5512,35 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571526730888%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571526730888%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0BW9GT7YD?tag=tanosiikitaic-22",
     "officialUrl": "https://www.haier.com/jp/kitchen/jm-fh18j.shtml"
+  },
+  {
+    "cat": "ricecooker",
+    "maker": "東芝",
+    "model": "RC-10HA",
+    "name": "IHジャー炊飯器 5.5合",
+    "price": 13920,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 2,
+      "care": 2,
+      "eco": 3,
+      "compact": 1,
+      "multi": 2
+    },
+    "point": "1.5万円以下で買える5.5合のIH。備長炭ダイヤモンド釜と本かまどコース",
+    "features": [
+      "5.5合のIH炊飯器（消費電力1100W）",
+      "備長炭ダイヤモンド釜（外面に遠赤コート）",
+      "東芝おすすめの「本かまど」コース",
+      "凹凸の少ないフラット天面で拭きやすい（2026年11月発売）"
+    ],
+    "img": "https://tshop.r10s.jp/tokka-com/cabinet/10172/4904530148033.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4904530148033%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4904530148033%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20RC-10HA&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.toshiba-lifestyle.com/jp/rice-cookers/rc-10ha/spec/"
   }
 ];
