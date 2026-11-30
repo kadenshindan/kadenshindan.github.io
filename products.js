@@ -308,7 +308,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "EE-DG50",
     "name": "スチーム式加湿器 4.0L",
-    "price": 21280,
+    "price": 21285,
     "size": [
       "s",
       "m"
@@ -322,7 +322,7 @@ const PRODUCTS = [
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/fansfactory/cabinet/images258/4974305232533_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiga-web%2F68013%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiga-web%2F68013%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetprice%2Fx420tp%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetprice%2Fx420tp%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HGF5B9D8?tag=tanosiikitaic-22",
     "point": "フィルターレスで手入れが圧倒的にラク。リビング向けの4.0L",
     "features": [
@@ -2441,7 +2441,7 @@ const PRODUCTS = [
     "maker": "ダイニチ",
     "model": "HD-LX1026",
     "name": "ハイブリッド式加湿器 LX TYPE",
-    "price": 42509,
+    "price": 39797,
     "size": [
       "l"
     ],
@@ -2461,7 +2461,7 @@ const PRODUCTS = [
       "加湿器シェア上位ダイニチの上位機"
     ],
     "img": "https://tshop.r10s.jp/cuticle/cabinet/kaden/x-0/x-43/4951272037248_0.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcuticle%2F4951272037248%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fcuticle%2F4951272037248%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4951272037248%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4951272037248%2F",
     "officialUrl": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
     "amazon": "https://www.amazon.co.jp/dp/B0HGPY13PT?tag=tanosiikitaic-22"
   },
@@ -3538,7 +3538,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "FE-KF07D",
     "name": "ヒーターレス気化式加湿機",
-    "price": 27848,
+    "price": 27480,
     "size": [
       "m",
       "l"
@@ -3560,7 +3560,7 @@ const PRODUCTS = [
       "外形寸法 37.5×37.5×18cm・約4.7kg"
     ],
     "img": "https://tshop.r10s.jp/ecjoy/cabinet/image1439/22249226.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22249226%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22249226%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasanios%2Fpanasonic-fe-kf07d-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasanios%2Fpanasonic-fe-kf07d-w%2F",
     "amazon": "https://www.amazon.co.jp/dp/B08R1X3PFP?tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/kashitsu/products/FE-KF07D.html"
   },
