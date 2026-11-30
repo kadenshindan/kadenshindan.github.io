@@ -1028,7 +1028,7 @@ const PRODUCTS = [
     "maker": "タイガー",
     "model": "JBH-G102",
     "name": "マイコン炊飯器〈炊きたて〉5.5合",
-    "price": 9000,
+    "price": 9689,
     "size": [
       "m",
       "l"
@@ -1042,7 +1042,7 @@ const PRODUCTS = [
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_158/4904710429082_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4904710429082%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4904710429082%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4904710429082%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4904710429082%2F",
     "point": "9千円台で買える定番マイコン機",
     "features": [
       "9千円台の手頃な価格",
@@ -1783,7 +1783,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "CV-SH150",
     "name": "ハイブリッド式除湿機 プラズマクラスター",
-    "price": 53480,
+    "price": 69800,
     "size": [
       "m",
       "l"
@@ -3802,7 +3802,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "ポケットドルツ",
     "name": "音波式電動歯ブラシ ポケットドルツ",
-    "price": 2585,
+    "price": 2584,
     "size": [
       "s"
     ],
@@ -3821,7 +3821,7 @@ const PRODUCTS = [
       "3千円前後の手軽さ"
     ],
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_167/4549980052068_ll.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3461890012%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3461890012%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4549980052068%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4549980052068%2F",
     "amazon": "https://www.amazon.co.jp/dp/B07BMR45R8?tag=tanosiikitaic-22"
   },
   {
@@ -5278,7 +5278,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "MRO-S7E",
     "name": "ヘルシーシェフ 過熱水蒸気オーブンレンジ 27L",
-    "price": 45690,
+    "price": 45936,
     "size": [
       "m",
       "l"
@@ -5299,7 +5299,7 @@ const PRODUCTS = [
       "外して丸洗いできるテーブルプレート"
     ],
     "img": "https://tshop.r10s.jp/e-cutestyle/cabinet/img058/p000000991642_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000991642%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000991642%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22249208%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fecjoy%2F22249208%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HJT8WYW5?tag=tanosiikitaic-22",
     "officialUrl": "https://kadenfan.hitachi.co.jp/range/lineup/mro-s7e/feature.html"
   },
