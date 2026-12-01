@@ -818,9 +818,9 @@ const PRODUCTS = [
   {
     "cat": "robot",
     "maker": "シャオミ",
-    "model": "X20 Max",
-    "name": "ロボット掃除機 X20 Max",
-    "price": 49900,
+    "model": "H50 Pro",
+    "name": "ロボット掃除機 H50 Pro",
+    "price": 59800,
     "size": [
       "m",
       "l"
@@ -833,24 +833,24 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
-    "img": "https://tshop.r10s.jp/ruterm/cabinet/imgrc0120104606.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fruterm%2F6941812746271-1%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fruterm%2F6941812746271-1%2F",
-    "point": "4万円台で全部入りのコスパ王",
+    "img": "https://tshop.r10s.jp/xiaomiofficial/cabinet/14067582/14281728/14281739/roll-1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fxiaomiofficial%2Fm69967%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fxiaomiofficial%2Fm69967%2F",
+    "point": "全自動ステーション付きで6万円を切る新モデル",
     "features": [
-      "優れた障害物回避センサー",
-      "吸引＋水拭きの2in1",
-      "全自動ドック付きでこの価格",
-      "コスパ最重視ならこれ"
+      "吸引力15,000Pa・129°広角レーザーで障害物を回避",
+      "自動ゴミ収集＋モップ自動洗浄・乾燥のオールインワンステーション",
+      "伸びるサイドブラシとモップで壁際・コーナーまで",
+      "カーペットを検知してモップを自動で持ち上げ"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0DG2F2JPH?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.mi.com/jp/support/faq/details/KA-675997/"
+    "amazon": "https://www.amazon.co.jp/dp/B0HMHQ5P53?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.mi.com/jp/product/xiaomi-robot-vacuum-h50-pro/"
   },
   {
     "cat": "robot",
     "maker": "アイロボット",
-    "model": "Roomba 205 DustCompactor Combo",
-    "name": "ルンバ 205 DustCompactor Combo",
-    "price": 59743,
+    "model": "Roomba Mini",
+    "name": "ルンバ Mini（AutoEmpty 充電ステーション付き）",
+    "price": 43780,
     "size": [
       "s",
       "m"
@@ -863,17 +863,17 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 3
     },
-    "img": "https://tshop.r10s.jp/irobotstore/cabinet/03016688/20260719_marathon/260719_205c_tm_v2.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firobotstore%2Fl12%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Firobotstore%2Fl12%2F",
-    "point": "小型部門1位、ゴミ圧縮でドック不要",
+    "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_540/0885155053053_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0885155053053%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0885155053053%2F",
+    "point": "最小ルンバに、ゴミを自動で捨てる充電ステーション付き",
     "features": [
-      "本体内でゴミを圧縮、ドック不要",
-      "省スペースで一人暮らしにも",
-      "吸引＋水拭き対応",
-      "信頼のルンバブランド"
+      "ルンバ史上最小の本体 24.5×24.5×高さ9.2cm・約2kg",
+      "AutoEmpty充電ステーションが最大3か月分のゴミを紙パックへ自動排出",
+      "ClearView LiDARでマッピング・障害物回避",
+      "吸引＋使い捨て床拭きシートで水拭き（市販シートも可）"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0F1FB6PSQ?tag=tanosiikitaic-22",
-    "officialUrl": "https://store.irobot-jp.com/item/L121260.html"
+    "amazon": "https://www.amazon.co.jp/dp/B0GN2FQYQR?tag=tanosiikitaic-22",
+    "officialUrl": "https://store.irobot-jp.com/item/F155260.html"
   },
   {
     "cat": "robot",
