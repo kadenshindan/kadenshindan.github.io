@@ -1465,7 +1465,7 @@ const PRODUCTS = [
     },
     "img": "https://tshop.r10s.jp/onhome/cabinet/08607899/imgrc0078474330.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobinavi%2F8710103995470%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobinavi%2F8710103995470%2F",
-    "point": "8千円以下で買える音波式エントリー",
+    "point": "1万円以下で買える音波式エントリー",
     "features": [
       "音波式をこの価格で",
       "USB充電対応で旅行にも",
