@@ -2441,7 +2441,7 @@ const PRODUCTS = [
     "maker": "ダイニチ",
     "model": "HD-LX1026",
     "name": "ハイブリッド式加湿器 LX TYPE",
-    "price": 39797,
+    "price": 52360,
     "size": [
       "l"
     ],
@@ -3569,7 +3569,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "KI-UX100",
     "name": "プレミアム加湿空気清浄機 KI-UX100",
-    "price": 75778,
+    "price": 97200,
     "size": [
       "l"
     ],
@@ -5218,7 +5218,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "MRO-F6E",
     "name": "オーブンレンジ 27L",
-    "price": 40142,
+    "price": 39689,
     "size": [
       "m",
       "l"
