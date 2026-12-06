@@ -21,6 +21,14 @@ if (GA_ID) {
     return (t || "").replace(/\s*／\s*/g, " ").replace(/\s+/g, " ").trim();
   }
   function productNameFor(a) {
+    // 商品カードの「消耗品」行（2026-12-07）。保存済みの集計で見分けられるよう「消耗品 品名（本体の型番）」にする。
+    const acc = a.closest(".acc");
+    if (acc) {
+      const part = (acc.firstChild && acc.firstChild.textContent || "").replace("消耗品：", "").split("。")[0];
+      const it = acc.closest(".item");
+      const mk = it && it.querySelector(".mk");
+      return clean("消耗品 " + part + (mk ? "（" + clean(mk.textContent) + "）" : ""));
+    }
     // 記事ページの商品カード（.item 内の .mk = メーカー ／ 型番）
     const item = a.closest(".item");
     if (item) {
