@@ -68,7 +68,7 @@ if (GA_ID) {
         product_name: product_name,
         page_path: location.pathname,
         link_url: href,
-        link_kind: a.id === "winRakutenSearch" ? "rakuten_search" : "item"
+        link_kind: a.id === "winRakutenSearch" ? "rakuten_search" : (a.classList.contains("acc-link") ? "accessory" : "item")
       });
     } catch (err) {}
   }, true);
