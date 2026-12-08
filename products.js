@@ -684,9 +684,9 @@ const PRODUCTS = [
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9174/4549873218595.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4549873218595%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4549873218595%2F",
-    "point": "0.8kgの超軽量で毎日の掃除が苦にならない",
+    "point": "スティック時1.1kg（本体のみ0.8kg）の軽さで毎日の掃除が苦にならない",
     "features": [
-      "業界トップクラスの軽さ0.8kg",
+      "スティック時1.1kg・ハンディ時0.8kg",
       "高い所や隙間もラクに届く",
       "自走式ヘッドで軽い操作感",
       "日本メーカーの安心感"
@@ -718,7 +718,7 @@ const PRODUCTS = [
     "features": [
       "ドックに戻すだけで自動ゴミ収集",
       "iQセンサーで吸引力を自動調整",
-      "カーボンファイバーで軽くて丈夫",
+      "本体約1.7kg",
       "ハンディとしても使える2WAY"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0F8HDTNLT?tag=tanosiikitaic-22",
