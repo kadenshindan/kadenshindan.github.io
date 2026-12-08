@@ -4438,7 +4438,7 @@ const PRODUCTS = [
     "img": "https://tshop.r10s.jp/etre/cabinet/itemimage43/1304694.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fetre%2F1304694%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fetre%2F1304694%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HPSMTP4Y?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/home-appliances/dryer/futon-dryer/drier-bed-twin-w1"
+    "officialUrl": "https://www.irisohyama.co.jp/kararie/futon/fk-w3-product/"
   },
   {
     "cat": "futon",
