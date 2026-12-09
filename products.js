@@ -2728,7 +2728,7 @@ const PRODUCTS = [
       "真空ひたしでお米の芯まで吸水",
       "真空保温に対応",
       "銅かまど丸釜の高火力",
-      "2026年6月発売の現行モデル"
+      "幅24.4cm・本体約4.5kgの5.5合炊き"
     ],
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9216/4904530136238.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fn-chacha%2F4904530136238%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fn-chacha%2F4904530136238%2F",
