@@ -2022,7 +2022,7 @@ const PRODUCTS = [
     "maker": "SwitchBot",
     "model": "K11+",
     "name": "ロボット掃除機 K11+",
-    "price": 35840,
+    "price": 38280,
     "size": [
       "s"
     ],
@@ -2042,7 +2042,7 @@ const PRODUCTS = [
       "ゴミ収集ドック付きで一人暮らしのワンルームに最適"
     ],
     "img": "https://tshop.r10s.jp/biccamera/cabinet/product/13219/00000014193275_a01.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0810150544824-21-21986-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0810150544824-21-21986-n%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F1386019013%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F1386019013%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0F8VWZ2J6?tag=tanosiikitaic-22",
     "officialUrl": "https://www.switchbot.jp/products/switchbot-robot-vacuum-cleaner-k11"
   },
