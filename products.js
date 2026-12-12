@@ -148,7 +148,7 @@ const PRODUCTS = [
       "DCモーターで省エネ",
       "本格派の定番ブランド"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B09M8XMR1V?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%AB%E3%83%8D%E3%83%BC%E3%83%89%20%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%20633DC&tag=tanosiikitaic-22",
     "officialUrl": "https://vornado.jp/store/products_item/633DC-JP"
   },
   {
@@ -340,7 +340,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "EE-DG35",
     "name": "スチーム式加湿器 3.0L",
-    "price": 22380,
+    "price": 18700,
     "size": [
       "s"
     ],
@@ -820,7 +820,7 @@ const PRODUCTS = [
     "maker": "シャオミ",
     "model": "H50 Pro",
     "name": "ロボット掃除機 H50 Pro",
-    "price": 59800,
+    "price": 69800,
     "size": [
       "m",
       "l"
@@ -1050,7 +1050,7 @@ const PRODUCTS = [
       "遠赤黒厚釜採用",
       "コスパ最優先ならこれ"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0DQ7D52LK?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20%E7%82%8A%E9%A3%AF%E5%99%A8%20JBH-G102&tag=tanosiikitaic-22",
     "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/rice-cooker/jbh-g2/"
   },
   {
@@ -1088,7 +1088,7 @@ const PRODUCTS = [
     "maker": "ティファール",
     "model": "ジャスティン ロック 1.2L",
     "name": "ジャスティン ロック 1.2L",
-    "price": 4268,
+    "price": 4199,
     "size": [
       "m",
       "l"
@@ -1102,7 +1102,7 @@ const PRODUCTS = [
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9125/3045387293079.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkdirect%2Ftfal-293079%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkdirect%2Ftfal-293079%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsommelier%2Ft-fal-350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fsommelier%2Ft-fal-350%2F",
     "point": "売れ筋1位、カップ1杯約1分で沸く",
     "features": [
       "カップ1杯分が約1分で沸騰",
@@ -1360,7 +1360,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "EH-NE7N",
     "name": "イオニティ 大風量ドライヤー",
-    "price": 7850,
+    "price": 7480,
     "size": [
       "s",
       "m",
@@ -1375,7 +1375,7 @@ const PRODUCTS = [
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/hmy-select/cabinet/steamer/2025q3/eh-ne7n_001.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4550719001479%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4550719001479%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719001479%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719001479%2F",
     "point": "1万円以下で大風量1.6m³/分",
     "features": [
       "風量1.6m³/分の速乾クラス",
@@ -2161,7 +2161,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/kazamidori/cabinet/products26/4560330113772.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F14949004%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F14949004%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0CWKD99QV?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0GZZKM8GQ?tag=tanosiikitaic-22",
     "officialUrl": "https://www.balmuda.com/jp/pot/spec"
   },
   {
@@ -2463,7 +2463,7 @@ const PRODUCTS = [
     "img": "https://tshop.r10s.jp/cuticle/cabinet/kaden/x-0/x-43/4951272037248_0.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4951272037248%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4951272037248%2F",
     "officialUrl": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
-    "amazon": "https://www.amazon.co.jp/dp/B0HGPY13PT?tag=tanosiikitaic-22"
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%80%E3%82%A4%E3%83%8B%E3%83%81%20%E5%8A%A0%E6%B9%BF%E5%99%A8%20HD-LX1026&tag=tanosiikitaic-22"
   },
   {
     "cat": "humidifier",
@@ -2680,7 +2680,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "RZ-V100JM",
     "name": "圧力&スチームIH炊飯器 ふっくら御膳 RZ-V100JM 5.5合",
-    "price": 36058,
+    "price": 35470,
     "size": [
       "m",
       "l"
@@ -2701,7 +2701,7 @@ const PRODUCTS = [
       "日立の人気シリーズ"
     ],
     "img": "https://tshop.r10s.jp/ai-corporation/cabinet/compass1751975060.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farc-market-kaden%2F4549873213705%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Farc-market-kaden%2F4549873213705%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000912134%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000912134%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FC655FF7?tag=tanosiikitaic-22",
     "officialUrl": "https://kadenfan.hitachi.co.jp/kitchen/lineup/rzv100jm/"
   },
@@ -3128,7 +3128,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "MC-SB54K",
     "name": "コードレススティック からまないブラシ",
-    "price": 31980,
+    "price": 32020,
     "size": [
       "s",
       "m"
@@ -3149,7 +3149,7 @@ const PRODUCTS = [
       "お手入れの手間を減らしたい人に"
     ],
     "img": "https://tshop.r10s.jp/yamada-denki/cabinet/a07000384/1384973010.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjtus%2F860977%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjtus%2F860977%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000881504%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000881504%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0DBH8HWN5?tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/soji/products/MC-SB54K.html"
   },
@@ -3158,7 +3158,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "PKV-BK3K",
     "name": "かるパック スティック",
-    "price": 27680,
+    "price": 29778,
     "size": [
       "m",
       "l"
@@ -3179,7 +3179,7 @@ const PRODUCTS = [
       "ゴミ捨てが苦手な人の最適解"
     ],
     "img": "https://tshop.r10s.jp/a-price/cabinet/orj/30/0-4549873161426.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549873161426%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549873161426%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fpkv-bk3k-v%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fpkv-bk3k-v%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0BQXCZX1D?tag=tanosiikitaic-22",
     "officialUrl": "https://kadenfan.hitachi.co.jp/clean/lineup/pkv-bk3k/"
   },
@@ -3423,7 +3423,7 @@ const PRODUCTS = [
     "maker": "フィリップス",
     "model": "ソニッケアー 2100",
     "name": "ソニッケアー 2100シリーズ",
-    "price": 6380,
+    "price": 5853,
     "size": [
       "s"
     ],
@@ -3435,7 +3435,7 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 1
     },
-    "point": "6千円台でソニッケアーデビュー",
+    "point": "6千円以下でソニッケアーデビュー",
     "features": [
       "音波水流をこの価格で",
       "シンプルな1モード設計",
@@ -3443,7 +3443,7 @@ const PRODUCTS = [
       "替えブラシも入手しやすい"
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001746/8720689050845_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689050845%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689050845%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F8720689050845-23-5907-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F8720689050845-23-5907-n%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%82%BD%E3%83%8B%E3%83%83%E3%82%B1%E3%82%A2%E3%83%BC%202100%20%E9%9B%BB%E5%8B%95%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7%20%E6%9C%AC%E4%BD%93&tag=tanosiikitaic-22"
   },
   {
@@ -3598,7 +3598,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "EC-AR11-B",
     "name": "SHARP RACTIVE Air EC-AR11",
-    "price": 29980,
+    "price": 30420,
     "size": [
       "s",
       "m"
@@ -3619,7 +3619,7 @@ const PRODUCTS = [
       "からみにく〜いブラシで髪の毛のお手入れが簡単"
     ],
     "img": "https://tshop.r10s.jp/winkstore/cabinet/269000/268918.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4550556174084%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4550556174084%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvalue-shopping%2F4550556174084%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fvalue-shopping%2F4550556174084%2F",
     "officialUrl": "https://jp.sharp/souji/products/ecar11/spec/",
     "amazon": "https://www.amazon.co.jp/dp/B0HM2KMRL2?tag=tanosiikitaic-22"
   },
@@ -3859,7 +3859,7 @@ const PRODUCTS = [
     "maker": "SwitchBot",
     "model": "S10",
     "name": "SwitchBot S10",
-    "price": 58512,
+    "price": 80850,
     "size": [
       "m",
       "l"
@@ -3880,8 +3880,8 @@ const PRODUCTS = [
       "本体の高さは約11.5cm（家具下の隙間は事前に確認を）"
     ],
     "img": "https://tshop.r10s.jp/switchbot/cabinet/09377790/s10/ebc/imgrc0092497597.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Febest%2F0810150540697%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Febest%2F0810150540697%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0D5GKG1V6?tag=tanosiikitaic-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-007%2F60964%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Flifestyle-007%2F60964%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0CQK6R9HJ?tag=tanosiikitaic-22",
     "officialUrl": "https://www.switchbot.jp/products/switchbot-robot-vacuum-cleaner-s10"
   },
   {
@@ -4799,7 +4799,7 @@ const PRODUCTS = [
     "maker": "アイリスオーヤマ",
     "model": "IJC-M120",
     "name": "衣類乾燥除湿機 コンプレッサー式 12L",
-    "price": 28798,
+    "price": 28800,
     "size": [
       "m",
       "l"
@@ -4820,7 +4820,7 @@ const PRODUCTS = [
       "消費電力265W（50Hz）"
     ],
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/434/4967576534239.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4967576534239%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4967576534239%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgimmick%2F4967576534239%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fgimmick%2F4967576534239%2F",
     "amazon": "https://www.amazon.co.jp/dp/B096TX3P28?tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/manual/pdf/518135.pdf"
   },
