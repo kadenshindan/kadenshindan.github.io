@@ -488,9 +488,9 @@ const PRODUCTS = [
   {
     "cat": "dehumidifier",
     "maker": "コロナ",
-    "model": "CD-WH1825",
-    "name": "衣類乾燥除湿機 18L ホワイト",
-    "price": 48158,
+    "model": "CD-WH1826",
+    "name": "衣類乾燥除湿機 18L クリスタルホワイト",
+    "price": 56036,
     "size": [
       "m",
       "l"
@@ -503,15 +503,15 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
-    "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000029/4906128540731_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128540731%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128540731%2F",
+    "img": "https://tshop.r10s.jp/jism/cabinet/0066/4906128578536.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4906128578536-22-4625-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4906128578536-22-4625-n%2F",
     "point": "大能力＋ヒーター温風乾燥のハイエンド機",
     "features": [
       "18L/日(60Hz)の大能力コンプレッサー式",
       "広範囲スイング送風",
       "梅雨の大量部屋干しに強い"
     ],
-    "officialUrl": "https://www.corona.co.jp/aircon/dehumidifier2/past/wh/lineup.html",
+    "officialUrl": "https://www.corona.co.jp/aircon/dehumidifier2/wh/lineup.html",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AD%E3%83%8A%20%E9%99%A4%E6%B9%BF%E6%A9%9F&tag=tanosiikitaic-22"
   },
   {
@@ -996,9 +996,9 @@ const PRODUCTS = [
   {
     "cat": "ricecooker",
     "maker": "パナソニック",
-    "model": "SR-M10E4",
-    "name": "おどり炊き 圧力IH炊飯器 5.5合",
-    "price": 28600,
+    "model": "SR-N510E",
+    "name": "おどり炊き 可変圧力IH炊飯器 5.5合",
+    "price": 43959,
     "size": [
       "s",
       "m"
@@ -1015,13 +1015,13 @@ const PRODUCTS = [
     "features": [
       "圧力IH「おどり炊き」でふっくら食感",
       "2〜3人分にちょうどいい5.5合サイズ",
-      "早炊きモードが優秀",
+      "ダイヤモンド竈釜（釜厚2.2mm）",
       "可変圧力IH・炊飯容量0.5〜5.5合"
     ],
-    "img": "https://tshop.r10s.jp/seishinjapan/cabinet/k0001636884.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseishinjapan%2F4549980803288%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fseishinjapan%2F4549980803288%2F",
-    "officialUrl": "https://panasonic.jp/suihan/products/SR-M10E4/spec.html",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E7%82%8A%E9%A3%AF%E5%99%A8&tag=tanosiikitaic-22"
+    "img": "https://tshop.r10s.jp/ec-current/cabinet/9236_01/4550719160626_01.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4550719160626%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4550719160626%2F",
+    "officialUrl": "https://panasonic.jp/suihan/products/SR-N510E/spec.html",
+    "amazon": "https://www.amazon.co.jp/dp/B0GX3FRHR3?tag=tanosiikitaic-22"
   },
   {
     "cat": "ricecooker",
