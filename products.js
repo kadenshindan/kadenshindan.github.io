@@ -124,9 +124,9 @@ const PRODUCTS = [
   {
     "cat": "circulator",
     "maker": "ボルネード",
-    "model": "633DC-JP",
-    "name": "DCサーキュレーター",
-    "price": 20580,
+    "model": "633-JP",
+    "name": "サーキュレーター 30畳 ブラック",
+    "price": 12480,
     "size": [
       "m",
       "l"
@@ -135,21 +135,21 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 3,
       "care": 1,
-      "eco": 3,
+      "eco": 1,
       "compact": 1,
       "multi": 2
     },
-    "img": "https://tshop.r10s.jp/irodorikukan/cabinet/other19/21010526.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firodorikukan%2F21010526%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Firodorikukan%2F21010526%2F",
+    "img": "https://tshop.r10s.jp/a-price/cabinet/pics/903/0043765010501.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F0043765010501%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F0043765010501%2F",
     "point": "竜巻状の直進気流で大空間もしっかり循環",
     "features": [
-      "独自の竜巻気流で到達距離が長い",
-      "広いリビングや吹き抜けに強い",
-      "DCモーターで省エネ",
-      "本格派の定番ブランド"
+      "竜巻状の風で部屋全体の空気を循環",
+      "〜30畳対応で広いリビングや吹き抜けに",
+      "風量3段階・角度は上下90°で調節",
+      "カバーとプロペラは外して丸洗いできる"
     ],
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%AB%E3%83%8D%E3%83%BC%E3%83%89%20%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%20633DC&tag=tanosiikitaic-22",
-    "officialUrl": "https://vornado.jp/store/products_item/633DC-JP"
+    "amazon": "https://www.amazon.co.jp/dp/B01DNUDYSI?tag=tanosiikitaic-22",
+    "officialUrl": "https://vornado.jp/store/products_item/633-JP"
   },
   {
     "cat": "fan",
@@ -1781,9 +1781,9 @@ const PRODUCTS = [
   {
     "cat": "dehumidifier",
     "maker": "シャープ",
-    "model": "CV-SH150",
+    "model": "CV-UH160",
     "name": "ハイブリッド式除湿機 プラズマクラスター",
-    "price": 69800,
+    "price": 66000,
     "size": [
       "m",
       "l"
@@ -1799,14 +1799,14 @@ const PRODUCTS = [
     "point": "夏も冬も使える年中速乾タイプ",
     "features": [
       "ハイブリッド式で季節を問わず速乾",
+      "除湿は最大16L/日（60Hz）、衣類乾燥は約54分（2kg・梅雨時）",
       "プラズマクラスターで生乾き臭対策",
-      "大能力でファミリーの部屋干しに",
       "移動しやすいキャスター付き"
     ],
-    "img": "https://tshop.r10s.jp/auc-pcfreak/cabinet/imgrc0109970703.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pcfreak%2Fcv-sh150-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pcfreak%2Fcv-sh150-w%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0D73J1QX7?tag=tanosiikitaic-22",
-    "officialUrl": "https://jp.sharp/joshitsu/products/cvsh150/"
+    "img": "https://tshop.r10s.jp/nanahachi/cabinet/kadencamera/cv-uh160-w.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-gion%2Fcv-uh160-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-gion%2Fcv-uh160-w%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0H5JZZKD7?tag=tanosiikitaic-22",
+    "officialUrl": "https://jp.sharp/joshitsu/products/cv-uh160/"
   },
   {
     "cat": "dehumidifier",
@@ -1841,9 +1841,9 @@ const PRODUCTS = [
   {
     "cat": "purifier",
     "maker": "ダイキン",
-    "model": "MCK706A",
+    "model": "MCK707A",
     "name": "加湿ストリーマ空気清浄機",
-    "price": 58300,
+    "price": 64641,
     "size": [
       "m",
       "l"
@@ -1856,17 +1856,17 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
-    "point": "ツインストリーマ搭載、加湿700mL/hの31畳対応モデル",
+    "point": "ツインストリーマ搭載、加湿700mL/hの21畳（新基準）対応モデル",
     "features": [
-      "適用床面積 31畳・8畳を9分で清浄",
+      "適用床面積 21畳（新基準）・8畳を9分で清浄",
       "加湿量700mL/h・タンク約3.4L",
       "ツインストリーマとPM2.5センサー搭載",
       "スマホ接続・エアコン連動に対応"
     ],
-    "img": "https://tshop.r10s.jp/niche-express/cabinet/2025/dkn/01/dkn00000000067-01.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fniche-express%2Fdkn00000000067%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fniche-express%2Fdkn00000000067%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0FLWHV6KG?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.ac.daikin.co.jp/cleanair/2026/hg"
+    "img": "https://tshop.r10s.jp/denkichiweb/cabinet/13814909/4573535586852_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4573535586852%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4573535586852%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0HFMFXGXD?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.ac.daikin.co.jp/cleanair/hg"
   },
   {
     "cat": "purifier",
