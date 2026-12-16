@@ -745,10 +745,9 @@ const PRODUCTS = [
     },
     "img": "https://tshop.r10s.jp/value-shopping/cabinet/11252016/4967576732918.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4967576732918%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4967576732918%2F",
-    "point": "2万円台でゴミ自動回収ドック付き",
+    "point": "ゴミ自動回収ドック付き",
     "features": [
       "ゴミ捨ては最大約90日に1回でOK（メーカー公表）",
-      "2万円台で買えるドック付きモデル",
       "軽量で扱いやすい",
       "静電モップ付きモデルも選べる"
     ],
