@@ -834,7 +834,7 @@ const PRODUCTS = [
     },
     "img": "https://tshop.r10s.jp/xiaomiofficial/cabinet/14067582/14281728/14281739/roll-1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fxiaomiofficial%2Fm69967%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fxiaomiofficial%2Fm69967%2F",
-    "point": "全自動ステーション付きで6万円を切る新モデル",
+    "point": "全自動ステーション付きで7万円を切る新モデル",
     "features": [
       "吸引力15,000Pa・129°広角レーザーで障害物を回避",
       "自動ゴミ収集＋モップ自動洗浄・乾燥のオールインワンステーション",
