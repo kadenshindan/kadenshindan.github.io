@@ -2879,7 +2879,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/fastep/cabinet/09581633/imgrc0115029990.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffastep%2Fft-1009%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ffastep%2Fft-1009%2F",
-    "officialUrl": "https://online-shop.kinujo.jp/view/item/000000000015",
+    "officialUrl": "https://kinujo.jp/products/kinujo-hair-dryer",
     "amazon": "https://www.amazon.co.jp/s?k=KINUJO%20%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC&tag=tanosiikitaic-22"
   },
   {
