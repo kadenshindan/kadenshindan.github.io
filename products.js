@@ -632,7 +632,7 @@ const PRODUCTS = [
       "〜25畳対応（旧基準）"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0CL954B27?tag=tanosiikitaic-22",
-    "officialUrl": "https://panasonic.jp/catalog/ctlg/air_cleaner/air_cleaner.pdf"
+    "officialUrl": "https://panasonic.jp/airrich/products/F-VXW55.html"
   },
   {
     "cat": "vacuum",
@@ -804,9 +804,9 @@ const PRODUCTS = [
     },
     "img": "https://tshop.r10s.jp/dejikura/cabinet/ir024/6970135034697.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstore-ecovacs-japan%2Fddx67-12ee%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fstore-ecovacs-japan%2Fddx67-12ee%2F",
-    "point": "吸引力トップ級、水拭きまで全自動のベストバイ",
+    "point": "吸引力15,000Pa、水拭きまで全自動のハイエンド機",
     "features": [
-      "比較テストで吸引力トップの成績",
+      "吸引力15,000Pa（メーカー公表）",
       "水拭き＋モップ洗浄・乾燥まで全自動",
       "ゴミ収集ドック付きで手間いらず",
       "セールで大幅値下げされることも"
@@ -987,7 +987,7 @@ const PRODUCTS = [
       "圧力IHでもちもちの炊き上がり",
       "内ぶた・内なべの2点洗いでお手入れ簡単",
       "粒立ち炊飯で冷めてもおいしい",
-      "比較テスト上位の実力機"
+      "内なべの内面コーティングは3年保証"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0H6M2MMWX?tag=tanosiikitaic-22",
     "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/rice-cooker/jpv-x/"
@@ -1075,7 +1075,7 @@ const PRODUCTS = [
     "point": "本物の土鍋で炊く最高峰の一杯",
     "features": [
       "本土鍋の遠赤外線と泡立ちで炊く",
-      "高級炊飯器の比較でベストバイ1位",
+      "雑誌「家電批評」の高級炊飯器部門でBEST BUY（メーカー公表）",
       "ごはんの香り・甘みが別格",
       "お米にこだわり抜きたい人へ"
     ],
@@ -1102,12 +1102,12 @@ const PRODUCTS = [
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9125/3045387293079.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsommelier%2Ft-fal-350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fsommelier%2Ft-fal-350%2F",
-    "point": "売れ筋1位、カップ1杯約1分で沸く",
+    "point": "カップ1杯約1分で沸く1.2Lの定番",
     "features": [
       "カップ1杯分が約1分で沸騰",
       "転倒お湯もれロック機能",
       "1.2Lでファミリーにも十分",
-      "価格.com売れ筋1位の定番"
+      "消費電力1,250W"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0DC6Z38NP?tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/kettle/products/justine-lock-7211419308/"
@@ -1166,7 +1166,7 @@ const PRODUCTS = [
       "0.8Lの省スペースサイズ",
       "転倒お湯もれロック付き",
       "軽くて扱いやすい",
-      "比較テストでも高評価"
+      "本体約770gの軽さ"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0FNPRPD54?tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/kettle/products/aprecia-lock-7211419990/"
@@ -1196,7 +1196,7 @@ const PRODUCTS = [
       "1.5Lの大容量でファミリー向け",
       "転倒湯もれ防止・本体二重構造",
       "蒸気セーブ構造で蒸気の量を抑える",
-      "比較テスト高評価の安心設計"
+      "ハイパワー1300Wで満水1.5Lを約7分で沸かす"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0FH6HBN65?tag=tanosiikitaic-22",
     "officialUrl": "https://www.zojirushi.co.jp/syohin/pot_kettle/kettle/ck-vb/"
@@ -1775,7 +1775,7 @@ const PRODUCTS = [
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001279/4549980784358_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4549980784358%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4549980784358%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0D1764L6D?tag=tanosiikitaic-22",
-    "officialUrl": "https://panasonic.jp/catalog/ctlg/dehumidifier/dehumidifier.pdf"
+    "officialUrl": "https://panasonic.jp/joshitsu/products/F-YEX120B.html"
   },
   {
     "cat": "dehumidifier",
@@ -2306,7 +2306,7 @@ const PRODUCTS = [
     "point": "ヨコ磨き対応、日本メーカーの上位モデル",
     "features": [
       "歯科医推奨のヨコ磨きを再現",
-      "極細毛ブラシで歯周ポケットをケア",
+      "付属の「歯間フィット」ブラシで歯と歯の間をケア",
       "W音波振動でパワフル洗浄",
       "日本メーカーの安心感"
     ],
@@ -2401,7 +2401,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9201/4904530144356.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530144356%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530144356%2F",
-    "officialUrl": "https://www.toshiba-lifestyle.com/jp/fans/",
+    "officialUrl": "https://www.toshiba-lifestyle.com/jp/fans/tf-30dl29",
     "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20%E6%89%87%E9%A2%A8%E6%A9%9F&tag=tanosiikitaic-22"
   },
   {
@@ -4158,7 +4158,7 @@ const PRODUCTS = [
       "温度設定16/20/24/28℃・転倒時停止"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0DDSH5DM3?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/ceramic-fan-heater/large-air-volume/large-air-volume-ceramic-fan-heater-with-motion-sensors"
+    "officialUrl": "https://www.irisohyama.co.jp/products/support/4967576705394"
   },
   {
     "cat": "heater",
