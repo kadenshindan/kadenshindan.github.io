@@ -5094,6 +5094,36 @@ const PRODUCTS = [
     "officialUrl": "https://yamazenbizcom.jp/client_info/YAMAZEN/itemimage/manual/91717.pdf"
   },
   {
+    "cat": "futon",
+    "maker": "ドウシシャ",
+    "model": "HKA-041",
+    "name": "ふとんジェット ヘキサゴン",
+    "price": 9980,
+    "size": [
+      "s",
+      "m"
+    ],
+    "focus": {
+      "quiet": 1,
+      "power": 1,
+      "care": 3,
+      "eco": 2,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "ホース不要のスティック型。ダブルの布団まで1万円以下で",
+    "features": [
+      "差し込むだけのスティック型・約625g",
+      "対応ふとんはダブルまで（短い辺140cm以内）",
+      "あたため約10分／乾燥約60分／ダニ対策約80分（約60℃）",
+      "定格消費電力460W"
+    ],
+    "img": "https://tshop.r10s.jp/eclity/cabinet/item/dss/etc3/dss-hka-041bg_b.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feclity%2Fdss-hka-041bg%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Feclity%2Fdss-hka-041bg%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0DVKNBNLV?tag=tanosiikitaic-22",
+    "officialUrl": "https://e-doshisha.com/manual/pdf/HKA-041.pdf"
+  },
+  {
     "cat": "microwave",
     "maker": "アイリスオーヤマ",
     "model": "IMB-T178",
@@ -5481,6 +5511,36 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2F1440589%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2F1440589%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HH8RZ6NT?tag=tanosiikitaic-22",
     "officialUrl": "https://book.yamazen.co.jp/product/detail/I00009252"
+  },
+  {
+    "cat": "humidifier",
+    "maker": "アピックス",
+    "model": "ASZ-H4026",
+    "name": "SHIZUKU hybrid ハイブリッド式アロマ加湿器",
+    "price": 9680,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 3,
+      "care": 2,
+      "eco": 2,
+      "compact": 2,
+      "multi": 2
+    },
+    "point": "プレハブ洋室17畳まで。広い部屋に届く加熱＋超音波のハイブリッド式が1万円以下",
+    "features": [
+      "加湿量 約600mL/h（木造10畳・プレハブ洋室17畳まで）",
+      "タンク約4.0L・上から水を注げる上部給水",
+      "加熱と超音波を組み合わせたハイブリッド式（消費電力140W）",
+      "アロマトレイ・LEDライト付き（2026年10月発売）"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001945/4963027422414_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4963027422414%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4963027422414%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0HN6VPYGD?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.apix-intl.co.jp/products/aszh4026/"
   },
   {
     "cat": "microwave",
