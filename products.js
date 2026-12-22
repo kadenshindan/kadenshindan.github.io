@@ -906,9 +906,9 @@ const PRODUCTS = [
   {
     "cat": "robot",
     "maker": "Anker",
-    "model": "Eufy RoboVac G30",
-    "name": "Eufy RoboVac G30",
-    "price": 29490,
+    "model": "Eufy Auto-Empty C10",
+    "name": "Eufy Robot Vacuum Auto-Empty C10",
+    "price": 29990,
     "size": [
       "s",
       "m"
@@ -916,21 +916,21 @@ const PRODUCTS = [
     "focus": {
       "quiet": 2,
       "power": 2,
-      "care": 1,
+      "care": 3,
       "eco": 3,
       "compact": 2,
       "multi": 2
     },
-    "point": "2万円台で買える、掃除した経路をアプリで確認できる入門機",
+    "point": "3万円前後で、ゴミ捨てまで自動のレーザーマッピング機",
     "features": [
-      "ジャイロ等のセンサーで効率よく走行（エリア指定・進入禁止の設定は非対応）",
-      "2000Paのパワフル吸引",
-      "薄型でベッド・ソファ下にも潜れる"
+      "レーザーで部屋の地図を作り、進入禁止エリアもアプリで設定",
+      "4000Paの吸引力と角で伸びるサイドブラシ",
+      "自動ゴミ収集ステーション付き・厚さ約7.2cm"
     ],
-    "img": "https://tshop.r10s.jp/relief10/cabinet/10023451/12065965/b0bxdc3417-1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiikakakustore%2Fb0bxdc3417%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fiikakakustore%2Fb0bxdc3417%2F",
-    "officialUrl": "https://www.ankerjapan.com/products/t2250",
-    "amazon": "https://www.amazon.co.jp/s?k=Anker%20Eufy%20%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E6%8E%83%E9%99%A4%E6%A9%9F&tag=tanosiikitaic-22"
+    "img": "https://tshop.r10s.jp/matsukageya/cabinet/root_sniper_folder/sniper_folder_00066/imgrc0119793579.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Ft2292%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Ft2292%2F",
+    "officialUrl": "https://www.ankerjapan.com/products/t2292",
+    "amazon": "https://www.amazon.co.jp/s?k=Eufy%20Auto-Empty%20C10&tag=tanosiikitaic-22"
   },
   {
     "cat": "ricecooker",
@@ -1959,9 +1959,9 @@ const PRODUCTS = [
   {
     "cat": "vacuum",
     "maker": "日立",
-    "model": "PV-BL50L",
+    "model": "PV-BL50P",
     "name": "パワかるスティック",
-    "price": 39500,
+    "price": 44800,
     "size": [
       "m",
       "l"
@@ -1976,15 +1976,15 @@ const PRODUCTS = [
     },
     "point": "軽さとパワーを両立した日立の上位機",
     "features": [
-      "軽量ボディに強力モーター",
-      "2Wayでハンディとしても使える",
+      "軽量1.4kgのボディに強力モーター",
+      "前後左右から吸う4方向吸引",
       "自走式ヘッドでラクに進む",
-      "ごみくっきりライト搭載"
+      "前と左右を照らす緑色LEDライト"
     ],
-    "img": "https://tshop.r10s.jp/winkstore/cabinet/258000/257942.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pcfreak%2F10005134%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pcfreak%2F10005134%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0CP1HDHD7?tag=tanosiikitaic-22",
-    "officialUrl": "https://kadenfan.hitachi.co.jp/clean/lineup/pv-bl50l/"
+    "img": "https://tshop.r10s.jp/087481ai/cabinet/nrmsimg5/2100000017873.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmagoden%2Fpvbl50pc%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmagoden%2Fpvbl50pc%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%97%A5%E7%AB%8B%20PV-BL50P&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.kadenova.global/ja-jp/hitachi/clean/lineup/pv-bl50p/"
   },
   {
     "cat": "vacuum",
@@ -2707,9 +2707,9 @@ const PRODUCTS = [
   {
     "cat": "ricecooker",
     "maker": "東芝",
-    "model": "RC-10RXB",
+    "model": "RC-10RVA",
     "name": "真空IH炊飯器 炎匠炊き 5.5合",
-    "price": 27600,
+    "price": 27593,
     "size": [
       "m",
       "l"
@@ -2726,13 +2726,13 @@ const PRODUCTS = [
     "features": [
       "真空ひたしでお米の芯まで吸水",
       "真空保温に対応",
-      "銅かまど丸釜の高火力",
-      "幅24.4cm・本体約4.5kgの5.5合炊き"
+      "熱対流で旨さを高める「かまど銅釜」",
+      "幅24.4cm・本体約4.3kgの5.5合炊き"
     ],
-    "img": "https://tshop.r10s.jp/ec-current/cabinet/9216/4904530136238.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fn-chacha%2F4904530136238%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fn-chacha%2F4904530136238%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0H4XTX3MN?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.toshiba-lifestyle.com/jp/rice-cookers/rc-10rxb/spec/"
+    "img": "https://tshop.r10s.jp/ec-current/cabinet/9330/4904530148613.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530148613%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530148613%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20RC-10RVA&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.toshiba-lifestyle.com/jp/rice-cookers/rc-10rva/spec/"
   },
   {
     "cat": "ricecooker",
