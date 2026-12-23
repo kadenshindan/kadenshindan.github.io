@@ -5601,5 +5601,98 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4904530148033%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4904530148033%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20RC-10HA&tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/rice-cookers/rc-10ha/spec/"
+  },
+  {
+    "cat": "heater",
+    "maker": "アラジン",
+    "model": "AEH-G1000B",
+    "name": "遠赤グラファイトヒーター",
+    "price": 10834,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 2,
+      "care": 2,
+      "eco": 2,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "約0.2秒で立ち上がる速暖ヒーター。1000Wで約1.1万円",
+    "features": [
+      "消費電力 1000／750／500／250Wの4段階",
+      "スイッチを入れて約0.2秒で発熱（メーカー公表）",
+      "自動首振り（約70°）で広めに暖める",
+      "高さ63×幅30×奥行30cm / 約3.0kg",
+      "転倒オフスイッチつき・タイマーは無し（消し忘れに注意）",
+      "電気代 1000Wで約31円/h（31円/kWh換算）"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001942/4962365031975_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4962365031975%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4962365031975%2F",
+    "amazon": "",
+    "officialUrl": "https://aladdin-aic.com/product/heater1000"
+  },
+  {
+    "cat": "futon",
+    "maker": "カドー",
+    "model": "FEN-003",
+    "name": "ふとん乾燥機 FOEHN 003",
+    "price": 21510,
+    "size": [
+      "s",
+      "m"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 1,
+      "care": 3,
+      "eco": 2,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "約420gのスティック型でダブルまで。静音運転も選べる",
+    "features": [
+      "直径約4.9×長さ約31.5cm・約420gのスティック型",
+      "ダブルサイズのふとんにも対応（メーカー公表）",
+      "あたため約10分／乾燥・ダニ対策約80分／送風約120分",
+      "全コースで静音運転に切り替えできる・オゾン消臭つき",
+      "消費電力420W（最大）・AC100〜240V対応"
+    ],
+    "img": "https://tshop.r10s.jp/akindo/cabinet/l49/fen-003-dg.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4475225012%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4475225012%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0FXLJQ121?tag=tanosiikitaic-22",
+    "officialUrl": "https://cado.com/pages/lp_foehn_003"
+  },
+  {
+    "cat": "purifier",
+    "maker": "ブルーエア",
+    "model": "Blue Max 3350i",
+    "name": "Blue Max 3350i 空気清浄機",
+    "price": 22900,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 3,
+      "care": 2,
+      "eco": 2,
+      "compact": 2,
+      "multi": 2
+    },
+    "point": "42畳まで対応。広いLDKを2万円台でカバー",
+    "features": [
+      "空気清浄 〜42畳（69m²）・8畳を約7分",
+      "運転音23〜50dB・消費電力4〜30W",
+      "ホコリセンサーで自動運転・Wi-Fi対応（ニオイセンサーは無し）",
+      "幅31.8×奥行31.8×高さ48.4cm / 約3.5kg",
+      "フィルター交換は最長約9か月に1回（別売 税込7,150円）"
+    ],
+    "img": "https://tshop.r10s.jp/blueair/cabinet/airpurifiers/new_thum/b-110158.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fblueair%2Fb-110158%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fblueair%2Fb-110158%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B08KPHFLYV?tag=tanosiikitaic-22",
+    "officialUrl": "https://store.blueair.jp/category/BLUE_MAX/110158.html"
   }
 ];
