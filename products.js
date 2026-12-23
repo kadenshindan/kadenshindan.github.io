@@ -504,7 +504,7 @@ const PRODUCTS = [
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/jism/cabinet/0066/4906128578536.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4906128578536-22-4625-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4906128578536-22-4625-n%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128578536%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128578536%2F",
     "point": "大能力＋ヒーター温風乾燥のハイエンド機",
     "features": [
       "18L/日(60Hz)の大能力コンプレッサー式",
@@ -1782,7 +1782,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "CV-UH160",
     "name": "ハイブリッド式除湿機 プラズマクラスター",
-    "price": 65850,
+    "price": 65617,
     "size": [
       "m",
       "l"
@@ -1803,7 +1803,7 @@ const PRODUCTS = [
       "移動しやすいキャスター付き"
     ],
     "img": "https://tshop.r10s.jp/nanahachi/cabinet/kadencamera/cv-uh160-w.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000974929%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000974929%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0H5JZZKD7?tag=tanosiikitaic-22",
     "officialUrl": "https://jp.sharp/joshitsu/products/cv-uh160/"
   },
@@ -1812,7 +1812,7 @@ const PRODUCTS = [
     "maker": "アイリスオーヤマ",
     "model": "IJD-I50",
     "name": "サーキュレーター衣類乾燥除湿機",
-    "price": 25080,
+    "price": 26447,
     "size": [
       "s",
       "m"
@@ -1833,7 +1833,7 @@ const PRODUCTS = [
       "2万円台の手頃な価格"
     ],
     "img": "https://tshop.r10s.jp/irisplaza-r/cabinet/12113165/imgrc0112889968.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaishinshop%2F155-473323%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaishinshop%2F155-473323%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuyoshi-web%2F00315141%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuyoshi-web%2F00315141%2F",
     "amazon": "https://www.amazon.co.jp/dp/B07RVT4BK3?tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/dehumidifier/dehumidifier-with-circulator/circulator-clothes-drying-dehumidifier"
   },
@@ -2290,7 +2290,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "EW-DP38",
     "name": "ドルツ 音波振動ハブラシ",
-    "price": 24986,
+    "price": 26500,
     "size": [
       "s",
       "m"
@@ -2311,7 +2311,7 @@ const PRODUCTS = [
       "日本メーカーの安心感"
     ],
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_363/4550719010105_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurprise-shop%2Few-dp38-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurprise-shop%2Few-dp38-w%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F268989%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F268989%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FKFQZ2TW?tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/teeth/products/EW-DP38.html"
   },
@@ -4444,7 +4444,7 @@ const PRODUCTS = [
     "maker": "アイリスオーヤマ",
     "model": "FK-W2",
     "name": "ふとん乾燥機 カラリエ ツインノズル",
-    "price": 11700,
+    "price": 11798,
     "size": [
       "s",
       "l"
@@ -4465,7 +4465,7 @@ const PRODUCTS = [
       "760W・約2.4kgの小型ボディ"
     ],
     "img": "https://tshop.r10s.jp/beisia/cabinet/image109/4967576541688s_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnttxstore%2Fqzx0022165%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnttxstore%2Fqzx0022165%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4967576541688%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4967576541688%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20FK-W2-W&tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/home-appliances/dryer/futon-dryer/drier-bed-twin-w1"
   },
@@ -5539,7 +5539,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001945/4963027422414_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4963027422414%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4963027422414%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0HN6VPYGD?tag=tanosiikitaic-22",
+    "amazon": "",
     "officialUrl": "https://www.apix-intl.co.jp/products/aszh4026/"
   },
   {
