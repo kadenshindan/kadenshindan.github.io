@@ -5765,7 +5765,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/761/4550719157329.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4550719157329%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4550719157329%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-FS70C&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20NI-FS70C&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-FS70C.html"
   },
   {
@@ -5797,7 +5797,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/999/4904530136269.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4904530136269%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4904530136269%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20TAS-X80&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20TAS-X80&tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/irons/tas-x80"
   },
   {
@@ -5829,7 +5829,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001029/4526044017508_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4526044017508%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4526044017508%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E6%97%A5%E7%AB%8B%20CSI-RX71&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%97%A5%E7%AB%8B%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20CSI-RX71&tag=tanosiikitaic-22",
     "officialUrl": "https://kadenfan.hitachi.co.jp/steamer/csi-rx71/"
   },
   {
@@ -5859,7 +5859,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/09822940/3121040088777_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatie%2Ft-fal-238%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatie%2Ft-fal-238%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20DT7131J0&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20DT7131J0&tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/accesssteam-easy-1830008877/"
   },
   {
@@ -5890,7 +5890,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001659/4975058409814_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4975058409814%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4975058409814%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%84%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%83%89%20SA-4098W&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%84%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%83%89%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20SA-4098W&tag=tanosiikitaic-22",
     "officialUrl": "https://store.twinbird.jp/products/sa4098"
   },
   {
@@ -5920,7 +5920,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/dejikura/cabinet/ir039/3121040097823.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdejikura%2F3121040097823%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdejikura%2F3121040097823%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20DT8732J0&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20DT8732J0&tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/pureforce-1830009782/"
   },
   {
@@ -5950,7 +5950,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001520/4550719025918_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719025918%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719025918%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-GS420&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20NI-GS420&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-GS420.html"
   },
   {
@@ -5981,7 +5981,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000017/4550719157350_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-FS40C&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20NI-FS40C&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-FS40C.html"
   },
   {
@@ -6012,7 +6012,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/premoa/cabinet/pics/1025/4904530136283.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4904530136283%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4904530136283%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20TAS-MV8&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20TAS-MV8&tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/irons/tas-mv8"
   },
   {
@@ -6042,7 +6042,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/ddshop/cabinet/16/3121040092231.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fddshop%2F3121040092231%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fddshop%2F3121040092231%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20DT1034J0&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20DT1034J0&tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/accesssteam-compact-1830009223/"
   },
   {
@@ -6072,7 +6072,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001239/4904530129087_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4904530129087%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4904530129087%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20TA-FDX670&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%B3%20TA-FDX670&tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/irons/ta-fdx670"
   },
   {
@@ -6102,7 +6102,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001680/4550719160770_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160770%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160770%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-WL410&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%B3%20NI-WL410&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-WL410.html"
   },
   {
@@ -6132,7 +6132,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001710/4550719160701_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160701%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160701%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-WL710&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%B3%20NI-WL710&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-WL710.html"
   },
   {
@@ -6162,7 +6162,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001871/4550719183458_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719183458%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719183458%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-QL301&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%B3%20NI-QL301&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-QL301.html"
   },
   {
@@ -6192,7 +6192,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/nafco/cabinet/item332/n20761103_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4967576830263%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4967576830263%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20IRN-CL20C&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%B3%20IRN-CL20C&tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/home-appliances/iron-steamer/cordless-iron/iron-cordless-cl30c"
   }
 ];
