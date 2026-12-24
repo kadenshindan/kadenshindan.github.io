@@ -1265,7 +1265,7 @@ const PRODUCTS = [
       "power": 2.6,
       "care": 3,
       "eco": 2,
-      "compact": 1.7,
+      "compact": 1.8,
       "multi": 2
     },
     "rank": 1,
@@ -1391,7 +1391,7 @@ const PRODUCTS = [
       "power": 2.6,
       "care": 1,
       "eco": 3,
-      "compact": 1.7,
+      "compact": 1.8,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/hmy-select/cabinet/steamer/2025q3/eh-ne7n_001.jpg",
@@ -2267,7 +2267,7 @@ const PRODUCTS = [
       "power": 2.7,
       "care": 3,
       "eco": 3,
-      "compact": 1.6,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "1万円前後でケア機能付きのコスパ機",
@@ -3962,7 +3962,7 @@ const PRODUCTS = [
       "power": 2.8,
       "care": 3,
       "eco": 2,
-      "compact": 1.8,
+      "compact": 1.6,
       "multi": 3
     },
     "point": "頭皮を感知して自動で風温を調整する最新ダイソン",
