@@ -2126,7 +2126,7 @@ const PRODUCTS = [
       "3DローテーションIHで炎のゆらぎを再現",
       "鉄を仕込んだ豪炎かまど釜（2026年モデル）",
       "炊き分け圧力でメニュー豊富",
-      "ごはんの甘み・粒立ちが別格"
+      "食感は15通りに炊き分け・保温は最長40時間"
     ],
     "img": "https://tshop.r10s.jp/asahiprocureace/cabinet/zojirushi/nx/nx-ab10-bz_top.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland%2Fy-nx-ab10-bz%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland%2Fy-nx-ab10-bz%2F",
