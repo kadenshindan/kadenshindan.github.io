@@ -94,3 +94,15 @@ if (GA_ID) {
     img.replaceWith(fallback);
   }, true);
 }
+
+// 横に長い一覧表が画面に収まっているときは「表は横に動かせます」の案内を出さない（見た目は ui.css）。
+(function () {
+  function mark() {
+    document.querySelectorAll(".spec-table-wrap").forEach(function (w) {
+      w.classList.toggle("fits", w.scrollWidth <= w.clientWidth + 2);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mark); else mark();
+  window.addEventListener("load", mark);
+  window.addEventListener("resize", mark);
+})();

@@ -1,0 +1,95 @@
+/* ぴったり家電診断 共通の見やすさ調整（2026-12-24）
+   各ページの <style> のあとに読み込み、全ページの色・文字の大きさ・表・ボタンをここでそろえる。
+   見た目を変えるときは、各ページではなくこのファイルを直す。 */
+:root {
+  --main:#1f8074;        /* 白文字を載せても読める濃さ */
+  --main-dark:#17695f;
+  --accent:#c2452a;      /* 価格・注意 */
+  --muted:#5f6765;       /* 補足の文字 */
+  --line:#dde3e0;
+  --on-gold:#3a2600;
+}
+
+/* --- 見出し・ボタン：1文字だけ次の行に落ちないようにする --- */
+h1, h2, h3, .cta, .nm, .win-name, .rank-name, header p, .qtitle, .jump-buy, .opt .sub { text-wrap:balance; word-break:auto-phrase; }
+th { word-break:auto-phrase; text-wrap:balance; }
+h2 { line-height:1.55; }
+h3 { line-height:1.6; }
+
+p, li, dd, .adnote, .note { text-wrap:pretty; }
+
+/* --- 上の帯とパンくず --- */
+header, a.cta:not(.amazon):not(.rakuten) { background:linear-gradient(135deg,#1c7c70,#22877a); }
+header > a { display:inline-block; padding:7px 0; margin:-7px 0; }
+@media (min-width:712px) { header:has(> a:only-child) { padding-left:calc(50% - 324px); } }
+header p, .cta small { opacity:1; }
+.cta small { font-size:.84rem; line-height:1.6; text-wrap:balance; }
+nav[aria-label="パンくずリスト"] { font-size:.78rem !important; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+nav[aria-label="パンくずリスト"] a { display:inline-block; padding:4px 0; }
+nav[aria-label="パンくずリスト"] span:not([aria-current]) { color:#6b7572 !important; }
+
+/* --- 文字の色と大きさ --- */
+main a:not([class]):not([style]), .container a:not([class]):not([style]) { color:var(--main-dark); }
+.date, .note, .spec-note, .disclaimer, footer { font-size:.8rem; }
+.note, .spec-note { line-height:1.75; }
+.adnote { font-size:.8rem; color:#4d5a57; }
+.item:not(:has(> .acc .buy)) .mk { font-size:.82rem; }
+.pr span, .price-note, .opt .sub, .rank-maker, .rank-point { font-size:.78rem !important; }
+.jump-buy, main a[style*="color:var(--main)"] { color:var(--main-dark) !important; }
+main [style*="color:#777"] { color:var(--muted) !important; }
+th span, th small { font-size:.72rem !important; }
+main td [style*="0.8em"] { font-size:.75rem !important; }
+main small, main a small {  font-size:.78rem; }
+footer a { display:inline-block; padding:6px 0; }
+
+/* --- 商品カード --- */
+.item .rk:not([style]) { color:var(--on-gold); }
+.btns .am, a.amazon, .cta.amazon, .buy.amazon, .rank-ctas .am { background:#f3a52c; color:#2b1b00; }
+.btns a { font-size:.9rem; padding:12px 4px; }
+.cmp-link { padding:6px 0; }
+.acc { font-size:.84rem; }
+.acc a.acc-link:not(.buy) { display:inline-block; margin:6px 8px 2px 0; padding:5px 12px; background:#fff; border:1px solid var(--main); border-radius:8px; text-decoration:none; line-height:1.5; }
+
+/* --- 比較表（縦線のある表） --- */
+table:not(.spec-table) { font-size:.86rem; }
+table:not(.spec-table) tbody th { font-size:.8rem; line-height:1.5; }
+table + p:not([style*="margin"]), .spec-table-wrap + p:not([style*="margin"]) { margin-top:12px; }
+
+/* --- 横に長い一覧表：1列目を固定し、続きがあることを知らせる --- */
+.spec-table-wrap { position:relative; }
+.spec-table-wrap::before { content:"表は横に動かせます →"; display:block; padding:7px 10px; font-size:.78rem; line-height:1.5; color:var(--muted); background:#fff; }
+.spec-table { font-size:.82rem; width:max-content; min-width:100%; table-layout:auto; border-radius:0; overflow:visible; }
+.spec-table th, .spec-table td { width:auto !important; border-left:0; border-right:0; vertical-align:middle; }
+.spec-table th { font-size:.8rem; }
+.spec-table td { white-space:normal; overflow-wrap:anywhere; max-width:14em; line-height:1.55; }
+.spec-table td:first-child, .spec-table th:first-child { position:sticky; left:0; z-index:1; min-width:0; color:var(--main-dark); box-shadow:1px 0 0 var(--line); }
+.spec-table td:first-child { background:#fff; }
+.spec-table td:first-child, .spec-table th { white-space:nowrap; }
+
+.spec-table-wrap.fits::before { display:none; }
+@media (min-width:900px) { .spec-table-wrap { margin-left:-90px; margin-right:-90px; } }
+
+/* --- トップ（診断） --- */
+.policy-box p + p { margin-top:12px; }
+.linknav p, .accbox p { font-size:.88rem; }
+.chips a { padding:8px 13px; font-size:.84rem; }
+.allink, .accbox-link { display:inline-block; padding:8px 0; }
+.win-rank { color:var(--on-gold); }
+.rank-badge { background:#66716d; }
+.rank-badge.r2 { background:#5b7089; }
+.rank-badge.r3 { background:#96602f; }
+.item .pt { font-size:.9rem; }
+.rank-photo { overflow:hidden; }
+.rank-photo > div[role="img"] { font-size:0 !important; min-height:0 !important; padding:0 !important; border:0 !important; }
+.rank-photo > div[role="img"]::after { content:"画像なし"; font-size:12px; }
+.item > div[role="img"] { margin-bottom:10px; }
+.container > section { font-size:.88rem !important; }
+.container > section > p { color:#4a5351; }
+@media (max-width:480px) {
+  table:not(.spec-table) { font-size:.84rem; }
+  table:not(.spec-table) tbody th { font-size:.76rem; padding-left:5px; padding-right:4px; }
+  .spec-table td:nth-child(2) { max-width:9.8em; }
+  .spec-table td:nth-child(3) { max-width:9.5em; }
+  .opts.grid2 .opt .sub { font-size:.78rem !important; }
+  header p { font-size:.86rem; }
+}
