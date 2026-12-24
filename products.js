@@ -1159,7 +1159,7 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 1
     },
-    "img": "https://tshop.r10s.jp/gr-online/cabinet/onesell036/oo7fd05c137c_0.jpg",
+    "img": "https://tshop.r10s.jp/actonlineshop/cabinet/onesell035/acton26e04ed6fcf9_0.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton26e04ed6fcf9%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton26e04ed6fcf9%2F",
     "point": "コンパクトで一人暮らしにちょうどいい",
     "features": [
