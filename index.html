@@ -196,8 +196,8 @@
   }
   .score-breakdown .sb-title { font-weight: bold; margin-bottom: 8px; color: var(--main-dark); font-size: 0.8rem; }
   .score-breakdown .sb-row { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
-  .score-breakdown .sb-label { color: var(--muted); font-size: 0.8rem; }
-  .score-breakdown .sb-val { font-size: 0.8rem; text-align: right; white-space: nowrap; }
+  .score-breakdown .sb-label { color: var(--muted); font-size: 0.8rem; flex: 0 0 auto; white-space: nowrap; }
+  .score-breakdown .sb-val { font-size: 0.8rem; text-align: right; min-width: 0; }
   .score-breakdown .sb-gap {
     margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line);
     font-size: 0.82rem; color: var(--muted); line-height: 1.6;
@@ -1048,7 +1048,7 @@ function showResult(forcedModel) {
     escapeHtml(answers.focusLabel) + "」重視" + (answers.focus2 && answers.focus2 !== "none" ? "（次いで「" + escapeHtml(answers.focus2Label) + "」）" : "") + "というあなたの条件に、" + (tied ? "候補の中でもっとも高い点数でした。同じ点数の商品がほかにもあるため、その中で価格がいちばん安いこの商品を1位にしています。" : "候補の中でもっとも高くマッチしました。");
 
   document.getElementById("sbSizeRow").style.display = sizeQ(answers.cat) ? "" : "none";
-  document.getElementById("sbOther").textContent = fmtScore(winnerScore.other) + "（選ばなかったポイントの評価を少しだけ加点）";
+  document.getElementById("sbOther").textContent = fmtScore(winnerScore.other) + "（選ばなかったポイント分）";
   document.getElementById("sbSizeLabel").textContent = sizeWord();
   document.getElementById("sbSize").textContent =
     fmtScore(winnerScore.size) + (winner.spot ? "（部屋ではなく体を直接あたためるタイプ）" : answers.cat === "futon" ? (winnerScore.size > 0 ? "（乾かしたい布団の大きさ・枚数に対応）" : "（布団の大きさ・枚数の対応は未確認）") : CAT_GROUPS[answers.cat] !== "air" ? (winnerScore.size > 0 ? "（" + sizeWord() + "の目安に合っています）" : "（" + sizeWord() + "の目安とは合っていません）") : winnerScore.size > 0 ? "（あなたの部屋の広さに対応）" : "（対応サイズ外）");
