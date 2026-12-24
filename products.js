@@ -1779,6 +1779,36 @@ const PRODUCTS = [
   },
   {
     "cat": "dehumidifier",
+    "maker": "シャープ",
+    "model": "CV-UH160",
+    "name": "ハイブリッド式除湿機 プラズマクラスター",
+    "price": 65617,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 2.9,
+      "care": 2,
+      "eco": 2,
+      "compact": 0.8,
+      "multi": 3
+    },
+    "point": "夏も冬も使える年中速乾タイプ",
+    "features": [
+      "ハイブリッド式で季節を問わず速乾",
+      "除湿は最大16L/日（60Hz）、衣類乾燥は約54分（2kg・梅雨時）",
+      "プラズマクラスターで生乾き臭対策",
+      "移動しやすいキャスター付き"
+    ],
+    "img": "https://tshop.r10s.jp/nanahachi/cabinet/kadencamera/cv-uh160-w.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0H5JZZKD7?tag=tanosiikitaic-22",
+    "officialUrl": "https://jp.sharp/joshitsu/products/cv-uh160/"
+  },
+  {
+    "cat": "dehumidifier",
     "maker": "アイリスオーヤマ",
     "model": "IJD-I50",
     "name": "サーキュレーター衣類乾燥除湿機",
@@ -2134,6 +2164,66 @@ const PRODUCTS = [
     "officialUrl": "https://www.balmuda.com/jp/pot/spec"
   },
   {
+    "cat": "kettle",
+    "maker": "デロンギ",
+    "model": "KBOV1240J",
+    "name": "アイコナ・ヴィンテージ 電気ケトル 1.0L",
+    "price": 8800,
+    "size": [
+      "s",
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.8,
+      "power": 2,
+      "care": 2,
+      "eco": 2,
+      "compact": 1.8,
+      "multi": 1
+    },
+    "point": "キッチンが華やぐイタリアンデザイン",
+    "features": [
+      "レトロで華やかなデザイン",
+      "1.0Lで日常使いにちょうどいい",
+      "注ぎやすい注ぎ口",
+      "ギフトにも人気"
+    ],
+    "img": "https://tshop.r10s.jp/delonghi/cabinet/06618479/item/0210100062/0210100062_01.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0210100062%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0210100062%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0GX88CPFY?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.delonghi.com/ja-jp/p/KBOV1240J-BG.html"
+  },
+  {
+    "cat": "dryer",
+    "maker": "リファ",
+    "model": "ビューテック ドライヤースマート ダブル",
+    "name": "ReFa BEAUTECH DRYER SMART W",
+    "price": 40000,
+    "size": [
+      "s",
+      "m"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 1.8,
+      "care": 3,
+      "eco": 2,
+      "compact": 1.8,
+      "multi": 3
+    },
+    "point": "サロン級の仕上がり、美容室でも採用",
+    "features": [
+      "センシングプログラムで熱ダメージを抑制",
+      "サロン帰りのようなツヤ髪に",
+      "コンパクト設計・海外電圧対応（AC100〜240V）",
+      "美容感度の高い人に人気"
+    ],
+    "img": "https://tshop.r10s.jp/mtgec-beauty/cabinet/refa/refa_dryer_smart_w/imgrc0128428312.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1382920101%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1382920101%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0FQ4Y2169?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.refa.net/item/refa_beautech_dryer_smart_w/"
+  },
+  {
     "cat": "dryer",
     "maker": "シャープ",
     "model": "IB-NP9",
@@ -2224,6 +2314,35 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F268989%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F268989%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FKFQZ2TW?tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/teeth/products/EW-DP38.html"
+  },
+  {
+    "cat": "toothbrush",
+    "maker": "オムロン",
+    "model": "HT-B304",
+    "name": "音波式電動歯ブラシ",
+    "price": 3580,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 3,
+      "power": 1,
+      "care": 2,
+      "eco": 3,
+      "compact": 3,
+      "multi": 0.8
+    },
+    "point": "約46gの超軽量、初めての1本に",
+    "features": [
+      "約46gで手磨き感覚の軽さ",
+      "4千円以下で音波式デビュー",
+      "替えブラシが安く続けやすい",
+      "持ち運びにも便利"
+    ],
+    "img": "https://tshop.r10s.jp/townland-neo/cabinet/dendouhaburasi/ht-b304-w-1-1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland-neo%2Fy-ht-b304-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland-neo%2Fy-ht-b304-w%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B07HNH255V?tag=tanosiikitaic-22",
+    "officialUrl": "https://store.healthcare.omron.co.jp/item/HT_B304_W.html"
   },
   {
     "cat": "circulator",
@@ -2764,6 +2883,36 @@ const PRODUCTS = [
     "amazon": "https://www.amazon.co.jp/s?k=KINUJO%20%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC&tag=tanosiikitaic-22"
   },
   {
+    "cat": "dryer",
+    "maker": "テスコム",
+    "model": "Nobby NB1906",
+    "name": "Nobby ヘアードライヤー",
+    "price": 5895,
+    "size": [
+      "s",
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1,
+      "power": 2.8,
+      "care": 1,
+      "eco": 3,
+      "compact": 1.8,
+      "multi": 1
+    },
+    "point": "美容室シェアNo.1ブランドの業務用",
+    "features": [
+      "サロンで使われるプロ仕様",
+      "大風量でとにかく速乾",
+      "タフで長持ちする作り",
+      "6千円以下の高コスパ"
+    ],
+    "img": "https://tshop.r10s.jp/atomya/cabinet/bte02/nb_dr_nb1906_m01.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fnb-dr-fps-ec%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fnb-dr-fps-ec%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%B9%E3%82%B3%E3%83%A0%20%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC&tag=tanosiikitaic-22"
+  },
+  {
     "cat": "toothbrush",
     "maker": "フィリップス",
     "model": "ダイヤモンドクリーン 9000",
@@ -3089,6 +3238,36 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F517435%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F517435%2F",
     "amazon": "https://www.amazon.co.jp/dp/B09BB1T4Z1?tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/ricecooker/ih-jar-il/"
+  },
+  {
+    "cat": "ricecooker",
+    "maker": "バーミキュラ",
+    "model": "RP23A",
+    "name": "バーミキュラ ライスポット 5合",
+    "price": 95370,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1,
+      "power": 2.8,
+      "care": 1,
+      "eco": 1,
+      "compact": 0.8,
+      "multi": 3
+    },
+    "point": "鋳物ホーロー鍋で炊く至高のごはん",
+    "features": [
+      "鋳物ホーロー鍋×IHの本格炊飯",
+      "保温なし、炊きたて特化の思想",
+      "無水調理鍋としても使える",
+      "料理好きの憧れの一台"
+    ],
+    "img": "https://tshop.r10s.jp/vermicular-rshop/cabinet/11432399/rp23_sv_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvermicular-rshop%2Frp23a-sv%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fvermicular-rshop%2Frp23a-sv%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B077P24PYR?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.vermicular.jp/products/ricepot/"
   },
   {
     "cat": "kettle",
@@ -3765,6 +3944,37 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-bell%2F20901002%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-bell%2F20901002%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0D4TH6D4T?tag=tanosiikitaic-22",
     "officialUrl": "https://www.dyson.co.jp/hair-care/hair-dryers/supersonic-nural-shine/dark-blue-copper"
+  },
+  {
+    "cat": "dryer",
+    "maker": "リファ",
+    "model": "ビューテック ドライヤー S+",
+    "name": "ReFa BEAUTECH DRYER S+",
+    "price": 39600,
+    "size": [
+      "s",
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 2.8,
+      "care": 3,
+      "eco": 2,
+      "compact": 1.8,
+      "multi": 2
+    },
+    "point": "コンパクトな速乾力とサロン級のツヤ仕上げ",
+    "features": [
+      "センシングプログラムで頭皮50℃・毛先60℃以下をキープ",
+      "ハイドロイオンでうるおいとツヤ",
+      "クールボタンでワンタッチ冷風仕上げ",
+      "コンパクトで持ち運びやすい"
+    ],
+    "img": "https://tshop.r10s.jp/mtgec-beauty/cabinet/refa/refa_dryer_splus/imgrc0120473542.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1850320101%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1850320101%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0DMN9CX52?tag=tanosiikitaic-22",
+    "officialUrl": "https://www.refa.net/item/refa_beautech_dryer_s_plus/"
   },
   {
     "cat": "circulator",
@@ -5271,6 +5481,36 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fra-kudenmart%2Ffh-vx5726by-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fra-kudenmart%2Ffh-vx5726by-w%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HHD8DMTP?tag=tanosiikitaic-22",
     "officialUrl": "https://www.corona.co.jp/heating/fanheater/vx/lineup.html"
+  },
+  {
+    "cat": "humidifier",
+    "maker": "山善",
+    "model": "EZ-HMA550",
+    "name": "ハイブリッド式加湿器 5L",
+    "price": 9980,
+    "size": [
+      "s",
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.8,
+      "power": 1.9,
+      "care": 2,
+      "eco": 1.8,
+      "compact": 2,
+      "multi": 2
+    },
+    "point": "プレハブ洋室14畳まで。湿度センサー付きのハイブリッド式が1万円以下",
+    "features": [
+      "加湿量 最大約500mL/h（プレハブ洋室14畳・木造8.5畳まで）",
+      "タンク5L・ふたを開けずに上から給水",
+      "湿度センサーで40/50/60%に自動調節",
+      "アロマトレイ・切タイマー1〜8時間"
+    ],
+    "img": "https://tshop.r10s.jp/yamazenkaden/cabinet/pc_sub/096/t1u39-07.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2F1440589%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2F1440589%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0HH8RZ6NT?tag=tanosiikitaic-22",
+    "officialUrl": "https://book.yamazen.co.jp/product/detail/I00009252"
   },
   {
     "cat": "humidifier",
