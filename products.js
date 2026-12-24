@@ -5083,7 +5083,7 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2,
       "power": 1.8,
       "care": 1,
       "eco": 3,

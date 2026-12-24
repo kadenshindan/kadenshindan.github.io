@@ -653,6 +653,9 @@ const FOCUS_Q = {
 
 // ジャンルごとに言葉を変える重視ポイント（2026-12-24）。ケトルの「おいしさ」は何を指すか分かりにくく、「多機能」とも結果がほぼ同じだった
 const FOCUS_LABEL_CAT = {
+  // null は「選択肢に出さない」。ドライヤーは騒音の公表値がほとんど無く、静かさを比べる根拠がない（2026-12-24）
+  dryer: { quiet: null, power: { sub:"髪が早く乾くこと" }, care: { sub:"髪へのやさしさ・仕上がり" } },
+  toothbrush: { power: { sub:"しっかり磨けること" }, care: { sub:"歯ぐきへのやさしさ・仕上がり" } },
   kettle: {
     power: { label:"コーヒー・お茶の淹れやすさ", sub:"細い注ぎ口で、ねらった所に注げる" },
     multi: { label:"温度調節・保温", sub:"沸かす温度を選べる・冷めにくい" },
@@ -660,7 +663,7 @@ const FOCUS_LABEL_CAT = {
 };
 function focusOpts(cat) {
   const over = FOCUS_LABEL_CAT[cat] || {};
-  return FOCUS_Q[CAT_GROUPS[cat]].opts.map(o => over[o.value] ? Object.assign({}, o, over[o.value]) : o);
+  return FOCUS_Q[CAT_GROUPS[cat]].opts.filter(o => over[o.value] !== null).map(o => over[o.value] ? Object.assign({}, o, over[o.value]) : o);
 }
 
 // Q4: 予算 — カテゴリごとに金額帯を変える [下限ライン, 中間ライン]
@@ -922,7 +925,7 @@ function scoreProduct(p) {
   if (answers.focus2 && answers.focus2 !== "none") d.focus += (p.focus[answers.focus2] || 0) * 1.5;
   // 選ばなかった重視ポイントも、ごく小さく（0.1倍）足す（2026-12-24）。
   // 選んだポイントが並んだときに、値段だけでなく「ほかの面でも優れているほう」を上に出すため。
-  for (const k in p.focus) if (k !== answers.focus && k !== answers.focus2) d.other += p.focus[k] * 0.1;
+  for (const { value: k } of focusOpts(answers.cat)) if (k !== answers.focus && k !== answers.focus2) d.other += (p.focus[k] || 0) * 0.1;
   // ランキング記事の1〜3位には少しだけ加点する（2026-12-24）。記事の1位が診断では一度も1位にならない、という食い違いを防ぐ
   if (p.rank) d.other += [0, 0.5, 0.3, 0.2][p.rank] || 0;
   if (answers.budget === 0) {
