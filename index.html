@@ -34,7 +34,7 @@
   }
 }
 </script>
-<meta name="description" content="5つの質問に答えるだけで、あなたにぴったりの家電が見つかる無料診断。サーキュレーター・除湿機・空気清浄機・暖房器具・掃除機・炊飯器・ドライヤー・布団乾燥機・電子レンジなど14カテゴリ・180点以上の人気家電から、部屋の広さ・重視ポイント・予算に合わせて最適な1台をおすすめします。">
+<meta name="description" content="5つの質問に答えるだけで、あなたにぴったりの家電が見つかる無料診断。除湿機・空気清浄機・暖房・掃除機・炊飯器・ドライヤー・布団乾燥機・電子レンジ・衣類スチーマーなど15カテゴリ・200点以上の人気家電から、部屋の広さ・重視ポイント・予算に合わせて最適な1台をおすすめします。">
 <link rel="canonical" href="https://kadenshindan.com/">
 <meta property="og:title" content="ぴったり家電診断｜あなたに合う家電が30秒でわかる">
 <meta property="og:description" content="5つの質問に答えるだけ。条件に合った家電がランキング形式で見つかる無料診断サイト。">
@@ -497,6 +497,7 @@
         <a href="/osusume-heater.html">暖房器具</a>
         <a href="/osusume-futon.html">布団乾燥機</a>
         <a href="/osusume-microwave.html">電子レンジ</a>
+        <a href="/osusume-steamer.html">衣類スチーマー・アイロン</a>
       </div>
     </div>
 
@@ -518,7 +519,7 @@
         <a href="/hikaku-roomba-105-205.html">ルンバMiniの2機種の違い</a>
         <a href="/hikaku-yhvx120-p180yx.html">パナソニックと三菱の除湿機の違い</a>
       </div>
-      <a class="allink" href="/kiji.html">記事一覧をすべて見る（全75本）→</a>
+      <a class="allink" href="/kiji.html">記事一覧をすべて見る（全79本）→</a>
     </div>
 
     <div class="accbox">
@@ -533,7 +534,7 @@
     <p style="margin-bottom:22px;">だからこの診断では、メーカー名を聞きません。部屋の広さ・重視すること・予算だけで、日本のメーカーも海外のメーカーも同じ基準で並べます。（<a href="/policy.html" style="color:var(--main-dark);">運営者について</a>）</p>
     <h2 style="font-size:0.95rem; color:var(--text); padding-left:10px; border-left:4px solid var(--main); margin-bottom:8px;">家電診断とは</h2>
     <p style="margin-bottom:8px;">「家電診断」は、カテゴリ・部屋の広さ(人数)・重視ポイント（1番目・2番目）・予算の5つの質問（ドライヤーは人数を聞かないので4つ）に答えるだけで、あなたの条件に合った家電をランキング形式で紹介する無料の診断サービスです。</p>
-    <p>対応カテゴリはサーキュレーター、扇風機、除湿機、空気清浄機、加湿器、暖房器具、コードレス掃除機、ロボット掃除機、炊飯器、電気ケトル、ドライヤー、電動歯ブラシ、布団乾燥機、電子レンジの14ジャンル・<span id="pcount">190</span>商品。専門メディアや価格比較サイトの評価を参考に、毎週確認している楽天市場の実勢価格とあわせて掲載しています。静音性重視、お手入れのしやすさ重視、省エネ重視など、こだわりに合わせた1台がすぐに見つかります。</p>
+    <p>対応カテゴリはサーキュレーター、扇風機、除湿機、空気清浄機、加湿器、暖房器具、コードレス掃除機、ロボット掃除機、炊飯器、電気ケトル、ドライヤー、電動歯ブラシ、布団乾燥機、電子レンジ、衣類スチーマー・アイロンの15ジャンル・<span id="pcount">205</span>商品。専門メディアや価格比較サイトの評価を参考に、毎週確認している楽天市場の実勢価格とあわせて掲載しています。静音性重視、お手入れのしやすさ重視、省エネ重視など、こだわりに合わせた1台がすぐに見つかります。</p>
   </section>
 </main>
 
@@ -556,6 +557,7 @@ const CAT_NAMES = {
   heater: "暖房器具",
   futon: "布団乾燥機",
   microwave: "電子レンジ",
+  steamer: "衣類スチーマー・アイロン",
 };
 
 // カテゴリ→質問グループ
@@ -565,10 +567,11 @@ const CAT_GROUPS = {
   ricecooker:"kitchen", kettle:"kitchen", microwave:"kitchen",
   dryer:"beauty", toothbrush:"beauty",
   futon:"futon",
+  steamer:"steamer",
 };
 
 // 結果画面で「2問目」を何と呼ぶか（2026-11-20: 炊飯器などでも「部屋の広さ」と出ていたのを、グループごとの言葉に直した）
-const SIZE_WORD = { air:"部屋の広さ", clean:"住まいの広さ", kitchen:"使う人数", beauty:"使う人数", futon:"布団の大きさ" };
+const SIZE_WORD = { air:"部屋の広さ", clean:"住まいの広さ", kitchen:"使う人数", beauty:"使う人数", futon:"布団の大きさ", steamer:"使い方" };
 function sizeWord() { return SIZE_WORD[CAT_GROUPS[answers.cat]] || "部屋の広さ"; }
 
 // Q2: 規模(s/m/l) — グループごとに聞き方を変える
@@ -598,6 +601,12 @@ const SIZE_Q = {
     { label:"シングル1組", sub:"一人用の布団・ベッド", value:"s" },
     { label:"ダブルサイズ", sub:"大きめの布団を1組", value:"m" },
     { label:"2組を同時に", sub:"家族や子どもの布団もまとめて", value:"l" },
+  ]},
+  // 衣類スチーマー・アイロン（2026-12-25追加）: 広さの代わりに、使い方を聞く（s=吊るして、m=アイロン台で、l=両方）
+  steamer: { title:"どんなふうに使いますか？", opts:[
+    { label:"ハンガーにかけたまま", sub:"着る前に、サッとシワを伸ばしたい", value:"s" },
+    { label:"アイロン台でしっかり", sub:"シャツやズボンをまとめて仕上げたい", value:"m" },
+    { label:"1台で両方", sub:"ふだんは吊るして、ときどきプレスも", value:"l" },
   ]},
 };
 
@@ -655,6 +664,15 @@ const FOCUS_Q = {
     { label:"速さ", sub:"短時間でぽかぽか・カラッと", value:"power" },
     { label:"静かさ", sub:"寝る前や夜でも気にならない", value:"quiet" },
     { label:"しまいやすさ", sub:"小さく軽く、置き場所に困らない", value:"compact" },
+  ]},
+  // 衣類スチーマー・アイロン（2026-12-25追加）。点数の根拠は automation/focus-spec.json（立ち上がり秒・スチーム量・タンク・重さ）
+  steamer: { title:"いちばん重視するポイントは？", opts:[
+    { label:"立ち上がりの速さ", sub:"朝、すぐに使い始めたい", value:"quiet" },
+    { label:"スチームの多さ", sub:"厚手の服にもたっぷり当てたい", value:"power" },
+    { label:"軽さ", sub:"腕が疲れにくいものがいい", value:"compact" },
+    { label:"続けて使える長さ", sub:"水を足さずに何着もかけたい", value:"care" },
+    { label:"コスパ", sub:"価格と性能のバランス", value:"eco" },
+    { label:"機能の多さ", sub:"コードレス・温度調節・折り目つけなど", value:"multi" },
   ]},
 };
 
@@ -754,6 +772,7 @@ const CAT_BUDGETS = {
   heater:[10000,30000,45000],
   futon:[12000,16000,25000],
   microwave:[15000,40000,90000],
+  steamer:[7000,10000,17000],
 };
 
 function fmtYen(n) {
@@ -790,6 +809,7 @@ const CAT_Q = { title:"どの家電をお探しですか？", key:"cat", grid:tr
   { label:"暖房器具", sub:"足元・脱衣所・寝室の寒さ対策", value:"heater" },
   { label:"布団乾燥機", sub:"冷えた布団・ダニ・花粉の季節に", value:"futon" },
   { label:"電子レンジ", sub:"単機能からオーブンレンジまで", value:"microwave" },
+  { label:"衣類スチーマー", sub:"服のシワ伸ばしに。アイロンも", value:"steamer" },
 ]};
 
 // ===== 状態 =====
@@ -903,6 +923,8 @@ function sizeGap(p) {
 function fitTier(p) {
   // 布団乾燥機（2026-11-20）: 「2組を同時に」はノズル2本の機種でしかできない（物理的な制約）ので、1組用は後ろへ回す
   if (answers.cat === "futon") return (answers.size === "l" && !p.size.includes("l")) ? 1 : 0;
+  // 衣類スチーマー・アイロン（2026-12-25）: 吊るして使う専用の機種はプレスができず、アイロンは吊るしたままの使い方が主ではない。使い方に合わない機種は後ろへ回す
+  if (answers.cat === "steamer") return p.size.includes(answers.size) ? 0 : 1;
   if (!AIR_CATS[answers.cat]) return 0;
   // 2026-11-12: 「パワー・性能」を1番目か2番目に選んだ人にも、体を暖める器具は答えにならないので後ろへ回す。
   if (p.spot) return (answers.size === "s" && answers.focus !== "power" && answers.focus2 !== "power") ? 0 : 1;

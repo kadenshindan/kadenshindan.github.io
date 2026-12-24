@@ -5735,5 +5735,464 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fblueair%2Fb-110158%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fblueair%2Fb-110158%2F",
     "amazon": "https://www.amazon.co.jp/dp/B08KPHFLYV?tag=tanosiikitaic-22",
     "officialUrl": "https://store.blueair.jp/category/BLUE_MAX/110158.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "パナソニック",
+    "model": "NI-FS70C",
+    "name": "衣類スチーマー",
+    "price": 13800,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 3,
+      "power": 1.8,
+      "care": 2.7,
+      "eco": 2,
+      "compact": 3,
+      "multi": 2
+    },
+    "rank": 1,
+    "point": "約15秒で立ち上がる、約630gの軽い衣類スチーマー",
+    "features": [
+      "立ち上がり 約15秒",
+      "スチーム量 平均約15g/分・360°どの向きでも出る",
+      "本体約630g・タンク約130mL（連続約8分）",
+      "温度3段階。アイロン面でプレスもできる2WAY",
+      "コード付き（約2.5m）・消費電力950W"
+    ],
+    "img": "https://tshop.r10s.jp/a-price/cabinet/pics/761/4550719157329.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4550719157329%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4550719157329%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-FS70C&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/iron/products/NI-FS70C.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "東芝",
+    "model": "TAS-X80",
+    "name": "コードレス衣類スチーマー La・Coo S",
+    "price": 11980,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 2,
+      "care": 2.7,
+      "eco": 2,
+      "compact": 2.9,
+      "multi": 3
+    },
+    "rank": 2,
+    "point": "コードを外しても使える。1台4役の衣類スチーマー",
+    "features": [
+      "コード付きでもコードレスでも使える",
+      "スチーム量 平均約20g/分（コードレス時は約11g/分）",
+      "立ち上がり 約26秒（コード付き時）",
+      "本体約650g（コードレス時）・タンク約130mL",
+      "温度3段階・アイロンとしても使える・消費電力1200W"
+    ],
+    "img": "https://tshop.r10s.jp/a-price/cabinet/pics/999/4904530136269.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4904530136269%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4904530136269%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20TAS-X80&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.toshiba-lifestyle.com/jp/irons/tas-x80"
+  },
+  {
+    "cat": "steamer",
+    "maker": "日立",
+    "model": "CSI-RX71",
+    "name": "衣類スチーマー",
+    "price": 12444,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.9,
+      "power": 1.9,
+      "care": 2.7,
+      "eco": 2,
+      "compact": 2,
+      "multi": 3
+    },
+    "rank": 3,
+    "point": "ズボンの折り目もつけられる、はさむ部品つき",
+    "features": [
+      "はさんで折り目をつける「プレスアタッチメント」つき",
+      "スチーム量 平均約16g/分（高温設定時）",
+      "連続スチーム 高温で約8分／中温で約15分",
+      "温度3段階（約110・140・170℃）・立ち上がり約30秒",
+      "本体約690g・タンク約130mL・消費電力950W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001029/4526044017508_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4526044017508%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokka-com%2F4526044017508%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%97%A5%E7%AB%8B%20CSI-RX71&tag=tanosiikitaic-22",
+    "officialUrl": "https://kadenfan.hitachi.co.jp/steamer/csi-rx71/"
+  },
+  {
+    "cat": "steamer",
+    "maker": "ティファール",
+    "model": "DT7131J0",
+    "name": "衣類スチーマー アクセススチーム イージー",
+    "price": 7992,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 3,
+      "power": 2.9,
+      "care": 2,
+      "eco": 3,
+      "compact": 1,
+      "multi": 1
+    },
+    "point": "約15秒で立ち上がり、毎分21gのスチームが7千円台",
+    "features": [
+      "立ち上がり 約15秒",
+      "スチーム量 平均21g/分",
+      "連続運転 約7分・タンク150mL",
+      "本体約0.91kg・コード約3m",
+      "ハンガーにかけて使う専用タイプ（プレスはできない）・消費電力1400W"
+    ],
+    "img": "https://tshop.r10s.jp/denkichiweb/cabinet/09822940/3121040088777_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatie%2Ft-fal-238%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatie%2Ft-fal-238%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20DT7131J0&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/accesssteam-easy-1830008877/"
+  },
+  {
+    "cat": "steamer",
+    "maker": "ツインバード",
+    "model": "SA-4098W",
+    "name": "はさめる衣類スチーマー",
+    "price": 9980,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.8,
+      "power": 2,
+      "care": 3,
+      "eco": 2,
+      "compact": 1.8,
+      "multi": 3
+    },
+    "point": "スチーム・アイロン・はさんでプレスの3WAY",
+    "features": [
+      "生地をはさんで、アイロン台なしで折り目がつく",
+      "スチーム量 約20g/分",
+      "タンク約200mLで約10分続けて使える",
+      "本体約865g・かけ面温度約140℃",
+      "衣類ブラシつき・消費電力1000W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001659/4975058409814_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4975058409814%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4975058409814%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%84%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%83%89%20SA-4098W&tag=tanosiikitaic-22",
+    "officialUrl": "https://store.twinbird.jp/products/sa4098"
+  },
+  {
+    "cat": "steamer",
+    "maker": "ティファール",
+    "model": "DT8732J0",
+    "name": "衣類スチーマー ピュアフォース",
+    "price": 13780,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 1.9,
+      "power": 3,
+      "care": 2.9,
+      "eco": 1,
+      "compact": 0.6,
+      "multi": 2
+    },
+    "point": "この中でいちばん多い、毎分25gのスチーム",
+    "features": [
+      "スチーム量 平均25g/分（レベル4使用時）",
+      "スチームは4段階＋ブーストモード",
+      "連続運転 約12分（レベル1使用時）・タンク180mL",
+      "本体約1.15kg・立ち上がり約35秒",
+      "ハンガーにかけて使う専用タイプ・消費電力1400W"
+    ],
+    "img": "https://tshop.r10s.jp/dejikura/cabinet/ir039/3121040097823.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdejikura%2F3121040097823%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdejikura%2F3121040097823%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20DT8732J0&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/pureforce-1830009782/"
+  },
+  {
+    "cat": "steamer",
+    "maker": "パナソニック",
+    "model": "NI-GS420",
+    "name": "衣類スチーマー",
+    "price": 8140,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 1.9,
+      "power": 1.9,
+      "care": 2,
+      "eco": 2,
+      "compact": 0.9,
+      "multi": 1
+    },
+    "point": "毎分約18gのスチームで、タンクも約160mL",
+    "features": [
+      "スチーム量 平均約18g/分",
+      "タンク約160mLで連続約8分",
+      "立ち上がり 約30秒",
+      "本体約950g・コード約2.5m",
+      "ハンガーにかけて使うタイプ・消費電力1400W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001520/4550719025918_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719025918%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719025918%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-GS420&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/iron/products/NI-GS420.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "パナソニック",
+    "model": "NI-FS40C",
+    "name": "衣類スチーマー",
+    "price": 6980,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.9,
+      "power": 1,
+      "care": 0.6,
+      "eco": 3,
+      "compact": 2.9,
+      "multi": 1
+    },
+    "point": "7千円以下で、スチームとプレスの両方ができる",
+    "features": [
+      "ハンガーのままスチーム、アイロン面でプレスもできる2WAY",
+      "スチーム量 平均約11g/分",
+      "立ち上がり 約30秒",
+      "本体約670g・タンク約50mL（連続約4分）",
+      "温度は約160℃のみ・消費電力950W"
+    ],
+    "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000017/4550719157350_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-FS40C&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/iron/products/NI-FS40C.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "東芝",
+    "model": "TAS-MV8",
+    "name": "衣類スチーマー La・Coo S",
+    "price": 6930,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.9,
+      "power": 1,
+      "care": 1.6,
+      "eco": 3,
+      "compact": 3,
+      "multi": 2
+    },
+    "point": "約640gで7千円以下。強めのショットも出せる",
+    "features": [
+      "スチーマーとアイロンの2WAY",
+      "スチーム量 最大約11g/分・一気に出す「倍増ショット」つき",
+      "立ち上がり 約30秒",
+      "本体約640g・タンク約70mL（最長約6分20秒）",
+      "温度は「中」のみ・自動で切れる機能はなし・消費電力950W"
+    ],
+    "img": "https://tshop.r10s.jp/premoa/cabinet/pics/1025/4904530136283.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4904530136283%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4904530136283%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20TAS-MV8&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.toshiba-lifestyle.com/jp/irons/tas-mv8"
+  },
+  {
+    "cat": "steamer",
+    "maker": "ティファール",
+    "model": "DT1034J0",
+    "name": "衣類スチーマー アクセススチーム コンパクト",
+    "price": 5480,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 1,
+      "power": 1.9,
+      "care": 0.9,
+      "eco": 3,
+      "compact": 2.9,
+      "multi": 2
+    },
+    "point": "折りたためて、旅行や出張にも持っていける",
+    "features": [
+      "本体を折りたためる・携帯ポーチつき",
+      "スチーム量 平均16g/分",
+      "本体約670g・タンク70mL（連続約4分）",
+      "立ち上がり 約40秒",
+      "ハンガーにかけて使う専用タイプ・消費電力1100W"
+    ],
+    "img": "https://tshop.r10s.jp/ddshop/cabinet/16/3121040092231.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fddshop%2F3121040092231%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fddshop%2F3121040092231%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20DT1034J0&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/accesssteam-compact-1830009223/"
+  },
+  {
+    "cat": "steamer",
+    "maker": "東芝",
+    "model": "TA-FDX670",
+    "name": "コードレススチームアイロン La・Coo",
+    "price": 9791,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.7,
+      "power": 2.6,
+      "care": 2.8,
+      "eco": 2,
+      "compact": 1.7,
+      "multi": 3
+    },
+    "point": "スチームが多く、約50秒で使い始められる",
+    "features": [
+      "コードレス・途中で戻さず最長約3分スチームが続く",
+      "スチーム量 平均約13g/分（59個の穴から出る）",
+      "立ち上がり 最短約50秒（低）／約80秒（高）",
+      "本体約0.95kg・外せるタンク約160mL",
+      "温度3段階・吊るした服への「ショット」つき・1400W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001239/4904530129087_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4904530129087%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4904530129087%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20TA-FDX670&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.toshiba-lifestyle.com/jp/irons/ta-fdx670"
+  },
+  {
+    "cat": "steamer",
+    "maker": "パナソニック",
+    "model": "NI-WL410",
+    "name": "コードレススチームアイロン",
+    "price": 7875,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.6,
+      "power": 1.6,
+      "care": 2.6,
+      "eco": 2,
+      "compact": 1.6,
+      "multi": 2
+    },
+    "point": "前後どちらにもかけやすい形で7千円台",
+    "features": [
+      "前も後ろもとがった「Wヘッド」で、前後左右に動かしやすい",
+      "スチーム量 平均約9.5g/分・最長約180秒",
+      "立ち上がり 約60秒",
+      "本体約1.0kg・外せるタンク120mL",
+      "コードレス・消費電力1400W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001680/4550719160770_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160770%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160770%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-WL410&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/iron/products/NI-WL410.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "パナソニック",
+    "model": "NI-WL710",
+    "name": "コードレススチームアイロン",
+    "price": 15985,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 0.6,
+      "power": 2.6,
+      "care": 2.8,
+      "eco": 1,
+      "compact": 0.7,
+      "multi": 3
+    },
+    "point": "低い温度でもスチームが使える上位機",
+    "features": [
+      "スチーム量 平均約13g/分（最大約15g/分）・全温度でスチーム",
+      "霧吹き（マイクロスプレー）つき",
+      "「Wヘッド」で前後左右に動かしやすい",
+      "本体約1.1kg・外せるタンク160mL・立ち上がり約100秒",
+      "コードレス・切り忘れ防止・消費電力1400W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001710/4550719160701_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160701%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719160701%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-WL710&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/iron/products/NI-WL710.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "パナソニック",
+    "model": "NI-QL301",
+    "name": "コードレススチームアイロン",
+    "price": 7700,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 2.6,
+      "power": 0.6,
+      "care": 1,
+      "eco": 2,
+      "compact": 2.6,
+      "multi": 2
+    },
+    "point": "約750gと軽く、片手で扱いやすいコードレス",
+    "features": [
+      "本体約750g",
+      "立ち上がり 約50秒（高温）",
+      "スチーム量 平均約5g/分・最長約1分30秒・タンク約80mL",
+      "吊るした服への「ハンガーショット」つき",
+      "コードレス・消費電力1400W"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001871/4550719183458_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719183458%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719183458%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20NI-QL301&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/iron/products/NI-QL301.html"
+  },
+  {
+    "cat": "steamer",
+    "maker": "アイリスオーヤマ",
+    "model": "IRN-CL20C",
+    "name": "コードレススチームアイロン",
+    "price": 4583,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.8,
+      "power": 0.8,
+      "care": 1.9,
+      "eco": 3,
+      "compact": 2.8,
+      "multi": 1
+    },
+    "point": "5千円以下・約0.7kgのコードレスアイロン",
+    "features": [
+      "本体約0.7kg",
+      "タンク約140mL",
+      "温度は約110〜190℃で調節できる",
+      "かけ面はセラミックコーティング",
+      "スチーム量の公表値はなし・消費電力1200W"
+    ],
+    "img": "https://tshop.r10s.jp/nafco/cabinet/item332/n20761103_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4967576830263%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4967576830263%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20IRN-CL20C&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/home-appliances/iron-steamer/cordless-iron/iron-cordless-cl30c"
   }
 ];
