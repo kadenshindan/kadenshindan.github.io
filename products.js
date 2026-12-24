@@ -19,6 +19,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 1
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/irisplaza-r/cabinet/description_home02/kogata/imgrc0110314610.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F274315%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F274315%2F",
     "point": "静音とパワーを両立した定番DCモデル",
@@ -50,6 +51,7 @@ const PRODUCTS = [
       "compact": 1.9,
       "multi": 2
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/siroca/cabinet/sf-16a351/imgrc0124102990.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4589919849260%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4589919849260%2F",
     "point": "3D首振り＋衣類乾燥モード搭載の新モデル",
@@ -170,6 +172,7 @@ const PRODUCTS = [
       "compact": 1.8,
       "multi": 2
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/jism/cabinet/0068/4550719157718.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fandonya%2Ff-c339d-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fandonya%2Ff-c339d-w%2F",
     "point": "9枚羽根の1/fゆらぎ＋温度センサー",
@@ -201,6 +204,7 @@ const PRODUCTS = [
       "compact": 1.6,
       "multi": 2
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/702/4560330111532.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4560330111532%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4560330111532%2F",
     "point": "自然界の風を再現した高級扇風機の代名詞",
@@ -321,6 +325,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 2
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/fansfactory/cabinet/images258/4974305232533_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetprice%2Fx420tp%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetprice%2Fx420tp%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HGF5B9D8?tag=tanosiikitaic-22",
@@ -383,6 +388,7 @@ const PRODUCTS = [
       "compact": 2.6,
       "multi": 2
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9193/4906128569336.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128569336%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128569336%2F",
     "point": "一人暮らしの部屋干しにちょうどいい定番機",
@@ -413,6 +419,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 2
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/kaden-sakura/cabinet/gazou82/cv-u71-w.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550556189699%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550556189699%2F",
     "point": "プラズマクラスターで部屋干し臭も抑える",
@@ -473,6 +480,7 @@ const PRODUCTS = [
       "compact": 0.6,
       "multi": 2
     },
+    "rank": 3,
     "img": "https://tshop.r10s.jp/jyupro/cabinet/kaden9/mj-p180zx-w.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4573637000478%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4573637000478%2F",
     "point": "18L/日級のパワーで家族の部屋干しも一気に乾く",
@@ -532,6 +540,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 3
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/12627487/4550556176194_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4550556176194%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4550556176194%2F",
     "point": "迷ったらこれ、加湿もできる国民的定番機",
@@ -592,6 +601,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001872/4573535556954_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4573535556954%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4573535556954%2F",
     "point": "加湿なしで〜16畳（新基準）、5.8kgの軽量ストリーマ空気清浄機",
@@ -622,6 +632,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
+    "rank": 3,
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9099/4549980751855.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4549980751855%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4549980751855%2F",
     "point": "花粉撃退気流と上質な加湿にこだわる人へ",
@@ -652,6 +663,7 @@ const PRODUCTS = [
       "compact": 2.7,
       "multi": 3
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/jism/cabinet/0033/5025155082423.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F5025155082423-21-46756-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F5025155082423-21-46756-n%2F",
     "point": "1.5kgの軽さにダイソンの吸引力",
@@ -682,6 +694,7 @@ const PRODUCTS = [
       "compact": 2.8,
       "multi": 2
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9174/4549873218595.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4549873218595%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4549873218595%2F",
     "point": "スティック時1.1kg（本体のみ0.8kg）の軽さで毎日の掃除が苦にならない",
@@ -772,6 +785,7 @@ const PRODUCTS = [
       "compact": 2.6,
       "multi": 2
     },
+    "rank": 3,
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001444/5025155116425_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F5025155116425%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F5025155116425%2F",
     "point": "本体3.8cm・全方位に動く世界最スリム",
@@ -950,6 +964,7 @@ const PRODUCTS = [
       "compact": 0.9,
       "multi": 2
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/yas-online/cabinet/11334967/4974305232342.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974305232342%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974305232342%2F",
     "point": "人気機NW-QB10と仕様が同じ2026年9月発売の後継機",
@@ -980,6 +995,7 @@ const PRODUCTS = [
       "compact": 0.8,
       "multi": 2
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/den-mart/cabinet/item_photo3/6a100e049fb1c.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4904710443415%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4904710443415%2F",
     "point": "圧力IHでもちもち食感、手入れもラク",
@@ -1100,6 +1116,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 1
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9125/3045387293079.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcamp-link%2Fcl-3045387293079%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fcamp-link%2Fcl-3045387293079%2F",
     "point": "カップ1杯約1分で沸く1.2Lの定番",
@@ -1130,6 +1147,7 @@ const PRODUCTS = [
       "compact": 2.6,
       "multi": 1
     },
+    "rank": 3,
     "img": "https://tshop.r10s.jp/payoff/cabinet/muryou_07/b07854.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fendless02%2F4974305230799%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fendless02%2F4974305230799%2F",
     "point": "カップ1杯約60秒の速さとデザイン性を両立",
@@ -1250,6 +1268,7 @@ const PRODUCTS = [
       "compact": 1.7,
       "multi": 2
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/panasonic-store/cabinet/banner/thumb/eh-na0k_004.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549980975022%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549980975022%2F",
     "point": "高浸透ナノイーでうるおい最高峰",
@@ -1312,6 +1331,7 @@ const PRODUCTS = [
       "compact": 2.9,
       "multi": 2
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000042/4981747085443_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4981747085443%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4981747085443%2F",
     "point": "約375gの軽量ボディに温冷自動切替を搭載したコスパ機",
@@ -1342,6 +1362,7 @@ const PRODUCTS = [
       "compact": 2.6,
       "multi": 2
     },
+    "rank": 3,
     "point": "小型軽量で持ち運びやすく、100〜240Vで海外でも使える",
     "features": [
       "従来のダイソンドライヤーより32%小さく25%軽い",
@@ -1403,6 +1424,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 0.8
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/trend-line-store/cabinet/imgrc0117273484.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrend-line-store%2F8710103994473%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrend-line-store%2F8710103994473%2F",
     "point": "音波水流で歯ぐきにやさしい定番機",
@@ -1433,6 +1455,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 1.8
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_379/4210201442196_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4210201442196%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4210201442196%2F",
     "point": "回転式のパワフル洗浄で磨き残しなし",
@@ -1552,6 +1575,7 @@ const PRODUCTS = [
       "compact": 1.8,
       "multi": 2
     },
+    "rank": 3,
     "point": "静音と美しいデザインの高級サーキュレーター",
     "features": [
       "寝室でも気にならない静音性",
@@ -1611,6 +1635,7 @@ const PRODUCTS = [
       "compact": 1.6,
       "multi": 2
     },
+    "rank": 3,
     "point": "プラズマクラスターで空気もきれいにするDC扇",
     "features": [
       "プラズマクラスター7000搭載",
@@ -1700,6 +1725,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
+    "rank": 2,
     "point": "上からも注げる「どっちも給水」。ハイブリッド式で電気代も控えめ",
     "features": [
       "加湿量 強550mL/h／静音200mL/h・タンク約4.0L",
@@ -2033,6 +2059,7 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 3
     },
+    "rank": 3,
     "point": "世界最小クラスがさらにパワフルに、狭い部屋・家具の多い家に",
     "features": [
       "6000Paの強力吸引（前モデルの2倍）",
@@ -2063,6 +2090,7 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 2
     },
+    "rank": 1,
     "point": "ルンバ史上最小。家具の下やすき間に入り込む入門機",
     "features": [
       "ルンバ史上最小の本体 24.5×24.5×高さ9.2cm・約2kg",
@@ -2452,6 +2480,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
+    "rank": 3,
     "point": "大容量×静音×お手入れ簡単の最上位",
     "features": [
       "広いリビング向けの大加湿量",
@@ -2662,6 +2691,7 @@ const PRODUCTS = [
       "compact": 1.8,
       "multi": 3
     },
+    "rank": 2,
     "point": "3万円台で自動ゴミ収集付きの高コスパ",
     "features": [
       "8000Paの強力吸引",
@@ -2692,6 +2722,7 @@ const PRODUCTS = [
       "compact": 0.7,
       "multi": 2
     },
+    "rank": 3,
     "point": "圧力とスチームで外硬内軟の炊き上がり",
     "features": [
       "圧力＋スチームの合わせ技",
@@ -2781,6 +2812,7 @@ const PRODUCTS = [
       "compact": 2.9,
       "multi": 1
     },
+    "rank": 2,
     "point": "蒸気を抑えた安全設計のコンパクトケトル",
     "features": [
       "蒸気を抑える省スチーム設計",
@@ -3785,6 +3817,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 1.8
     },
+    "rank": 3,
     "point": "AI磨きガイド付きのiOシリーズ中位機",
     "features": [
       "遠心マイクロモーションの磨き心地",
@@ -4087,6 +4120,7 @@ const PRODUCTS = [
       "compact": 0.8,
       "multi": 3
     },
+    "rank": 1,
     "img": "https://tshop.r10s.jp/selectkoh/cabinet/11307696/imgrc0179154750.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectkoh%2Fwho836%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectkoh%2Fwho836%2F",
     "point": "暖房と加湿を1台で。加湿量650mL/hは電気温風機クラス最大級",
@@ -4271,6 +4305,7 @@ const PRODUCTS = [
       "compact": 0.6,
       "multi": 1
     },
+    "rank": 3,
     "img": "https://tshop.r10s.jp/delonghi/cabinet/06618479/item/0108156301/imgrc0107005791.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0108156301%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0108156301%2F",
     "point": "風が出ないから乾燥しにくい。表面温度 約80℃のやけどしにくい設計",
@@ -4302,6 +4337,7 @@ const PRODUCTS = [
       "compact": 1.8,
       "multi": 1
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_500/4906128560937_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-rainbow%2F4906128560937%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-rainbow%2F4906128560937%2F",
     "point": "シーズヒーターの遠赤外線でからだのしんまで温かい。省エネ機能も充実",
@@ -4427,6 +4463,7 @@ const PRODUCTS = [
       "compact": 1.9,
       "multi": 2
     },
+    "rank": 3,
     "point": "2組同時＋「寝ながらモード」付きの2026年モデル",
     "features": [
       "ノズル2本でふとん2組を同時に乾燥",
@@ -4457,6 +4494,7 @@ const PRODUCTS = [
       "compact": 1.9,
       "multi": 2
     },
+    "rank": 2,
     "point": "2組同時に使えるツインノズルが1万円台前半",
     "features": [
       "ノズル2本でふとん2組を同時に乾燥",
@@ -4546,6 +4584,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
+    "rank": 1,
     "point": "マットもホースも不要。象印で最大風量のパワフルモデル",
     "features": [
       "開いて差し込むだけ・マットもホースも不要",
@@ -5260,6 +5299,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
+    "rank": 1,
     "point": "庫内の手入れをラクにする「らくメンテ」付きの27L",
     "features": [
       "27Lのワイド＆フラット庫内（幅39cm）",
@@ -5290,6 +5330,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
+    "rank": 3,
     "point": "30Lの大容量を5万円台で。家族の料理にも余裕",
     "features": [
       "30Lのワイド＆フラット庫内",
@@ -5350,6 +5391,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
+    "rank": 2,
     "point": "ボタンひとつで両面こんがり。人気のビストロの26Lモデル",
     "features": [
       "26L・自動メニュー80",

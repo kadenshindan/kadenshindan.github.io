@@ -923,6 +923,8 @@ function scoreProduct(p) {
   // 選ばなかった重視ポイントも、ごく小さく（0.1倍）足す（2026-12-24）。
   // 選んだポイントが並んだときに、値段だけでなく「ほかの面でも優れているほう」を上に出すため。
   for (const k in p.focus) if (k !== answers.focus && k !== answers.focus2) d.other += p.focus[k] * 0.1;
+  // ランキング記事の1〜3位には少しだけ加点する（2026-12-24）。記事の1位が診断では一度も1位にならない、という食い違いを防ぐ
+  if (p.rank) d.other += [0, 0.5, 0.3, 0.2][p.rank] || 0;
   if (answers.budget === 0) {
     d.budget = 1;
   } else if (p.price <= answers.budget) {
@@ -1048,7 +1050,7 @@ function showResult(forcedModel) {
     escapeHtml(answers.focusLabel) + "」重視" + (answers.focus2 && answers.focus2 !== "none" ? "（次いで「" + escapeHtml(answers.focus2Label) + "」）" : "") + "というあなたの条件に、" + (tied ? "候補の中でもっとも高い点数でした。同じ点数の商品がほかにもあるため、その中で価格がいちばん安いこの商品を1位にしています。" : "候補の中でもっとも高くマッチしました。");
 
   document.getElementById("sbSizeRow").style.display = sizeQ(answers.cat) ? "" : "none";
-  document.getElementById("sbOther").textContent = fmtScore(winnerScore.other) + "（選ばなかったポイント分）";
+  document.getElementById("sbOther").textContent = fmtScore(winnerScore.other) + "（ほかの点・記事の順位）";
   document.getElementById("sbSizeLabel").textContent = sizeWord();
   document.getElementById("sbSize").textContent =
     fmtScore(winnerScore.size) + (winner.spot ? "（部屋ではなく体を直接あたためるタイプ）" : answers.cat === "futon" ? (winnerScore.size > 0 ? "（乾かしたい布団の大きさ・枚数に対応）" : "（布団の大きさ・枚数の対応は未確認）") : CAT_GROUPS[answers.cat] !== "air" ? (winnerScore.size > 0 ? "（" + sizeWord() + "の目安に合っています）" : "（" + sizeWord() + "の目安とは合っていません）") : winnerScore.size > 0 ? "（あなたの部屋の広さに対応）" : "（対応サイズ外）");
