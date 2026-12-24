@@ -702,7 +702,7 @@ const PRODUCTS = [
       "スティック時1.1kg・ハンディ時0.8kg",
       "高い所や隙間もラクに届く",
       "自走式ヘッドで軽い操作感",
-      "日本メーカーの安心感"
+      "運転時間は標準 約30分・強 約8分"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0GR4JYNTV?tag=tanosiikitaic-22",
     "officialUrl": "https://kadenfan.hitachi.co.jp/clean/lineup/pv-bl3p/feature01.html"
@@ -2336,7 +2336,7 @@ const PRODUCTS = [
       "歯科医推奨のヨコ磨きを再現",
       "付属の「歯間フィット」ブラシで歯と歯の間をケア",
       "W音波振動でパワフル洗浄",
-      "日本メーカーの安心感"
+      "防水（IPX7）・連続使用は約11〜22日間"
     ],
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_363/4550719010105_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F268989%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fwinkstore%2F268989%2F",
@@ -2425,7 +2425,7 @@ const PRODUCTS = [
       "DCモーターでなめらかな風量調整",
       "静音性に優れ寝室でも快適",
       "リモコン・タイマー付き",
-      "信頼の国内老舗ブランド"
+      "最大消費電力16W・本体3.5kg"
     ],
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9201/4904530144356.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530144356%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F4904530144356%2F",
@@ -2635,8 +2635,7 @@ const PRODUCTS = [
     "features": [
       "サイクロンの遠心分離でパワー持続",
       "本体のゴミはダストステーションに自動で収集",
-      "手元の動きにヘッドが連動して操作しやすい",
-      "国内メーカーの安心感"
+      "手元の動きにヘッドが連動して操作しやすい"
     ],
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/12405600/4904530134388_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530134388%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530134388%2F",
@@ -3118,7 +3117,7 @@ const PRODUCTS = [
       "夏に強いコンプレッサー式",
       "6L/日(60Hz)でワンルーム〜寝室に",
       "シンプルで使いやすい操作性",
-      "日本の老舗メーカー製"
+      "本体 約10kg・冷凍サイクルは3年保証"
     ],
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/1215/4963505218799.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4963505218799%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4963505218799%2F",
