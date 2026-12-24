@@ -13,9 +13,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 3,
+      "power": 2.7,
       "care": 2,
-      "eco": 3,
+      "eco": 2.6,
       "compact": 2,
       "multi": 1
     },
@@ -44,10 +44,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 3,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.6,
+      "compact": 1.9,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/siroca/cabinet/sf-16a351/imgrc0124102990.jpg",
@@ -74,11 +74,11 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 1,
+      "power": 0.8,
       "care": 3,
-      "eco": 2,
-      "compact": 3,
-      "multi": 1
+      "eco": 1.8,
+      "compact": 1.6,
+      "multi": 3
     },
     "img": "https://tshop.r10s.jp/shark/cabinet/renamethum/p10/fa222j_46off.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-surprise2%2F0622356326919%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-surprise2%2F0622356326919%2F",
@@ -105,7 +105,7 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 1,
       "care": 2,
-      "eco": 1,
+      "eco": 0.8,
       "compact": 3,
       "multi": 1
     },
@@ -133,10 +133,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 1,
-      "eco": 1,
-      "compact": 1,
+      "eco": 0.8,
+      "compact": 0.8,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/903/0043765010501.jpg",
@@ -163,11 +163,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.8,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
+      "eco": 2.6,
+      "compact": 1.8,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/jism/cabinet/0068/4550719157718.jpg",
@@ -194,11 +194,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.9,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
+      "eco": 2.7,
+      "compact": 1.6,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/702/4560330111532.jpg",
@@ -224,11 +224,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 1,
+      "quiet": 2.6,
+      "power": 3,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
+      "eco": 2.7,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "大風量なのに静かな、サーキュレーター兼用の扇風機",
@@ -254,11 +254,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 2,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.9,
+      "compact": 1.8,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/yamazenkaden/cabinet/main-img/018/main-r9w50.jpg",
@@ -284,11 +284,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 3,
       "care": 3,
-      "eco": 2,
-      "compact": 1,
+      "eco": 1.6,
+      "compact": 0.8,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9192_01/4526044017645_01.jpg",
@@ -314,10 +314,10 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 1,
-      "power": 3,
+      "quiet": 0.8,
+      "power": 1.9,
       "care": 3,
-      "eco": 1,
+      "eco": 0.7,
       "compact": 2,
       "multi": 2
     },
@@ -345,8 +345,8 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 1,
-      "power": 2,
+      "quiet": 0.8,
+      "power": 1.6,
       "care": 3,
       "eco": 1,
       "compact": 2,
@@ -377,10 +377,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.6,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9193/4906128569336.jpg",
@@ -440,7 +440,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 2,
       "eco": 2,
-      "compact": 2,
+      "compact": 2.6,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/matsuyoshi-web/cabinet/13834171/00364734.jpg",
@@ -466,11 +466,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 3,
       "power": 3,
       "care": 2,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.6,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/jyupro/cabinet/kaden9/mj-p180zx-w.jpg",
@@ -500,7 +500,7 @@ const PRODUCTS = [
       "power": 3,
       "care": 3,
       "eco": 3,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/jism/cabinet/0066/4906128578536.jpg",
@@ -526,11 +526,11 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 2.6,
       "care": 2,
-      "eco": 2,
+      "eco": 1.7,
       "compact": 2,
-      "multi": 2
+      "multi": 3
     },
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/12627487/4550556176194_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4550556176194%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4550556176194%2F",
@@ -555,10 +555,10 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 2,
+      "quiet": 2.9,
+      "power": 1.8,
       "care": 2,
-      "eco": 2,
+      "eco": 3,
       "compact": 3,
       "multi": 2
     },
@@ -586,9 +586,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.6,
       "care": 3,
-      "eco": 2,
+      "eco": 1.8,
       "compact": 1,
       "multi": 2
     },
@@ -616,9 +616,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.7,
       "care": 2,
-      "eco": 2,
+      "eco": 1.7,
       "compact": 1,
       "multi": 3
     },
@@ -648,8 +648,8 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 3,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 1.7,
+      "compact": 2.7,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/jism/cabinet/0033/5025155082423.jpg",
@@ -678,8 +678,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
+      "eco": 2.7,
+      "compact": 2.8,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9174/4549873218595.jpg",
@@ -708,8 +708,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 3,
       "care": 3,
-      "eco": 2,
-      "compact": 1,
+      "eco": 1.6,
+      "compact": 0.6,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/mobileshop1/cabinet/622356274975.jpg",
@@ -768,8 +768,8 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 3,
       "care": 2,
-      "eco": 1,
-      "compact": 3,
+      "eco": 0.8,
+      "compact": 2.6,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001444/5025155116425_1.jpg",
@@ -797,9 +797,9 @@ const PRODUCTS = [
     "focus": {
       "quiet": 2,
       "power": 3,
-      "care": 3,
+      "care": 2.9,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/dejikura/cabinet/ir024/6970135034697.jpg",
@@ -827,9 +827,9 @@ const PRODUCTS = [
     "focus": {
       "quiet": 2,
       "power": 3,
-      "care": 3,
+      "care": 2.9,
       "eco": 3,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/xiaomiofficial/cabinet/14067582/14281728/14281739/roll-1.jpg",
@@ -856,8 +856,8 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
-      "care": 3,
+      "power": 1.8,
+      "care": 2.6,
       "eco": 2,
       "compact": 3,
       "multi": 3
@@ -885,10 +885,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.7,
       "care": 3,
       "eco": 1,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/roborockjapandirect/cabinet/products/12574614/12574615/imgrc0130333896.jpg",
@@ -915,10 +915,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
-      "care": 3,
+      "power": 1.6,
+      "care": 2.6,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 2
     },
     "point": "3万円前後で、ゴミ捨てまで自動のレーザーマッピング機",
@@ -944,10 +944,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.6,
       "care": 2,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.9,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/yas-online/cabinet/11334967/4974305232342.jpg",
@@ -974,10 +974,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.9,
       "care": 3,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/den-mart/cabinet/item_photo3/6a100e049fb1c.jpg",
@@ -1004,10 +1004,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 2
     },
     "point": "2〜3人暮らしにちょうどいい圧力IH",
@@ -1034,7 +1034,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 1,
+      "power": 0.8,
       "care": 2,
       "eco": 3,
       "compact": 1,
@@ -1067,7 +1067,7 @@ const PRODUCTS = [
       "power": 3,
       "care": 2,
       "eco": 1,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/e-cutestyle/cabinet/img051/p000000909871_1.jpg",
@@ -1093,7 +1093,7 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.6,
       "power": 2,
       "care": 2,
       "eco": 2,
@@ -1127,7 +1127,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 3,
       "eco": 2,
-      "compact": 3,
+      "compact": 2.6,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/payoff/cabinet/muryou_07/b07854.jpg",
@@ -1152,11 +1152,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 2,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/actonlineshop/cabinet/onesell035/acton26e04ed6fcf9_0.jpg",
@@ -1186,7 +1186,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 3,
       "eco": 3,
-      "compact": 1,
+      "compact": 0.6,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001522/4974305230997_1.jpg",
@@ -1212,11 +1212,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.6,
       "power": 3,
       "care": 2,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.6,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/yamazenkaden/cabinet/main-img/018/main-s4x25.jpg",
@@ -1244,10 +1244,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 2.6,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.7,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/panasonic-store/cabinet/banner/thumb/eh-na0k_004.jpg",
@@ -1275,10 +1275,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 1,
-      "care": 2,
+      "power": 2.8,
+      "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "EH-NA0Kの1世代前。現在は在庫限りで値上がり傾向",
@@ -1306,10 +1306,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.9,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000042/4981747085443_1.jpg",
@@ -1336,10 +1336,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 3,
+      "power": 2.8,
       "care": 2,
       "eco": 2,
-      "compact": 3,
+      "compact": 2.6,
       "multi": 2
     },
     "point": "小型軽量で持ち運びやすく、100〜240Vで海外でも使える",
@@ -1367,10 +1367,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.6,
       "care": 1,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.7,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/hmy-select/cabinet/steamer/2025q3/eh-ne7n_001.jpg",
@@ -1401,7 +1401,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 2,
       "compact": 2,
-      "multi": 1
+      "multi": 0.8
     },
     "img": "https://tshop.r10s.jp/trend-line-store/cabinet/imgrc0117273484.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrend-line-store%2F8710103994473%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrend-line-store%2F8710103994473%2F",
@@ -1431,7 +1431,7 @@ const PRODUCTS = [
       "care": 2,
       "eco": 2,
       "compact": 2,
-      "multi": 2
+      "multi": 1.8
     },
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_379/4210201442196_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4210201442196%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4210201442196%2F",
@@ -1460,7 +1460,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 3,
       "compact": 3,
-      "multi": 1
+      "multi": 0.8
     },
     "img": "https://tshop.r10s.jp/onhome/cabinet/08607899/imgrc0078474330.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobinavi%2F8710103995470%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobinavi%2F8710103995470%2F",
@@ -1489,7 +1489,7 @@ const PRODUCTS = [
       "care": 1,
       "eco": 3,
       "compact": 3,
-      "multi": 1
+      "multi": 0.8
     },
     "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000002/4210201438458_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4210201438458%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4210201438458%2F",
@@ -1549,7 +1549,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 2,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 2
     },
     "point": "静音と美しいデザインの高級サーキュレーター",
@@ -1575,10 +1575,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 1,
+      "power": 0.6,
       "care": 2,
-      "eco": 2,
-      "compact": 3,
+      "eco": 1.9,
+      "compact": 2.6,
       "multi": 1
     },
     "point": "5,000円以下で買える無印のシンプル定番",
@@ -1604,12 +1604,12 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.8,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
-      "multi": 1
+      "eco": 2.7,
+      "compact": 1.6,
+      "multi": 2
     },
     "point": "プラズマクラスターで空気もきれいにするDC扇",
     "features": [
@@ -1638,7 +1638,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 2
     },
     "point": "カモメの羽根から生まれたやわらかい微風",
@@ -1664,7 +1664,7 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 2,
       "care": 2,
       "eco": 3,
@@ -1693,10 +1693,10 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 2,
       "care": 3,
-      "eco": 2,
+      "eco": 1.8,
       "compact": 1,
       "multi": 2
     },
@@ -1725,10 +1725,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 1,
-      "power": 3,
+      "quiet": 0.8,
+      "power": 2.6,
       "care": 3,
-      "eco": 1,
+      "eco": 0.6,
       "compact": 1,
       "multi": 2
     },
@@ -1757,7 +1757,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.6,
       "care": 2,
       "eco": 3,
       "compact": 1,
@@ -1779,36 +1779,6 @@ const PRODUCTS = [
   },
   {
     "cat": "dehumidifier",
-    "maker": "シャープ",
-    "model": "CV-UH160",
-    "name": "ハイブリッド式除湿機 プラズマクラスター",
-    "price": 65617,
-    "size": [
-      "m",
-      "l"
-    ],
-    "focus": {
-      "quiet": 2,
-      "power": 3,
-      "care": 2,
-      "eco": 2,
-      "compact": 1,
-      "multi": 2
-    },
-    "point": "夏も冬も使える年中速乾タイプ",
-    "features": [
-      "ハイブリッド式で季節を問わず速乾",
-      "除湿は最大16L/日（60Hz）、衣類乾燥は約54分（2kg・梅雨時）",
-      "プラズマクラスターで生乾き臭対策",
-      "移動しやすいキャスター付き"
-    ],
-    "img": "https://tshop.r10s.jp/nanahachi/cabinet/kadencamera/cv-uh160-w.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0H5JZZKD7?tag=tanosiikitaic-22",
-    "officialUrl": "https://jp.sharp/joshitsu/products/cv-uh160/"
-  },
-  {
-    "cat": "dehumidifier",
     "maker": "アイリスオーヤマ",
     "model": "IJD-I50",
     "name": "サーキュレーター衣類乾燥除湿機",
@@ -1819,10 +1789,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 2,
+      "power": 1.6,
       "care": 2,
       "eco": 3,
-      "compact": 2,
+      "compact": 3,
       "multi": 3
     },
     "point": "送風+除湿のW効果で部屋干しが早く乾く",
@@ -1849,9 +1819,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 3,
-      "eco": 2,
+      "eco": 1.6,
       "compact": 1,
       "multi": 3
     },
@@ -1877,10 +1847,10 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 1.6,
       "power": 2,
       "care": 2,
-      "eco": 3,
+      "eco": 2.6,
       "compact": 3,
       "multi": 3
     },
@@ -1907,8 +1877,8 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 3,
+      "power": 2.6,
       "care": 2,
       "eco": 2,
       "compact": 2,
@@ -1940,8 +1910,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 2,
       "care": 3,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.9,
+      "compact": 1.9,
       "multi": 3
     },
     "point": "ゴミ捨て自動、クリーンドックで手間いらず",
@@ -1970,7 +1940,7 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 3,
       "care": 2,
-      "eco": 3,
+      "eco": 2.6,
       "compact": 1,
       "multi": 2
     },
@@ -2000,8 +1970,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 1,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.7,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "サッと使える軽さでプロにも人気の定番",
@@ -2027,8 +1997,8 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 3,
-      "care": 3,
+      "power": 2,
+      "care": 2.6,
       "eco": 2,
       "compact": 3,
       "multi": 3
@@ -2057,8 +2027,8 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
-      "care": 2,
+      "power": 1.8,
+      "care": 0.8,
       "eco": 3,
       "compact": 3,
       "multi": 2
@@ -2090,7 +2060,7 @@ const PRODUCTS = [
       "power": 3,
       "care": 2,
       "eco": 1,
-      "compact": 1,
+      "compact": 0.6,
       "multi": 3
     },
     "point": "炎舞炊きシリーズ。炎のゆらぎを再現して炊く極上ごはん",
@@ -2116,10 +2086,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "一人暮らしにちょうどいい3合IH",
@@ -2144,7 +2114,7 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.6,
       "power": 2,
       "care": 2,
       "eco": 1,
@@ -2164,66 +2134,6 @@ const PRODUCTS = [
     "officialUrl": "https://www.balmuda.com/jp/pot/spec"
   },
   {
-    "cat": "kettle",
-    "maker": "デロンギ",
-    "model": "KBOV1240J",
-    "name": "アイコナ・ヴィンテージ 電気ケトル 1.0L",
-    "price": 8800,
-    "size": [
-      "s",
-      "m"
-    ],
-    "focus": {
-      "quiet": 2,
-      "power": 2,
-      "care": 2,
-      "eco": 2,
-      "compact": 2,
-      "multi": 1
-    },
-    "point": "キッチンが華やぐイタリアンデザイン",
-    "features": [
-      "レトロで華やかなデザイン",
-      "1.0Lで日常使いにちょうどいい",
-      "注ぎやすい注ぎ口",
-      "ギフトにも人気"
-    ],
-    "img": "https://tshop.r10s.jp/delonghi/cabinet/06618479/item/0210100062/0210100062_01.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0210100062%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0210100062%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0GX88CPFY?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.delonghi.com/ja-jp/p/KBOV1240J-BG.html"
-  },
-  {
-    "cat": "dryer",
-    "maker": "リファ",
-    "model": "ビューテック ドライヤースマート ダブル",
-    "name": "ReFa BEAUTECH DRYER SMART W",
-    "price": 40000,
-    "size": [
-      "s",
-      "m"
-    ],
-    "focus": {
-      "quiet": 2,
-      "power": 2,
-      "care": 3,
-      "eco": 2,
-      "compact": 2,
-      "multi": 3
-    },
-    "point": "サロン級の仕上がり、美容室でも採用",
-    "features": [
-      "センシングプログラムで熱ダメージを抑制",
-      "サロン帰りのようなツヤ髪に",
-      "コンパクト設計・海外電圧対応（AC100〜240V）",
-      "美容感度の高い人に人気"
-    ],
-    "img": "https://tshop.r10s.jp/mtgec-beauty/cabinet/refa/refa_dryer_smart_w/imgrc0128428312.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1382920101%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1382920101%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0FQ4Y2169?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.refa.net/item/refa_beautech_dryer_smart_w/"
-  },
-  {
     "cat": "dryer",
     "maker": "シャープ",
     "model": "IB-NP9",
@@ -2236,10 +2146,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 2.7,
       "care": 3,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.6,
       "multi": 1
     },
     "point": "1万円前後でケア機能付きのコスパ機",
@@ -2301,7 +2211,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 1,
       "compact": 2,
-      "multi": 3
+      "multi": 2.6
     },
     "point": "ヨコ磨き対応、日本メーカーの上位モデル",
     "features": [
@@ -2316,35 +2226,6 @@ const PRODUCTS = [
     "officialUrl": "https://panasonic.jp/teeth/products/EW-DP38.html"
   },
   {
-    "cat": "toothbrush",
-    "maker": "オムロン",
-    "model": "HT-B304",
-    "name": "音波式電動歯ブラシ",
-    "price": 3580,
-    "size": [
-      "s"
-    ],
-    "focus": {
-      "quiet": 3,
-      "power": 1,
-      "care": 2,
-      "eco": 3,
-      "compact": 3,
-      "multi": 1
-    },
-    "point": "約46gの超軽量、初めての1本に",
-    "features": [
-      "約46gで手磨き感覚の軽さ",
-      "4千円以下で音波式デビュー",
-      "替えブラシが安く続けやすい",
-      "持ち運びにも便利"
-    ],
-    "img": "https://tshop.r10s.jp/townland-neo/cabinet/dendouhaburasi/ht-b304-w-1-1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland-neo%2Fy-ht-b304-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland-neo%2Fy-ht-b304-w%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B07HNH255V?tag=tanosiikitaic-22",
-    "officialUrl": "https://store.healthcare.omron.co.jp/item/HT_B304_W.html"
-  },
-  {
     "cat": "circulator",
     "maker": "siroca",
     "model": "SF-C151",
@@ -2356,10 +2237,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
+      "eco": 2.6,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "扇風機にもなる背高サーキュレーター",
@@ -2385,11 +2266,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.8,
       "power": 2,
       "care": 2,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.9,
       "multi": 1
     },
     "point": "老舗東芝の安定した静音DC扇",
@@ -2416,11 +2297,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 2,
       "care": 3,
-      "eco": 1,
-      "compact": 2,
+      "eco": 0.8,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "空気清浄機能付きの羽根なしファン",
@@ -2445,10 +2326,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.8,
       "power": 3,
       "care": 3,
-      "eco": 2,
+      "eco": 1.6,
       "compact": 1,
       "multi": 3
     },
@@ -2476,9 +2357,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 3,
+      "power": 2.9,
       "care": 2,
-      "eco": 2,
+      "eco": 1.6,
       "compact": 1,
       "multi": 2
     },
@@ -2506,8 +2387,8 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 2,
+      "quiet": 1.8,
+      "power": 1.8,
       "care": 3,
       "eco": 2,
       "compact": 2,
@@ -2537,10 +2418,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "6L/日をコンパクト筐体で。部屋干し対策の入門機",
@@ -2598,8 +2479,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 3,
       "care": 2,
-      "eco": 2,
-      "compact": 1,
+      "eco": 1.8,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "遠心分離で吸引力が持続するトルネオ",
@@ -2627,8 +2508,8 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 1,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.8,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "7千円以下で買えるコード式の自立スティック",
@@ -2656,10 +2537,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
-      "care": 3,
+      "power": 2.6,
+      "care": 2.6,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "3万円台で自動ゴミ収集付きの高コスパ",
@@ -2686,10 +2567,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.9,
       "care": 2,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.7,
       "multi": 2
     },
     "point": "圧力とスチームで外硬内軟の炊き上がり",
@@ -2716,10 +2597,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 1,
+      "compact": 0.9,
       "multi": 2
     },
     "point": "真空技術でお米の芯まで吸水",
@@ -2745,10 +2626,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 1,
+      "power": 0.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "8千円以下、初めての1台に",
@@ -2778,7 +2659,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.9,
       "multi": 1
     },
     "point": "蒸気を抑えた安全設計のコンパクトケトル",
@@ -2803,11 +2684,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 3,
       "care": 2,
       "eco": 1,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 2
     },
     "point": "ドリップ特化、コーヒー好きの本命",
@@ -2834,10 +2715,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 3,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.7,
       "multi": 1
     },
     "point": "ナノケア最軽量475g、風量1.3㎥/分のコンパクトモデル",
@@ -2867,7 +2748,7 @@ const PRODUCTS = [
       "power": 3,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 2.9,
       "multi": 2
     },
     "point": "超軽量×大風量、美容感度の高い人気機",
@@ -2881,36 +2762,6 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffastep%2Fft-1009%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ffastep%2Fft-1009%2F",
     "officialUrl": "https://kinujo.jp/products/kinujo-hair-dryer",
     "amazon": "https://www.amazon.co.jp/s?k=KINUJO%20%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC&tag=tanosiikitaic-22"
-  },
-  {
-    "cat": "dryer",
-    "maker": "テスコム",
-    "model": "Nobby NB1906",
-    "name": "Nobby ヘアードライヤー",
-    "price": 5895,
-    "size": [
-      "s",
-      "m",
-      "l"
-    ],
-    "focus": {
-      "quiet": 1,
-      "power": 3,
-      "care": 1,
-      "eco": 3,
-      "compact": 2,
-      "multi": 1
-    },
-    "point": "美容室シェアNo.1ブランドの業務用",
-    "features": [
-      "サロンで使われるプロ仕様",
-      "大風量でとにかく速乾",
-      "タフで長持ちする作り",
-      "6千円以下の高コスパ"
-    ],
-    "img": "https://tshop.r10s.jp/atomya/cabinet/bte02/nb_dr_nb1906_m01.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fnb-dr-fps-ec%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fnb-dr-fps-ec%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%B9%E3%82%B3%E3%83%A0%20%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC&tag=tanosiikitaic-22"
   },
   {
     "cat": "toothbrush",
@@ -2928,7 +2779,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 1,
       "compact": 2,
-      "multi": 3
+      "multi": 2.6
     },
     "point": "ソニッケアーの上位モデル。歯ぐきにやさしい音波式",
     "features": [
@@ -2954,10 +2805,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 3,
       "care": 3,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.7,
+      "compact": 1.9,
       "multi": 1
     },
     "point": "前後二重羽根のパワフル送風、丸洗いできる清潔設計",
@@ -2984,10 +2835,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.6,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.8,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "6千円弱で上下左右首振り付きの中堅機",
@@ -3012,10 +2863,10 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 1,
-      "power": 2,
+      "quiet": 0.8,
+      "power": 1.6,
       "care": 3,
-      "eco": 2,
+      "eco": 1,
       "compact": 3,
       "multi": 1
     },
@@ -3045,10 +2896,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 3,
+      "power": 2.6,
       "care": 2,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.9,
       "multi": 3
     },
     "point": "部屋干しおまかせムーブアイ搭載、賢く乾かすサラリ",
@@ -3075,10 +2926,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.6,
       "multi": 1
     },
     "point": "老舗トヨトミの手堅い定番機",
@@ -3103,12 +2954,12 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 0.8,
       "care": 3,
-      "eco": 1,
-      "compact": 2,
-      "multi": 3
+      "eco": 0.8,
+      "compact": 3,
+      "multi": 1
     },
     "point": "フィルター交換不要のTPAフィルター",
     "features": [
@@ -3136,8 +2987,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 2,
       "care": 3,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.7,
+      "compact": 1.6,
       "multi": 2
     },
     "point": "髪の毛が絡まないブラシでお手入れ激減",
@@ -3167,7 +3018,7 @@ const PRODUCTS = [
       "power": 3,
       "care": 3,
       "eco": 2,
-      "compact": 1,
+      "compact": 2,
       "multi": 2
     },
     "point": "紙パック式コードレスでゴミ捨ては約2か月に1回",
@@ -3194,10 +3045,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.9,
       "care": 3,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.7,
       "multi": 3
     },
     "point": "おどり炊きの進化系、ビストロの実力機",
@@ -3222,10 +3073,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 2
     },
     "point": "1万円台前半でIH+銘柄炊き分け",
@@ -3240,36 +3091,6 @@ const PRODUCTS = [
     "officialUrl": "https://www.irisohyama.co.jp/ricecooker/ih-jar-il/"
   },
   {
-    "cat": "ricecooker",
-    "maker": "バーミキュラ",
-    "model": "RP23A",
-    "name": "バーミキュラ ライスポット 5合",
-    "price": 95370,
-    "size": [
-      "m",
-      "l"
-    ],
-    "focus": {
-      "quiet": 1,
-      "power": 3,
-      "care": 1,
-      "eco": 1,
-      "compact": 1,
-      "multi": 3
-    },
-    "point": "鋳物ホーロー鍋で炊く至高のごはん",
-    "features": [
-      "鋳物ホーロー鍋×IHの本格炊飯",
-      "保温なし、炊きたて特化の思想",
-      "無水調理鍋としても使える",
-      "料理好きの憧れの一台"
-    ],
-    "img": "https://tshop.r10s.jp/vermicular-rshop/cabinet/11432399/rp23_sv_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvermicular-rshop%2Frp23a-sv%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fvermicular-rshop%2Frp23a-sv%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B077P24PYR?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.vermicular.jp/products/ricepot/"
-  },
-  {
     "cat": "kettle",
     "maker": "山善",
     "model": "YKR-SC1280",
@@ -3279,12 +3100,12 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 2,
+      "quiet": 1.8,
+      "power": 3,
       "care": 2,
       "eco": 2,
-      "compact": 3,
-      "multi": 2
+      "compact": 2.8,
+      "multi": 3
     },
     "point": "50〜100度の温度調節でコーヒーを美味しく",
     "features": [
@@ -3313,7 +3134,7 @@ const PRODUCTS = [
       "power": 2,
       "care": 3,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "6千円台で象印の安心安全設計",
@@ -3340,10 +3161,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 2.9,
       "multi": 2
     },
     "point": "美容室愛用、キューティクルケアの名機",
@@ -3370,10 +3191,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "UP・SHINY・SMOOTHの3モードで艶髪に仕上げる折りたたみ式",
@@ -3403,7 +3224,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 1,
       "compact": 2,
-      "multi": 2
+      "multi": 1.8
     },
     "point": "スイス生まれ、歯ぐきにやさしい設計",
     "features": [
@@ -3432,7 +3253,7 @@ const PRODUCTS = [
       "care": 2,
       "eco": 3,
       "compact": 3,
-      "multi": 1
+      "multi": 0.8
     },
     "point": "6千円以下でソニッケアーデビュー",
     "features": [
@@ -3456,10 +3277,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 1,
+      "power": 0.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "5千円以下でDCモーター搭載",
@@ -3482,10 +3303,10 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 1,
+      "quiet": 2.8,
+      "power": 0.8,
       "care": 2,
-      "eco": 3,
+      "eco": 2.9,
       "compact": 3,
       "multi": 1
     },
@@ -3512,10 +3333,10 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 2,
+      "quiet": 2.6,
+      "power": 1.9,
       "care": 2,
-      "eco": 3,
+      "eco": 2.6,
       "compact": 2,
       "multi": 2
     },
@@ -3543,8 +3364,8 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 3,
+      "quiet": 2.6,
+      "power": 2.7,
       "care": 2,
       "eco": 3,
       "compact": 1,
@@ -3573,10 +3394,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.9,
       "power": 3,
       "care": 3,
-      "eco": 2,
+      "eco": 1.6,
       "compact": 1,
       "multi": 3
     },
@@ -3606,8 +3427,8 @@ const PRODUCTS = [
       "quiet": 3,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.7,
+      "compact": 2.8,
       "multi": 2
     },
     "point": "RACTIVE Air史上最軽量1.2kg、低騒音も両立",
@@ -3634,10 +3455,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
-      "care": 3,
+      "power": 1.8,
+      "care": 2.8,
       "eco": 2,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 3
     },
     "point": "小型なのに水拭き・ゴミ収集まで全自動",
@@ -3663,10 +3484,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 2,
       "eco": 1,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "純度99.9%の炭釜で炊く粒立ちごはん",
@@ -3690,10 +3511,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "8千円以下のマイコン3合、黒厚釜でふっくら",
@@ -3719,8 +3540,8 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2,
       "care": 2,
       "eco": 2,
       "compact": 2,
@@ -3750,10 +3571,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 1
     },
     "point": "サロン発ブランドを6千円以下で",
@@ -3783,7 +3604,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 2,
       "compact": 2,
-      "multi": 2
+      "multi": 1.8
     },
     "point": "AI磨きガイド付きのiOシリーズ中位機",
     "features": [
@@ -3811,7 +3632,7 @@ const PRODUCTS = [
       "care": 2,
       "eco": 3,
       "compact": 3,
-      "multi": 1
+      "multi": 0.8
     },
     "point": "ポーチに入る携帯用、外出先の歯みがきに",
     "features": [
@@ -3835,10 +3656,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
-      "care": 3,
+      "power": 2.6,
+      "care": 2.9,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "全自動ステーション付きで実力十分、価格も手頃な人気モデル",
@@ -3865,10 +3686,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "水の自動給排水に対応、モップの手入れがほぼ不要に",
@@ -3894,10 +3715,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 2.6,
+      "power": 2.6,
       "care": 2,
-      "eco": 2,
+      "eco": 1.8,
       "compact": 1,
       "multi": 3
     },
@@ -3927,10 +3748,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "頭皮を感知して自動で風温を調整する最新ダイソン",
@@ -3946,37 +3767,6 @@ const PRODUCTS = [
     "officialUrl": "https://www.dyson.co.jp/hair-care/hair-dryers/supersonic-nural-shine/dark-blue-copper"
   },
   {
-    "cat": "dryer",
-    "maker": "リファ",
-    "model": "ビューテック ドライヤー S+",
-    "name": "ReFa BEAUTECH DRYER S+",
-    "price": 39600,
-    "size": [
-      "s",
-      "m",
-      "l"
-    ],
-    "focus": {
-      "quiet": 2,
-      "power": 3,
-      "care": 3,
-      "eco": 2,
-      "compact": 2,
-      "multi": 2
-    },
-    "point": "コンパクトな速乾力とサロン級のツヤ仕上げ",
-    "features": [
-      "センシングプログラムで頭皮50℃・毛先60℃以下をキープ",
-      "ハイドロイオンでうるおいとツヤ",
-      "クールボタンでワンタッチ冷風仕上げ",
-      "コンパクトで持ち運びやすい"
-    ],
-    "img": "https://tshop.r10s.jp/mtgec-beauty/cabinet/refa/refa_dryer_splus/imgrc0120473542.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1850320101%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1850320101%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0DMN9CX52?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.refa.net/item/refa_beautech_dryer_s_plus/"
-  },
-  {
     "cat": "circulator",
     "maker": "アイリスオーヤマ",
     "model": "PCF-SDS15T-EC",
@@ -3989,10 +3779,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 3,
+      "power": 2.6,
       "care": 2,
-      "eco": 3,
-      "compact": 2,
+      "eco": 2.7,
+      "compact": 1.9,
       "multi": 2
     },
     "point": "DCモーターで静か。上下左右の自動首振りで部屋の空気を循環",
@@ -4021,10 +3811,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 3,
       "eco": 2,
-      "compact": 2,
+      "compact": 1.8,
       "multi": 2
     },
     "point": "インテリアになじむSTAN.デザインのIH炊飯器",
@@ -4056,7 +3846,7 @@ const PRODUCTS = [
       "care": 3,
       "eco": 2,
       "compact": 2,
-      "multi": 3
+      "multi": 2.9
     },
     "point": "リニアマグネット振動と歯ぐきケアの上位モデル",
     "features": [
@@ -4080,11 +3870,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2.6,
       "care": 3,
-      "eco": 1,
-      "compact": 1,
+      "eco": 0.8,
+      "compact": 0.8,
       "multi": 3
     },
     "img": "https://tshop.r10s.jp/selectkoh/cabinet/11307696/imgrc0179154750.jpg",
@@ -4110,11 +3900,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2.6,
       "care": 3,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.6,
+      "compact": 1.8,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/kaden-sakura/cabinet/gazou53/ds-fzx1200-h.jpg",
@@ -4140,11 +3930,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 1,
+      "quiet": 0.8,
       "power": 2,
       "care": 1,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.6,
+      "compact": 2.7,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/171online-shop/cabinet/home/04/4967576705394.jpg",
@@ -4171,8 +3961,8 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 1,
+      "quiet": 2.8,
+      "power": 0.6,
       "care": 2,
       "eco": 3,
       "compact": 3,
@@ -4201,11 +3991,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.6,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.6,
+      "compact": 2.6,
       "multi": 2
     },
     "img": "https://tshop.r10s.jp/auc-ventistyle/cabinet/corona/imgrc0131235750.jpg",
@@ -4233,7 +4023,7 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.8,
       "power": 1,
       "care": 2,
       "eco": 2,
@@ -4264,11 +4054,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
+      "quiet": 2.8,
       "power": 2,
       "care": 3,
-      "eco": 1,
-      "compact": 1,
+      "eco": 0.8,
+      "compact": 0.6,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/delonghi/cabinet/06618479/item/0108156301/imgrc0107005791.jpg",
@@ -4295,11 +4085,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2.6,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.6,
+      "compact": 1.8,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_500/4906128560937_1.jpg",
@@ -4327,11 +4117,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 2,
+      "quiet": 1.8,
+      "power": 1.6,
       "care": 2,
-      "eco": 2,
-      "compact": 3,
+      "eco": 1.7,
+      "compact": 2.7,
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9326/4906128584735.jpg",
@@ -4358,11 +4148,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 1,
+      "quiet": 2.8,
+      "power": 0.8,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.9,
+      "compact": 2.8,
       "multi": 1
     },
     "spot": true,
@@ -4389,11 +4179,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2.9,
       "care": 1,
-      "eco": 2,
-      "compact": 1,
+      "eco": 1.8,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "部屋全体を暖めたいなら灯油。木造9畳・コンクリート12畳まで",
@@ -4423,8 +4213,8 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 2,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.8,
+      "compact": 1.9,
       "multi": 2
     },
     "point": "2組同時＋「寝ながらモード」付きの2026年モデル",
@@ -4451,10 +4241,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.8,
+      "compact": 1.9,
       "multi": 2
     },
     "point": "2組同時に使えるツインノズルが1万円台前半",
@@ -4483,7 +4273,7 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 3,
       "care": 2,
-      "eco": 1,
+      "eco": 0.8,
       "compact": 2,
       "multi": 2
     },
@@ -4512,8 +4302,8 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 2,
       "care": 2,
-      "eco": 2,
-      "compact": 1,
+      "eco": 1.8,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "布張りの本体で寝室に置きっぱなしにしやすい",
@@ -4540,9 +4330,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.6,
       "care": 3,
-      "eco": 3,
+      "eco": 2.6,
       "compact": 1,
       "multi": 3
     },
@@ -4571,8 +4361,8 @@ const PRODUCTS = [
       "quiet": 3,
       "power": 1,
       "care": 3,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.6,
+      "compact": 1.6,
       "multi": 3
     },
     "point": "マット・ホース不要のシンプル＆コンパクト版",
@@ -4598,10 +4388,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 2,
+      "power": 1.6,
       "care": 2,
       "eco": 3,
-      "compact": 1,
+      "compact": 0.6,
       "multi": 3
     },
     "point": "ダニ対策約65分・衣類1kgまで乾かせる多機能機",
@@ -4627,10 +4417,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.6,
       "care": 2,
-      "eco": 1,
-      "compact": 3,
+      "eco": 0.8,
+      "compact": 2.6,
       "multi": 2
     },
     "point": "約2.3kg・ボタン3つのコンパクト機",
@@ -4656,10 +4446,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.6,
       "care": 2,
-      "eco": 1,
-      "compact": 2,
+      "eco": 0.8,
+      "compact": 1.7,
       "multi": 2
     },
     "point": "差し込むだけのノズルで寝る前の足もとをすぐ暖める",
@@ -4685,7 +4475,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.7,
       "care": 3,
       "eco": 2,
       "compact": 3,
@@ -4714,11 +4504,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 3,
       "care": 2,
-      "eco": 2,
-      "compact": 1,
+      "eco": 1.8,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "木造15畳・コンクリート20畳。広いリビングを部屋ごと暖める",
@@ -4745,10 +4535,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.9,
       "care": 2,
       "eco": 2,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 3
     },
     "point": "1〜2人向けの4合で、圧力IHの上位機能をそろえた小容量モデル",
@@ -4774,10 +4564,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 3,
+      "quiet": 2.6,
+      "power": 2.9,
       "care": 2,
-      "eco": 3,
+      "eco": 2.8,
       "compact": 1,
       "multi": 1
     },
@@ -4805,10 +4595,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 2,
+      "power": 2.6,
       "care": 2,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "鉄筋30畳まで。広い部屋の除湿と部屋干しを手ごろな価格で",
@@ -4834,8 +4624,8 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 3,
-      "power": 2,
+      "quiet": 2.9,
+      "power": 1.6,
       "care": 2,
       "eco": 3,
       "compact": 3,
@@ -4866,10 +4656,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 3,
+      "power": 2.8,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.8,
+      "compact": 1.8,
       "multi": 3
     },
     "point": "30畳まで対応。プラズマクラスターNEXT搭載の多機能モデル",
@@ -4895,11 +4685,11 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.8,
       "power": 1,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 1
     },
     "point": "幅24.5cmのスリムなタワー型。置き場所をとらない",
@@ -4925,11 +4715,11 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2,
       "care": 2,
       "eco": 2,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 3
     },
     "point": "1.2Lの大容量で温度調節もできる、蒸気レスの安全設計",
@@ -4958,8 +4748,8 @@ const PRODUCTS = [
       "quiet": 1,
       "power": 2,
       "care": 2,
-      "eco": 3,
-      "compact": 3,
+      "eco": 2.8,
+      "compact": 2.9,
       "multi": 1
     },
     "point": "0.97kgの軽さと自走式ヘッドを3万円以下で",
@@ -4986,9 +4776,9 @@ const PRODUCTS = [
     "focus": {
       "quiet": 1,
       "power": 3,
-      "care": 3,
+      "care": 2.9,
       "eco": 1,
-      "compact": 3,
+      "compact": 2.6,
       "multi": 3
     },
     "point": "直径28cmの小型ながら、ゴミ捨てもモップ洗いも全自動",
@@ -5020,7 +4810,7 @@ const PRODUCTS = [
       "care": 2,
       "eco": 3,
       "compact": 1,
-      "multi": 1
+      "multi": 0.8
     },
     "point": "替えブラシを付け替えて家族で使いやすい回転式の入門機",
     "features": [
@@ -5044,8 +4834,8 @@ const PRODUCTS = [
       "m"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 2,
+      "quiet": 3,
+      "power": 1.8,
       "care": 1,
       "eco": 3,
       "compact": 3,
@@ -5075,10 +4865,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
-      "eco": 2,
-      "compact": 2,
+      "eco": 1.8,
+      "compact": 1.9,
       "multi": 1
     },
     "point": "ノズル2本で2組同時に使えて1万円以下",
@@ -5105,10 +4895,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.7,
       "care": 3,
       "eco": 2,
-      "compact": 3,
+      "compact": 2.9,
       "multi": 1
     },
     "point": "ホース不要のスティック型。ダブルの布団まで1万円以下で",
@@ -5134,7 +4924,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.8,
       "care": 1,
       "eco": 3,
       "compact": 3,
@@ -5164,7 +4954,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.8,
       "care": 2,
       "eco": 3,
       "compact": 2,
@@ -5194,9 +4984,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
-      "eco": 3,
+      "eco": 2.7,
       "compact": 2,
       "multi": 2
     },
@@ -5224,7 +5014,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 1,
+      "power": 0.8,
       "care": 2,
       "eco": 2,
       "compact": 3,
@@ -5254,9 +5044,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 3,
-      "eco": 2,
+      "eco": 1.7,
       "compact": 1,
       "multi": 2
     },
@@ -5284,9 +5074,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
-      "eco": 3,
+      "eco": 2.6,
       "compact": 1,
       "multi": 2
     },
@@ -5314,9 +5104,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 3,
-      "eco": 2,
+      "eco": 1.7,
       "compact": 1,
       "multi": 2
     },
@@ -5344,9 +5134,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 3,
-      "power": 3,
+      "power": 2.6,
       "care": 2,
-      "eco": 2,
+      "eco": 1.7,
       "compact": 1,
       "multi": 2
     },
@@ -5376,7 +5166,7 @@ const PRODUCTS = [
       "quiet": 2,
       "power": 3,
       "care": 2,
-      "eco": 2,
+      "eco": 1.6,
       "compact": 1,
       "multi": 3
     },
@@ -5404,9 +5194,9 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 3,
+      "power": 2.6,
       "care": 2,
-      "eco": 1,
+      "eco": 0.8,
       "compact": 1,
       "multi": 3
     },
@@ -5433,10 +5223,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 2,
+      "quiet": 1.7,
+      "power": 2.6,
       "care": 2,
-      "eco": 2,
+      "eco": 1.8,
       "compact": 1,
       "multi": 3
     },
@@ -5466,8 +5256,8 @@ const PRODUCTS = [
       "quiet": 3,
       "power": 3,
       "care": 2,
-      "eco": 3,
-      "compact": 1,
+      "eco": 2.8,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "木造15畳・コンクリート20畳。運転音21dBからの静かな上位シリーズ",
@@ -5484,36 +5274,6 @@ const PRODUCTS = [
   },
   {
     "cat": "humidifier",
-    "maker": "山善",
-    "model": "EZ-HMA550",
-    "name": "ハイブリッド式加湿器 5L",
-    "price": 9980,
-    "size": [
-      "s",
-      "m"
-    ],
-    "focus": {
-      "quiet": 2,
-      "power": 2,
-      "care": 2,
-      "eco": 2,
-      "compact": 2,
-      "multi": 2
-    },
-    "point": "プレハブ洋室14畳まで。湿度センサー付きのハイブリッド式が1万円以下",
-    "features": [
-      "加湿量 最大約500mL/h（プレハブ洋室14畳・木造8.5畳まで）",
-      "タンク5L・ふたを開けずに上から給水",
-      "湿度センサーで40/50/60%に自動調節",
-      "アロマトレイ・切タイマー1〜8時間"
-    ],
-    "img": "https://tshop.r10s.jp/yamazenkaden/cabinet/pc_sub/096/t1u39-07.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2F1440589%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2F1440589%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0HH8RZ6NT?tag=tanosiikitaic-22",
-    "officialUrl": "https://book.yamazen.co.jp/product/detail/I00009252"
-  },
-  {
-    "cat": "humidifier",
     "maker": "アピックス",
     "model": "ASZ-H4026",
     "name": "SHIZUKU hybrid ハイブリッド式アロマ加湿器",
@@ -5523,10 +5283,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 3,
+      "quiet": 1.8,
+      "power": 2.6,
       "care": 2,
-      "eco": 2,
+      "eco": 1.9,
       "compact": 2,
       "multi": 2
     },
@@ -5554,7 +5314,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 1,
-      "power": 1,
+      "power": 0.8,
       "care": 2,
       "eco": 3,
       "compact": 2,
@@ -5584,10 +5344,10 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 2,
+      "power": 1.8,
       "care": 2,
       "eco": 3,
-      "compact": 1,
+      "compact": 0.8,
       "multi": 2
     },
     "point": "1.5万円以下で買える5.5合のIH。備長炭ダイヤモンド釜と本かまどコース",
@@ -5612,11 +5372,11 @@ const PRODUCTS = [
       "s"
     ],
     "focus": {
-      "quiet": 2,
-      "power": 2,
+      "quiet": 1.8,
+      "power": 1.7,
       "care": 2,
-      "eco": 2,
-      "compact": 3,
+      "eco": 1.7,
+      "compact": 2.7,
       "multi": 1
     },
     "point": "約0.2秒で立ち上がる速暖ヒーター。1000Wで約1.1万円",
@@ -5645,7 +5405,7 @@ const PRODUCTS = [
     ],
     "focus": {
       "quiet": 2,
-      "power": 1,
+      "power": 0.6,
       "care": 3,
       "eco": 2,
       "compact": 3,
@@ -5675,10 +5435,10 @@ const PRODUCTS = [
       "l"
     ],
     "focus": {
-      "quiet": 2,
+      "quiet": 1.9,
       "power": 3,
       "care": 2,
-      "eco": 2,
+      "eco": 1.9,
       "compact": 2,
       "multi": 2
     },

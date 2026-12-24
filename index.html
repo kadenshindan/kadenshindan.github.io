@@ -435,8 +435,9 @@
         <div class="match-reason" id="winReason"></div>
         <div class="score-breakdown" id="scoreBreakdown">
           <div class="sb-title">得点の内訳</div>
-          <div class="sb-row"><span class="sb-label" id="sbSizeLabel">部屋の広さ</span><span class="sb-val" id="sbSize"></span></div>
+          <div class="sb-row" id="sbSizeRow"><span class="sb-label" id="sbSizeLabel">部屋の広さ</span><span class="sb-val" id="sbSize"></span></div>
           <div class="sb-row"><span class="sb-label">重視ポイント</span><span class="sb-val" id="sbFocus"></span></div>
+          <div class="sb-row"><span class="sb-label">そのほかの評価</span><span class="sb-val" id="sbOther"></span></div>
           <div class="sb-row"><span class="sb-label">予算</span><span class="sb-val" id="sbBudget"></span></div>
           <div class="sb-gap" id="sbGap"></div>
         </div>
@@ -478,7 +479,7 @@
 
   <section style="margin-top:32px; font-size:0.82rem; color:var(--muted); line-height:1.9;">
     <h2 style="font-size:0.95rem; color:var(--text); padding-left:10px; border-left:4px solid var(--main); margin-bottom:8px;">家電診断とは</h2>
-    <p style="margin-bottom:8px;">「家電診断」は、カテゴリ・部屋の広さ(人数)・重視ポイント（1番目・2番目）・予算の5つの質問に答えるだけで、あなたの条件に合った家電をランキング形式で紹介する無料の診断サービスです。</p>
+    <p style="margin-bottom:8px;">「家電診断」は、カテゴリ・部屋の広さ(人数)・重視ポイント（1番目・2番目）・予算の5つの質問（ドライヤーは人数を聞かないので4つ）に答えるだけで、あなたの条件に合った家電をランキング形式で紹介する無料の診断サービスです。</p>
     <p>対応カテゴリはサーキュレーター、扇風機、除湿機、空気清浄機、加湿器、暖房器具、コードレス掃除機、ロボット掃除機、炊飯器、電気ケトル、ドライヤー、電動歯ブラシ、布団乾燥機、電子レンジの14ジャンル・<span id="pcount">190</span>商品。専門メディアや価格比較サイトの評価を参考に、毎週確認している楽天市場の実勢価格とあわせて掲載しています。静音性重視、お手入れのしやすさ重視、省エネ重視など、こだわりに合わせた1台がすぐに見つかります。</p>
     <div class="linknav">
       <h3>カテゴリ別おすすめ記事</h3>
@@ -593,6 +594,18 @@ const SIZE_Q = {
   ]},
 };
 
+// ジャンルごとの「2問目」（2026-12-24）。null は「聞かない」。
+// ・ドライヤー: 使う人数を変えても選び方がほぼ変わらないので、聞かない
+// ・扇風機: 「〜8畳」と「8〜16畳」で結果が必ず同じだったので、1つにまとめた
+const SIZE_Q_CAT = {
+  dryer: null,
+  fan: { title:"使う部屋の広さは？", opts:[
+    { label:"〜16畳くらい", sub:"寝室・個室・ふつうのリビング", value:"m" },
+    { label:"16畳以上", sub:"広いリビング・吹き抜け", value:"l" },
+  ]},
+};
+function sizeQ(cat) { return cat in SIZE_Q_CAT ? SIZE_Q_CAT[cat] : SIZE_Q[CAT_GROUPS[cat]]; }
+
 // Q3: 重視ポイント(quiet/power/care/eco) — グループごとに言い換え
 const FOCUS_Q = {
   air: { title:"いちばん重視するポイントは？", opts:[
@@ -638,6 +651,18 @@ const FOCUS_Q = {
   ]},
 };
 
+// ジャンルごとに言葉を変える重視ポイント（2026-12-24）。ケトルの「おいしさ」は何を指すか分かりにくく、「多機能」とも結果がほぼ同じだった
+const FOCUS_LABEL_CAT = {
+  kettle: {
+    power: { label:"コーヒー・お茶の淹れやすさ", sub:"細い注ぎ口で、ねらった所に注げる" },
+    multi: { label:"温度調節・保温", sub:"沸かす温度を選べる・冷めにくい" },
+  },
+};
+function focusOpts(cat) {
+  const over = FOCUS_LABEL_CAT[cat] || {};
+  return FOCUS_Q[CAT_GROUPS[cat]].opts.map(o => over[o.value] ? Object.assign({}, o, over[o.value]) : o);
+}
+
 // Q4: 予算 — カテゴリごとに金額帯を変える [下限ライン, 中間ライン]
 // 3値目はカテゴリ内の実質上限(現行の最高価格帯より少し高め)。「予算は出せる」を選んだ人向けの
 // 上限値で、これを超える極端に高い商品には減点が働く(現行商品は基本的にこの上限を超えない設計)。
@@ -678,7 +703,7 @@ const REALITY_NOTES = {
   "humidifier:m": {
     maxBudget: 10000,
     title: "先にお伝えしたいこと",
-    body: "<strong>8〜16畳のリビングを加湿できる機種は、1万円前後からあります。</strong>この診断で紹介している機種では、山善のハイブリッド式 EZ-HMA550 が約1万円でプレハブ洋室14畳まで対応します。1万円以下の加湿器は超音波式の小型が中心で、6〜8畳ほどの個室向けのものが多くなります。<br><br>" +
+    body: "<strong>8〜16畳のリビングを加湿できる機種は、1万円前後からあります。</strong>この診断で紹介している機種では、アピックスのハイブリッド式 ASZ-H4026 が1万円以下でプレハブ洋室17畳まで対応します。1万円以下の加湿器は超音波式の小型が中心で、6〜8畳ほどの個室向けのものが多くなります。<br><br>" +
           "予算を抑えたい場合は、<strong>部屋全体ではなく「過ごす場所の近く」に小さめの1台を置く</strong>ほうが、乾燥を感じにくくなります。"
   },
   "toothbrush:l": {
@@ -695,7 +720,7 @@ const REALITY_NOTES = {
   "humidifier:l": {
     maxBudget: 25000,
     title: "先にお伝えしたいこと",
-    body: "<strong>16畳以上に対応する加湿器は、2万円台前半からです。</strong>大きな部屋をうるおすには、それだけタンクとファンが大きくなるため、それより安い価格帯にこのクラスの製品はほとんどありません。<br><br>" +
+    body: "<strong>16畳以上に対応する加湿器は、2万円台前半からが中心です。</strong>この診断で紹介している機種では、アピックスの ASZ-H4026 だけが1万円以下でプレハブ洋室17畳まで対応します。ただし木造の部屋は10畳までが目安なので、木造の広い部屋や20畳を超えるLDKでは2万円台以上の大型機を選んでください。<br><br>" +
           "ご予算を抑えたい場合は、<strong>部屋全体ではなく「過ごす場所の近く」に小さめの1台を置く</strong>ほうが、結果的に満足度が高くなることがあります。"
   },  "microwave:l": {
     maxBudget: 15000,
@@ -707,10 +732,10 @@ const REALITY_NOTES = {
 
 const CAT_BUDGETS = {
   circulator:[10000,25000,40000], fan:[10000,25000,40000], humidifier:[10000,25000,50000],
-  dehumidifier:[20000,40000,80000], purifier:[20000,35000,90000],
-  vacuum:[30000,60000,70000], robot:[50000,100000,150000],
+  dehumidifier:[20000,40000,80000], purifier:[20000,35000,120000],
+  vacuum:[30000,60000,70000], robot:[50000,100000,200000],
   ricecooker:[15000,40000,200000], kettle:[6000,12000,28000],
-  dryer:[15000,35000,55000], toothbrush:[8000,20000,50000],
+  dryer:[15000,35000,55000], toothbrush:[8000,20000,60000],
   heater:[10000,30000,45000],
   futon:[12000,16000,25000],
   microwave:[15000,40000,90000],
@@ -753,11 +778,15 @@ const CAT_Q = { title:"どの家電をお探しですか？", key:"cat", grid:tr
 ]};
 
 // ===== 状態 =====
-const TOTAL_STEPS = 5;
 let step = 0;
 let stepOffset = 0; // 記事から#cat=で来てカテゴリ質問を飛ばした場合は1(進捗表示をQ1始まりに揃える)
 let flow = [CAT_Q];
 const answers = {};
+// 質問の数はジャンルで変わる（ドライヤーは4問、ほかは5問）。ジャンルを選ぶ前は5問として出す（2026-12-24）
+function totalSteps() { return flow.length > 1 ? flow.length : 5; }
+function setIntro() {
+  document.getElementById("introText").textContent = (totalSteps() - stepOffset) + "つの質問に答えるだけ。あなたにぴったりの家電が見つかります";
+}
 
 const quizEl = document.getElementById("quiz");
 const resultEl = document.getElementById("result");
@@ -767,21 +796,20 @@ function buildFlow(cat) {
   const g = CAT_GROUPS[cat];
   flow = [
     CAT_Q,
-    Object.assign({ key:"size" }, SIZE_Q[g]),
-    Object.assign({ key:"focus" }, FOCUS_Q[g]),
+    sizeQ(cat) && Object.assign({ key:"size" }, sizeQ(cat)),
+    { key:"focus", title:FOCUS_Q[g].title, opts:focusOpts(cat) },
     { key:"focus2", title:"2番目に重視するポイントは？", opts:[] },
     budgetQ(cat),
-  ];
+  ].filter(Boolean);
 }
 
 function renderQuestion() {
   const q = flow[step];
   if (q.key === "focus2") {
-    const g = CAT_GROUPS[answers.cat];
-    q.opts = FOCUS_Q[g].opts.filter(o => o.value !== answers.focus)
+    q.opts = focusOpts(answers.cat).filter(o => o.value !== answers.focus)
       .concat([{ label:"特になし", sub:"1番目のポイントだけで選ぶ", value:"none" }]);
   }
-  document.getElementById("qnum").textContent = "Q" + (step - stepOffset + 1) + " / " + (TOTAL_STEPS - stepOffset);
+  document.getElementById("qnum").textContent = "Q" + (step - stepOffset + 1) + " / " + (totalSteps() - stepOffset);
   document.getElementById("qtitle").textContent = q.title;
 
   const optsEl = document.getElementById("opts");
@@ -795,8 +823,9 @@ function renderQuestion() {
       answers[q.key] = o.value;
       answers[q.key + "Label"] = o.label;
       if (q.key === "cat") buildFlow(o.value);
-      if (step < TOTAL_STEPS - 1) {
+      if (step < flow.length - 1) {
         step++;
+        setIntro();
         renderQuestion();
         window.scrollTo({ top: 0, behavior: "smooth" });
       } else {
@@ -809,7 +838,7 @@ function renderQuestion() {
   document.getElementById("backbtn").classList.toggle("hidden", step === 0);
 
   Array.from(progressEl.children).forEach((sp, i) => {
-    sp.classList.toggle("hidden", i < stepOffset);
+    sp.classList.toggle("hidden", i < stepOffset || i >= totalSteps());
     sp.classList.toggle("done", i >= stepOffset && i <= step);
   });
 }
@@ -817,9 +846,11 @@ function renderQuestion() {
 document.getElementById("backbtn").addEventListener("click", () => {
   if (step > 0) {
     step--;
-    if (step === 0 && stepOffset > 0) {
+    if (step === 0) {
       stepOffset = 0;
-      document.getElementById("introText").textContent = "5つの質問に答えるだけ。あなたにぴったりの家電が見つかります";
+      flow = [CAT_Q];
+      for (const k in answers) delete answers[k];
+      setIntro();
     }
     renderQuestion();
   }
@@ -872,10 +903,14 @@ function budgetFloor() {
 }
 
 function scoreProduct(p) {
-  const d = { size: 0, focus: 0, budget: 0 };
+  const d = { size: 0, focus: 0, other: 0, budget: 0 };
   const gap = sizeGap(p);
-  if (p.spot) {
+  if (!sizeQ(answers.cat)) {
+    d.size = 0; // 広さ・人数を聞かないジャンル（ドライヤー）
+  } else if (p.spot) {
     d.size = 0; // 体を直接あたためる器具（電気毛布・ホットカーペット・デスクパネル）は部屋を暖めないので、広さの加点はしない（2026-11-12）
+  } else if (answers.cat === "heater" && answers.size === "s" && !p.size.includes("s") && p.size.includes("l")) {
+    d.size = 0; // 木造15畳クラスの石油ファンヒーターは、〜8畳には大きすぎる（2026-12-24）。ほかの家電と違い、暖房は大は小を兼ねない
   } else if (gap === 0) {
     d.size = 3;
   } else if (AIR_CATS[answers.cat]) {
@@ -885,6 +920,9 @@ function scoreProduct(p) {
   }
   d.focus = (p.focus[answers.focus] || 0) * 3;
   if (answers.focus2 && answers.focus2 !== "none") d.focus += (p.focus[answers.focus2] || 0) * 1.5;
+  // 選ばなかった重視ポイントも、ごく小さく（0.1倍）足す（2026-12-24）。
+  // 選んだポイントが並んだときに、値段だけでなく「ほかの面でも優れているほう」を上に出すため。
+  for (const k in p.focus) if (k !== answers.focus && k !== answers.focus2) d.other += p.focus[k] * 0.1;
   if (answers.budget === 0) {
     d.budget = 1;
   } else if (p.price <= answers.budget) {
@@ -893,12 +931,21 @@ function scoreProduct(p) {
     // 高い商品をひいきするのではなく、本人が選んだ価格帯に入っているかを見る。
     // 「〜◯円」（いちばん安い選択肢）は下限0なので、これまで通り予算内は一律+3点。
     d.budget = p.price < budgetFloor() ? 1 : 3;
+    // 安い2つの選択肢は「できるだけ安く」「コスパ重視」なので、予算内でも安いほど少しだけ加点する（2026-12-24）。
+    // いちばん安い選択肢は最大+1点、真ん中は最大+0.5点。「◯円以上もOK」「こだわらない」には付けない。
+    const [low, mid] = CAT_BUDGETS[answers.cat] || [10000, 30000];
+    if (answers.budget === low) d.budget += 1 - p.price / low;
+    else if (answers.budget === mid && p.price >= low) d.budget += 0.5 * (1 - (p.price - low) / (mid - low));
   } else {
     // 予算超過は超過率に応じて減点(15%以内なら軽め)
     const ratio = (p.price - answers.budget) / answers.budget;
     d.budget = -(ratio <= 0.15 ? 2 : 4 + Math.min(12, Math.round(ratio * 6)));
   }
-  d.total = d.size + d.focus + d.budget;
+  // 画面に出す点数と合計が食い違わないよう、0.1点きざみにそろえてから足す
+  d.focus = Math.round(d.focus * 10) / 10;
+  d.budget = Math.round(d.budget * 10) / 10;
+  d.other = Math.round(d.other * 10) / 10;
+  d.total = Math.round((d.size + d.focus + d.other + d.budget) * 10) / 10;
   return d;
 }
 
@@ -978,6 +1025,8 @@ function showResult(forcedModel) {
   // 2位との差(シェアリンクで強制表示している場合は、順位そのままの2位を使う)
   const secondCandidate = candidates.find(c => c.p !== winner);
 
+  const tied = !!secondCandidate && winner === candidates[0].p && candidates[0].t === secondCandidate.t && winnerScore.total === secondCandidate.s.total;
+
   document.getElementById("resultTitle").textContent =
     "あなたにぴったりの" + CAT_NAMES[answers.cat] + "はこれ！";
 
@@ -995,9 +1044,11 @@ function showResult(forcedModel) {
   });
 
   document.getElementById("winReason").innerHTML =
-    "<strong>この商品が1位の理由：</strong>「" + escapeHtml(answers.sizeLabel) + "」で「" +
-    escapeHtml(answers.focusLabel) + "」重視" + (answers.focus2 && answers.focus2 !== "none" ? "（次いで「" + escapeHtml(answers.focus2Label) + "」）" : "") + "というあなたの条件に、候補の中でもっとも高くマッチしました。";
+    "<strong>この商品が1位の理由：</strong>" + (sizeQ(answers.cat) ? "「" + escapeHtml(answers.sizeLabel) + "」で" : "") + "「" +
+    escapeHtml(answers.focusLabel) + "」重視" + (answers.focus2 && answers.focus2 !== "none" ? "（次いで「" + escapeHtml(answers.focus2Label) + "」）" : "") + "というあなたの条件に、" + (tied ? "候補の中でもっとも高い点数でした。同じ点数の商品がほかにもあるため、その中で価格がいちばん安いこの商品を1位にしています。" : "候補の中でもっとも高くマッチしました。");
 
+  document.getElementById("sbSizeRow").style.display = sizeQ(answers.cat) ? "" : "none";
+  document.getElementById("sbOther").textContent = fmtScore(winnerScore.other) + "（選ばなかったポイントの評価を少しだけ加点）";
   document.getElementById("sbSizeLabel").textContent = sizeWord();
   document.getElementById("sbSize").textContent =
     fmtScore(winnerScore.size) + (winner.spot ? "（部屋ではなく体を直接あたためるタイプ）" : answers.cat === "futon" ? (winnerScore.size > 0 ? "（乾かしたい布団の大きさ・枚数に対応）" : "（布団の大きさ・枚数の対応は未確認）") : CAT_GROUPS[answers.cat] !== "air" ? (winnerScore.size > 0 ? "（" + sizeWord() + "の目安に合っています）" : "（" + sizeWord() + "の目安とは合っていません）") : winnerScore.size > 0 ? "（あなたの部屋の広さに対応）" : "（対応サイズ外）");
@@ -1007,7 +1058,7 @@ function showResult(forcedModel) {
   if (answers.budget === 0) budgetNote = "（予算希望なし）";
   else if (winnerScore.budget === 1) budgetNote = "（選んだ予算より安い）";
   else if (winnerScore.budget > 0) budgetNote = "（予算内）";
-  else budgetNote = "（予算をやや超過）";
+  else budgetNote = winnerScore.budget === -2 ? "（予算を少し超過）" : "（予算を超過）";
   document.getElementById("sbBudget").textContent = fmtScore(winnerScore.budget) + budgetNote;
 
   const sbGapEl = document.getElementById("sbGap");
@@ -1017,7 +1068,7 @@ function showResult(forcedModel) {
     const gap = Math.round((winnerScore.total - secondCandidate.s.total) * 10) / 10;
     sbGapEl.innerHTML =
       "合計 <strong>" + winnerTotal + "点</strong>。2位の「" + secondCandidate.p.maker + " " + secondCandidate.p.name +
-      "」（" + secondTotal + "点）とは<strong>" + gap + "点差</strong>でした。";
+      "」（" + secondTotal + "点）" + (tied ? "とは<strong>同点</strong>で、価格が安いほうを1位にしました。" : "とは<strong>" + gap + "点差</strong>でした。");
   } else {
     sbGapEl.textContent = "合計 " + winnerTotal + "点。このジャンルでは現在この1商品のみをご紹介しています。";
   }
@@ -1026,7 +1077,7 @@ function showResult(forcedModel) {
   const caveats = [];
   if (winner.spot) {
     caveats.push("部屋全体を暖める器具ではありません。ふとんの中・足元・座る場所など、体を直接あたためるタイプです。部屋ごと暖めたい場合は2位以下もご覧ください。");
-  } else if (winnerScore.size <= 0) {
+  } else if (sizeQ(answers.cat) && winnerScore.size <= 0) {
     caveats.push(answers.cat === "futon"
       ? (answers.size === "l" ? "2組を同時に乾かす作り（ノズル2本）ではないため、1組ずつ順番に使います。" : "メーカーの公式情報では、ダブルサイズへの対応がはっきり書かれていません。")
       : CAT_GROUPS[answers.cat] === "air" ? "対応畳数（サイズ）の目安が、回答いただいた部屋の広さと完全には一致しません。"
@@ -1057,7 +1108,7 @@ function showResult(forcedModel) {
   if (caveats.length > 0) {
     caveatBox.innerHTML = "<span class='cv-title'>この商品の弱点</span>" + caveats.map(c => "・" + c).join("<br>");
   } else {
-    caveatBox.innerHTML = "<span class='cv-title'>この商品の弱点</span>今回の条件では、" + sizeWord() + "・重視ポイント・予算のいずれにも大きな弱点は見つかりませんでした。";
+    caveatBox.innerHTML = "<span class='cv-title'>この商品の弱点</span>今回の条件では、" + (sizeQ(answers.cat) ? sizeWord() + "・" : "") + "重視ポイント・予算のいずれにも大きな弱点は見つかりませんでした。";
   }
   caveatBox.style.display = "";
 
@@ -1071,10 +1122,11 @@ function showResult(forcedModel) {
       const diff = winner.price - s2.price;
       reasons.push("予算を最優先するなら、2位の方が約" + diff.toLocaleString("ja-JP") + "円安く抑えられます。");
     }
-    if ((s2.focus[answers.focus] || 0) > (winner.focus[answers.focus] || 0)) {
+    // 0.1〜0.2点の差は言い立てない（0.3点以上の差があるときだけ案内する）
+    if ((s2.focus[answers.focus] || 0) - (winner.focus[answers.focus] || 0) > 0.25) {
       reasons.push("「" + escapeHtml(answers.focusLabel) + "」を特に重視するなら、2位の方が相性が良い場合があります。");
     }
-    if (answers.focus2 && answers.focus2 !== "none" && (s2.focus[answers.focus2] || 0) > (winner.focus[answers.focus2] || 0)) {
+    if (answers.focus2 && answers.focus2 !== "none" && (s2.focus[answers.focus2] || 0) - (winner.focus[answers.focus2] || 0) > 0.25) {
       reasons.push("「" + escapeHtml(answers.focus2Label) + "」を優先するなら、2位も検討する価値があります。");
     }
     if (s2Score.size > winnerScore.size) {
@@ -1160,8 +1212,8 @@ function showResult(forcedModel) {
 document.getElementById("retryBtn").addEventListener("click", () => {
   step = 0;
   stepOffset = 0;
-  document.getElementById("introText").textContent = "5つの質問に答えるだけ。あなたにぴったりの家電が見つかります";
   flow = [CAT_Q];
+  setIntro();
   for (const k in answers) delete answers[k];
   history.replaceState(null, "", location.pathname);
   document.getElementById("rankList").innerHTML = "";
@@ -1196,7 +1248,7 @@ try {
     if (st && st.a && st.a.cat && CAT_NAMES[st.a.cat]) {
       Object.assign(answers, st.a);
       buildFlow(answers.cat);
-      step = TOTAL_STEPS - 1;
+      step = flow.length - 1;
       showResult(st.m);
       restored = true;
     }
@@ -1211,7 +1263,7 @@ if (!restored) {
     buildFlow(mc[1]);
     step = 1;
     stepOffset = 1;
-    document.getElementById("introText").textContent = "4つの質問に答えるだけ。あなたにぴったりの家電が見つかります";
+    setIntro();
     history.replaceState(null, "", location.pathname);
   }
   renderQuestion();
