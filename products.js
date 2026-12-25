@@ -37,7 +37,7 @@ const PRODUCTS = [
     "maker": "siroca",
     "model": "SF-16A351",
     "name": "3Dサーキュレーター",
-    "price": 9370,
+    "price": 9328,
     "size": [
       "s",
       "m",
@@ -53,7 +53,7 @@ const PRODUCTS = [
     },
     "rank": 2,
     "img": "https://tshop.r10s.jp/siroca/cabinet/sf-16a351/imgrc0124102990.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4589919849260%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4589919849260%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4589919849260%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4589919849260%2F",
     "point": "3D首振り＋衣類乾燥モード搭載の新モデル",
     "features": [
       "3D首振りで部屋全体の空気を循環",
@@ -393,7 +393,7 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128569336%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128569336%2F",
     "point": "一人暮らしの部屋干しにちょうどいい定番機",
     "features": [
-      "6.3L/日(60Hz)でワンルームに最適",
+      "6.3L/日（60Hz）でワンルームに最適",
       "夏に強いコンプレッサー式",
       "省エネ性に優れたコロナ製",
       "日本製で安心の品質"
@@ -424,7 +424,7 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550556189699%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550556189699%2F",
     "point": "プラズマクラスターで部屋干し臭も抑える",
     "features": [
-      "除湿6.3L/日(50Hz)・7.1L/日(60Hz)",
+      "除湿6.3L/日（50Hz）・7.1L/日（60Hz）",
       "プラズマクラスターで生乾き臭対策",
       "衣類乾燥モード搭載",
       "コンパクトで移動もラク"
@@ -515,7 +515,7 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128578536%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4906128578536%2F",
     "point": "大能力＋ヒーター温風乾燥のハイエンド機",
     "features": [
-      "18L/日(60Hz)の大能力コンプレッサー式",
+      "18L/日（60Hz）の大能力コンプレッサー式",
       "広範囲スイング送風",
       "梅雨の大量部屋干しに強い"
     ],
@@ -1285,7 +1285,7 @@ const PRODUCTS = [
     "cat": "dryer",
     "maker": "パナソニック",
     "model": "EH-NA0J",
-    "name": "ヘアードライヤー ナノケア(旧モデル)",
+    "name": "ヘアードライヤー ナノケア（旧モデル）",
     "price": 32600,
     "size": [
       "s",
@@ -1300,12 +1300,12 @@ const PRODUCTS = [
       "compact": 1.8,
       "multi": 1
     },
-    "point": "EH-NA0Kの1世代前。現在は在庫限りで値上がり傾向",
+    "point": "EH-NA0Kの1世代前。流通量が減った旧モデル",
     "features": [
       "EH-NA0Kとほぼ同機能",
-      "公式サイトはEH-NA0Kへ案内中(2025年9月に世代交代)",
+      "メーカー公式はEH-NA0Kへ案内中（2025年9月に世代交代）",
       "高浸透ナノイー搭載",
-      "新品在庫は限られ現在はEH-NA0Kより高い場合がある"
+      "新品の数が減り、EH-NA0Kより高くなることもある"
     ],
     "img": "https://tshop.r10s.jp/alljapan-online-shop/cabinet/kaden/08229209/imgrc0096194198.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmedicell51%2F4549980652961%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmedicell51%2F4549980652961%2F",
@@ -1411,7 +1411,7 @@ const PRODUCTS = [
     "maker": "フィリップス",
     "model": "ソニッケアー プロテクトクリーン",
     "name": "ソニッケアー プロテクトクリーン",
-    "price": 7980,
+    "price": 9980,
     "size": [
       "s",
       "m"
@@ -1732,7 +1732,7 @@ const PRODUCTS = [
       "適用床面積 木造和室〜9畳／プレハブ洋室〜15畳",
       "上からも下からも注げる「どっちも給水」",
       "消費電力 強190W／静音12W／エコ強24W",
-      "電気代 強 約5.9円/h・静音 約0.37円/h（31円/kWh）",
+      "電気代 強 約5.9円/時・静音 約0.37円/時（31円/kWh）",
       "プラズマクラスター7000・連続加湿 強7.2h／静音19h"
     ],
     "img": "https://tshop.r10s.jp/kabuozaki/cabinet/09052302/imgrc0126295884.jpg",
@@ -1792,8 +1792,8 @@ const PRODUCTS = [
     "point": "消費電力を約69%削減。1年中カラッと乾かす省エネ機",
     "features": [
       "エコ・ハイブリッド方式で除湿205W／225W(50/60Hz)",
-      "定格除湿 10.5L／12.5L日(50/60Hz)",
-      "約2kgの洗濯物を速乾90分(梅雨時)",
+      "定格除湿 10.5／12.5L/日（50/60Hz）",
+      "約2kgの洗濯物を速乾90分（梅雨時）",
       "ナノイーX 48兆・ツインルーバー",
       "タンク約3.2L・連続排水に対応",
       "583×370×225mm・13.0kg"
@@ -2871,10 +2871,10 @@ const PRODUCTS = [
       "compact": 2.7,
       "multi": 1
     },
-    "point": "ナノケア最軽量475g、風量1.3㎥/分のコンパクトモデル",
+    "point": "ナノケア最軽量475g、風量1.3m³/分のコンパクトモデル",
     "features": [
       "ナノケアシリーズ最軽量 約475g",
-      "風量1.3㎥/分・消費電力1200W",
+      "風量1.3m³/分・消費電力1200W",
       "「ナノイー」搭載で静電気を抑制",
       "高さ21.7cmで持ち運びやすい"
     ],
@@ -3085,7 +3085,7 @@ const PRODUCTS = [
     "point": "部屋干しおまかせムーブアイ搭載、賢く乾かすサラリ",
     "features": [
       "部屋干しおまかせムーブアイが濡れた衣類を狙って送風",
-      "除湿能力 11L/日(50Hz)・12L/日(60Hz)",
+      "除湿能力 11L/日（50Hz）・12L/日（60Hz）",
       "運転音 除湿 強47dB／弱39dB",
       "洗濯物は約6kgまで・2kgなら約105分で乾燥"
     ],
@@ -3115,7 +3115,7 @@ const PRODUCTS = [
     "point": "老舗トヨトミの手堅い定番機",
     "features": [
       "夏に強いコンプレッサー式",
-      "6L/日(60Hz)でワンルーム〜寝室に",
+      "6L/日（60Hz）でワンルーム〜寝室に",
       "シンプルで使いやすい操作性",
       "本体 約10kg・冷凍サイクルは3年保証"
     ],
@@ -3145,7 +3145,7 @@ const PRODUCTS = [
     "features": [
       "ペットボトルほどの小型ボディ（高さ約22cm）",
       "フィルター買い替え不要で洗って繰り返し使える",
-      "デスクまわり向け（30分で約4.3㎡分を清浄・メーカー公表）",
+      "デスクまわり向け（30分で約4.3m²分を清浄・メーカー公表）",
       "コンパクトで持ち運びやすい"
     ],
     "img": "https://tshop.r10s.jp/toconnect/cabinet/07831354/09225771/rakuten_mini01-1.jpg",
@@ -3349,7 +3349,7 @@ const PRODUCTS = [
     },
     "point": "6千円台で象印の安心安全設計",
     "features": [
-      "転倒湯もれ防止構造(新安全基準適合品)",
+      "転倒湯もれ防止構造（新安全基準適合品）",
       "本体が熱くなりにくい二重構造",
       "1.0Lの使いやすいサイズ",
       "6千円台の高コスパ"
@@ -3453,7 +3453,7 @@ const PRODUCTS = [
     "maker": "フィリップス",
     "model": "ソニッケアー 2100",
     "name": "ソニッケアー 2100シリーズ",
-    "price": 5943,
+    "price": 5913,
     "size": [
       "s"
     ],
@@ -3473,7 +3473,7 @@ const PRODUCTS = [
       "替えブラシも入手しやすい"
     ],
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/13344250/8720689050920_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F8720689050920%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F8720689050920%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689050920%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689050920%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%82%BD%E3%83%8B%E3%83%83%E3%82%B1%E3%82%A2%E3%83%BC%202100%20%E9%9B%BB%E5%8B%95%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7%20%E6%9C%AC%E4%BD%93&tag=tanosiikitaic-22"
   },
   {
@@ -3554,7 +3554,7 @@ const PRODUCTS = [
     "features": [
       "加湿量 標準500mL/h（静音375／eco365mL/h）・タンク約4.0L",
       "適用床面積 木造和室〜8.5畳／プレハブ洋室〜14畳",
-      "消費電力 標準163W／eco運転11W（eco時 約0.34円/h）",
+      "消費電力 標準163W／eco運転11W（eco時 約0.34円/時）",
       "運転音 最小15dB・連続加湿 標準8.0h／eco11.0h",
       "外形寸法 37.5×37.5×19cm・約4.5kg"
     ],
@@ -4124,11 +4124,11 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectkoh%2Fwho836%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectkoh%2Fwho836%2F",
     "point": "暖房と加湿を1台で。加湿量650mL/hは電気温風機クラス最大級",
     "features": [
-      "暖房強 1200W(50Hz)・木造3畳/コンクリ4.5畳まで",
-      "加湿量650mL/h・タンク3.1L(強＋加湿で連続約4.8h)",
+      "暖房強 1200W（50Hz）・木造3畳/コンクリ4.5畳まで",
+      "加湿量650mL/h・タンク3.1L（強＋加湿で連続約4.8h）",
       "加湿の適用は木造11畳・プレハブ18畳",
       "プラズマクラスター7000搭載・フィルター自動洗浄",
-      "電気代 強 約37円/h(31円/kWh・50Hz)"
+      "電気代 強 約37円/時（31円/kWh・50Hz）"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B0DM8JRW5B?tag=tanosiikitaic-22",
     "officialUrl": "https://jp.sharp/danbou/products/hxtk12/"
@@ -4157,8 +4157,8 @@ const PRODUCTS = [
       "温風 強1170W/弱640W(50Hz)",
       "ひとセンサー・室温センサーで自動節電",
       "ナノイーX搭載",
-      "37.9×23.5×14.0cm(高さ×幅×奥行)",
-      "電気代 強 約36.3円/h(31円/kWh換算・室温15℃)"
+      "37.9×23.5×14.0cm（高さ×幅×奥行）",
+      "電気代 強 約36.3円/時（31円/kWh換算・室温15℃）"
     ],
     "officialUrl": "https://panasonic.jp/danbo/products/DS-FZX1200/spec.html",
     "amazon": "https://www.amazon.co.jp/dp/B0DGP3YGK6?tag=tanosiikitaic-22"
@@ -4186,7 +4186,7 @@ const PRODUCTS = [
     "features": [
       "ターボ1200W/標準1000W/節電550Wの3段階",
       "人感＋室温のWセンサーで自動運転",
-      "木造3畳・コンクリ4.5畳まで(断熱材なし)",
+      "木造3畳・コンクリ4.5畳まで（断熱材なし）",
       "270×130×378mm / 2.4kg と軽量",
       "温度設定16/20/24/28℃・転倒時停止"
     ],
@@ -4216,7 +4216,7 @@ const PRODUCTS = [
     "point": "1時間 約1.0円。部屋ごと暖めない省エネ暖房",
     "features": [
       "消費電力 定格54W",
-      "1時間の電気代 強 約1.0円(室温10℃)",
+      "1時間の電気代 強 約1.0円（室温10℃）",
       "約140×80cmのシングルSサイズ",
       "標準表面温度 強51℃／「3」37℃",
       "コントローラーを外して丸洗い可"
@@ -4280,7 +4280,7 @@ const PRODUCTS = [
       "2畳相当・定格490W",
       "1時間の電気代 高 約10.4円／中 約7.1円",
       "暖房面積を2面で切換できる",
-      "室温センサー・2H/4H切タイマー・切り忘れ防止(8時間)",
+      "室温センサー・2H/4H切タイマー・切り忘れ防止（8時間）",
       "176×176cm・約3.2kg / 12折で収納",
       "ダニ対策機能つき"
     ],
@@ -4314,7 +4314,7 @@ const PRODUCTS = [
       "サーモスタットで設定温度を自動キープ",
       "24時間タイマー（30分単位でON/OFF設定）",
       "幅260×奥行430×高さ650mm / 約12.4kg・キャスター付き",
-      "電気代 最大 約37.2円/h（31円/kWh換算）"
+      "電気代 最大 約37.2円/時（31円/kWh換算）"
     ],
     "amazon": "https://www.amazon.co.jp/dp/B09BTV9SSQ?tag=tanosiikitaic-22",
     "officialUrl": "https://www.delonghi.com/ja-jp/p/oiruhi%E3%83%BCta%E3%83%BC-rhj21f0812-gy-vueruteikarudo-oiruhi%E3%83%BCta%E3%83%BC-shida%E3%83%BCgure%E3%83%BC/RHJ21F0812-GY.html?pid=0108156301"
@@ -4347,7 +4347,7 @@ const PRODUCTS = [
       "省エネセンサー＋ゆらぎ運転で電気代を節約",
       "タテヨコ自在・自動首振り3段階（30°/50°/70°）",
       "高さ718×幅343×奥行293mm / 6.3kg・日本製",
-      "電気代 強 約35.7円/h（31円/kWh換算）"
+      "電気代 強 約35.7円/時（31円/kWh換算）"
     ],
     "officialUrl": "https://www.corona.co.jp/heating/coreheat/past/coreheat/lineup.html",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AD%E3%83%8A%20%E9%9B%BB%E6%B0%97%E3%82%B9%E3%83%88%E3%83%BC%E3%83%96&tag=tanosiikitaic-22"
@@ -4378,7 +4378,7 @@ const PRODUCTS = [
       "自動首振り（70°）で広めに暖める",
       "高さ897×幅306×奥行306mm / 3.4kg のスリム設計",
       "転倒オフスイッチ・過熱防止装置つき（日本製）",
-      "電気代 強 約27.9円/h（31円/kWh換算）"
+      "電気代 強 約27.9円/時（31円/kWh換算）"
     ],
     "officialUrl": "https://www.corona.co.jp/heating/coreheat/slimcarbon/lineup.html",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AD%E3%83%8A%20%E9%9B%BB%E6%B0%97%E3%82%B9%E3%83%88%E3%83%BC%E3%83%96&tag=tanosiikitaic-22"
@@ -5347,7 +5347,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "MRO-S7E",
     "name": "ヘルシーシェフ 過熱水蒸気オーブンレンジ 27L",
-    "price": 55654,
+    "price": 44990,
     "size": [
       "m",
       "l"
@@ -5608,7 +5608,7 @@ const PRODUCTS = [
       "自動メニュー13種類（お弁当・冷凍あたため・野菜ゆでなど）",
       "年間消費電力量59.5kWh/年"
     ],
-    "img": "https://tshop.r10s.jp/dtc/cabinet/mc4186/2093269.jpg",
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000000772/4571526730888_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571526730888%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4571526730888%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0BW9GT7YD?tag=tanosiikitaic-22",
     "officialUrl": "https://www.haier.com/jp/kitchen/jm-fh18j.shtml"
@@ -5667,7 +5667,7 @@ const PRODUCTS = [
       "自動首振り（約70°）で広めに暖める",
       "高さ63×幅30×奥行30cm / 約3.0kg",
       "転倒オフスイッチつき・タイマーは無し（消し忘れに注意）",
-      "電気代 1000Wで約31円/h（31円/kWh換算）"
+      "電気代 1000Wで約31円/時（31円/kWh換算）"
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001942/4962365031975_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4962365031975%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4962365031975%2F",
