@@ -1713,7 +1713,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "HV-T55",
     "name": "プラズマクラスター加湿器",
-    "price": 27800,
+    "price": 15800,
     "size": [
       "m"
     ],
@@ -1736,7 +1736,7 @@ const PRODUCTS = [
       "プラズマクラスター7000・連続加湿 強7.2h／静音19h"
     ],
     "img": "https://tshop.r10s.jp/kabuozaki/cabinet/09052302/imgrc0126295884.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F14promo%2F20240207-22500%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2F14promo%2F20240207-22500%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550556140669%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550556140669%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FPWXNQ3G?tag=tanosiikitaic-22",
     "officialUrl": "https://jp.sharp/kashitsu/products/hvt55/"
   },
@@ -3029,7 +3029,7 @@ const PRODUCTS = [
       "アイリス公式ストアで購入可"
     ],
     "img": "https://tshop.r10s.jp/irisplaza-r/cabinet/11073544/12096888/imgrc0110283253.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F282763%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F282763%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakarie%2F282763%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fakarie%2F282763%2F",
     "amazon": "https://www.amazon.co.jp/dp/B087RM7DD6?tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/support/4967576463041"
   },
@@ -3628,7 +3628,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "EC-AR11-B",
     "name": "SHARP RACTIVE Air EC-AR11",
-    "price": 31030,
+    "price": 31450,
     "size": [
       "s",
       "m"
@@ -3649,7 +3649,7 @@ const PRODUCTS = [
       "からみにく〜いブラシで髪の毛のお手入れが簡単"
     ],
     "img": "https://tshop.r10s.jp/winkstore/cabinet/269000/268918.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000916109%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000916109%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fec-ar11-b%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fec-ar11-b%2F",
     "officialUrl": "https://jp.sharp/souji/products/ecar11/spec/",
     "amazon": "https://www.amazon.co.jp/dp/B0HM2KMRL2?tag=tanosiikitaic-22"
   },
@@ -3687,7 +3687,7 @@ const PRODUCTS = [
     "maker": "三菱電機",
     "model": "NJ-BW10G",
     "name": "本炭釜 紬 IH炊飯器 5.5合",
-    "price": 54344,
+    "price": 60600,
     "size": [
       "m",
       "l"
@@ -3707,7 +3707,7 @@ const PRODUCTS = [
       "かため好きに刺さる粒立ち食感"
     ],
     "img": "https://tshop.r10s.jp/hikaritv/cabinet/plala/201/01253/2010125340_k.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-denki%2F81575%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-denki%2F81575%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyousui%2Fnj-bw10g-b-001%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyousui%2Fnj-bw10g-b-001%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0D78WW85Q?tag=tanosiikitaic-22"
   },
   {
@@ -3920,7 +3920,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "KI-TS50",
     "name": "加湿空気清浄機 プラズマクラスター25000",
-    "price": 39800,
+    "price": 32800,
     "size": [
       "m",
       "l"
@@ -5958,7 +5958,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "NI-FS40C",
     "name": "衣類スチーマー",
-    "price": 6980,
+    "price": 8270,
     "size": [
       "s",
       "l"
@@ -5971,7 +5971,7 @@ const PRODUCTS = [
       "compact": 2.9,
       "multi": 1
     },
-    "point": "7千円以下で、スチームとプレスの両方ができる",
+    "point": "8千円台で、スチームとプレスの両方ができる",
     "features": [
       "ハンガーのままスチーム、アイロン面でプレスもできる2WAY",
       "スチーム量 平均約11g/分",
@@ -5980,7 +5980,7 @@ const PRODUCTS = [
       "温度は約160℃のみ・消費電力950W"
     ],
     "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000017/4550719157350_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisiadenki%2F4550719157350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisiadenki%2F4550719157350%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20NI-FS40C&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-FS40C.html"
   },
@@ -6504,7 +6504,7 @@ const PRODUCTS = [
     "maker": "ブラウン",
     "model": "9657cc",
     "name": "電気シェーバー シリーズ9 Pro+（洗浄器つき）",
-    "price": 43780,
+    "price": 43800,
     "size": [
       "m"
     ],
@@ -6525,7 +6525,7 @@ const PRODUCTS = [
       "本体約207g・ケースと洗浄液つき"
     ],
     "img": "https://tshop.r10s.jp/jism/cabinet/0018/4987176269775.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4987176269775-23-8314-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4987176269775-23-8314-n%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4987176269775%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4987176269775%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%209657cc&tag=tanosiikitaic-22",
     "officialUrl": "https://www.braun.jp/ja-jp/male-grooming/shavers-for-men/series-9/series-9-pro-plus-9657cc"
   },
