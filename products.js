@@ -567,7 +567,7 @@ const PRODUCTS = [
       "quiet": 2.9,
       "power": 1.8,
       "care": 2,
-      "eco": 3,
+      "eco": 2.8,
       "compact": 3,
       "multi": 2
     },
@@ -1848,7 +1848,7 @@ const PRODUCTS = [
       "power": 1.6,
       "care": 2,
       "eco": 3,
-      "compact": 3,
+      "compact": 2.8,
       "multi": 3
     },
     "point": "送風+除湿のW効果で部屋干しが早く乾く",
@@ -4875,7 +4875,7 @@ const PRODUCTS = [
       "quiet": 2.9,
       "power": 1.6,
       "care": 2,
-      "eco": 3,
+      "eco": 2.8,
       "compact": 3,
       "multi": 1
     },
@@ -6194,5 +6194,125 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4967576830263%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4967576830263%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%B3%20IRN-CL20C&tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/home-appliances/iron-steamer/cordless-iron/iron-cordless-cl30c"
+  },
+  {
+    "cat": "vacuum",
+    "maker": "アイリスオーヤマ",
+    "model": "SBD-202P",
+    "name": "充電式紙パックスティッククリーナー",
+    "price": 19800,
+    "size": [
+      "s",
+      "m"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 2,
+      "care": 3,
+      "eco": 2.7,
+      "compact": 2.8,
+      "multi": 2
+    },
+    "point": "約1.1kgと軽い紙パック式。紙パック50枚と充電スタンドつき",
+    "features": [
+      "約1.1kg（ヘッドとパイプ込み）",
+      "紙パック式で、捨てるときにホコリが舞いにくい",
+      "標準 約17分・ターボ 約8分（充電 約4時間）",
+      "置くだけの充電スタンドと静電モップつき"
+    ],
+    "img": "https://tshop.r10s.jp/a-price/cabinet/pics/1231/4967576789943.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4967576789943%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4967576789943%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20%E6%8E%83%E9%99%A4%E6%A9%9F%20SBD-202P&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/home-appliances/vacuum-cleaner/rechargeable-stick-cleaner/cleaner-stick-cordless-sbc202"
+  },
+  {
+    "cat": "dehumidifier",
+    "maker": "アイリスオーヤマ",
+    "model": "AJ-C48A",
+    "name": "衣類乾燥除湿機 4.8L（コンプレッサー式）",
+    "price": 14800,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 0.8,
+      "care": 2,
+      "eco": 3,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "幅約24cm・約7.3kg。1人分の部屋干しに向く小型の除湿機",
+    "features": [
+      "除湿能力 3.7L/日（50Hz）・4.8L/日（60Hz）",
+      "広さの目安 木造4.5〜6畳・鉄筋9〜12畳",
+      "風が上下に動く自動ルーバーつき",
+      "タンク約1.8L・市販のホースで続けて排水もできる",
+      "コンプレッサー式なので、梅雨から夏が得意"
+    ],
+    "img": "https://tshop.r10s.jp/beisia/cabinet/irisohyama/1/4967576834407_00.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4967576834407%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4967576834407%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%82%AA%E3%83%BC%E3%83%A4%E3%83%9E%20%E9%99%A4%E6%B9%BF%E6%A9%9F%20AJ-C48A&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.irisohyama.co.jp/products/support/4967576834407"
+  },
+  {
+    "cat": "purifier",
+    "maker": "Levoit",
+    "model": "Core Mini",
+    "name": "コンパクト空気清浄機",
+    "price": 7980,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 0.8,
+      "care": 2,
+      "eco": 3,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "約1kg・高さ約26cm。個室や寝室に置きやすい小型機",
+    "features": [
+      "適用床面積の目安は12畳（19m²）まで",
+      "運転音 27〜44dB・消費電力 約1.2〜6.5W",
+      "ホコリと花粉を集めるフィルターに、脱臭用の活性炭つき",
+      "ボタン1つで3段階（ホコリのセンサーと自動運転は無し）",
+      "フィルター交換は6〜8か月ごと"
+    ],
+    "img": "https://tshop.r10s.jp/ecjoy/cabinet/image1216/20533183.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryohinseikatsukan%2Ftsuhan-123-kqjhq01-01%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fryohinseikatsukan%2Ftsuhan-123-kqjhq01-01%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=Levoit%20%E7%A9%BA%E6%B0%97%E6%B8%85%E6%B5%84%E6%A9%9F%20Core%20Mini&tag=tanosiikitaic-22",
+    "officialUrl": "https://cdn.shopify.com/s/files/1/0628/6435/9667/files/Levoit_Core_Mini.pdf"
+  },
+  {
+    "cat": "microwave",
+    "maker": "山善",
+    "model": "YRM-HF171",
+    "name": "単機能レンジ 17L ヘルツフリー",
+    "price": 9980,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 1,
+      "power": 0.8,
+      "care": 1,
+      "eco": 3,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "ごはんと飲み物の自動あたためつき。全国どこでも使える17L",
+    "features": [
+      "約17Lのターンテーブル式（丸皿 約25.5cm）",
+      "ヘルツフリーで東日本・西日本どちらでも使える",
+      "出力 50Hz:500W／60Hz:650W",
+      "ごはん・飲み物の自動あたためと、重さで選ぶ解凍",
+      "幅44×奥行32.5×高さ25.5cm・約10.7kg"
+    ],
+    "img": "https://tshop.r10s.jp/yamazenkaden/cabinet/pc_sub/085/96979-15.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2Fxt113%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2Fxt113%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E5%B1%B1%E5%96%84%20%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%20YRM-HF171&tag=tanosiikitaic-22",
+    "officialUrl": "https://yamazenbizcom.jp/client_info/YAMAZEN/itemimage/manual/XT113.pdf"
   }
 ];
