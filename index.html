@@ -34,7 +34,7 @@
   }
 }
 </script>
-<meta name="description" content="5つの質問に答えるだけで、あなたにぴったりの家電が見つかる無料診断。除湿機・空気清浄機・暖房・掃除機・炊飯器・ドライヤー・布団乾燥機・電子レンジ・衣類スチーマーなど15カテゴリ・200点以上の人気家電から、部屋の広さ・重視ポイント・予算に合わせて最適な1台をおすすめします。">
+<meta name="description" content="5つの質問に答えるだけで、あなたにぴったりの家電が見つかる無料診断。除湿機・空気清浄機・暖房・掃除機・炊飯器・ドライヤー・布団乾燥機・電子レンジ・電気シェーバーなど16カテゴリ・200点以上の人気家電から、部屋の広さ・重視ポイント・予算に合わせて最適な1台をおすすめします。">
 <link rel="canonical" href="https://kadenshindan.com/">
 <meta property="og:title" content="ぴったり家電診断｜あなたに合う家電が30秒でわかる">
 <meta property="og:description" content="5つの質問に答えるだけ。条件に合った家電がランキング形式で見つかる無料診断サイト。">
@@ -498,6 +498,7 @@
         <a href="/osusume-futon.html">布団乾燥機</a>
         <a href="/osusume-microwave.html">電子レンジ</a>
         <a href="/osusume-steamer.html">衣類スチーマー・アイロン</a>
+        <a href="/osusume-shaver.html">電気シェーバー</a>
       </div>
     </div>
 
@@ -517,11 +518,12 @@
         <a href="/kataban-sharp-purifier.html">シャープ空気清浄機の型番の見方</a>
         <a href="/kataban-daikin-purifier.html">ダイキン空気清浄機の型番の見方</a>
         <a href="/kataban-panasonic-purifier.html">パナソニック空気清浄機の型番の見方</a>
+        <a href="/kaeba-shaver.html">シェーバーの替刃の品番早見表</a>
         <a href="/seisan-shuryo-kokeiki.html">世代交代した家電と後継機</a>
         <a href="/hikaku-roomba-105-205.html">ルンバMiniの2機種の違い</a>
         <a href="/hikaku-yhvx120-p180yx.html">パナソニックと三菱の除湿機の違い</a>
       </div>
-      <a class="allink" href="/kiji.html">記事一覧をすべて見る（全81本）→</a>
+      <a class="allink" href="/kiji.html">記事一覧をすべて見る（全85本）→</a>
     </div>
 
     <div class="accbox">
@@ -536,7 +538,7 @@
     <p style="margin-bottom:22px;">だからこの診断では、メーカー名を聞きません。部屋の広さ・重視すること・予算だけで、日本のメーカーも海外のメーカーも同じ基準で並べます。（<a href="/policy.html" style="color:var(--main-dark);">運営者について</a>）</p>
     <h2 style="font-size:0.95rem; color:var(--text); padding-left:10px; border-left:4px solid var(--main); margin-bottom:8px;">家電診断とは</h2>
     <p style="margin-bottom:8px;">「家電診断」は、カテゴリ・部屋の広さ（人数）・重視ポイント（1番目・2番目）・予算の5つの質問（ドライヤーは人数を聞かないので4つ）に答えるだけで、あなたの条件に合った家電をランキング形式で紹介する無料の診断サービスです。</p>
-    <p>対応カテゴリはサーキュレーター、扇風機、除湿機、空気清浄機、加湿器、暖房器具、コードレス掃除機、ロボット掃除機、炊飯器、電気ケトル、ドライヤー、電動歯ブラシ、布団乾燥機、電子レンジ、衣類スチーマー・アイロンの15ジャンル・<span id="pcount">205</span>商品。専門メディアや価格比較サイトの評価を参考に、毎週確認している楽天市場の実勢価格とあわせて掲載しています。静音性重視、お手入れのしやすさ重視、省エネ重視など、こだわりに合わせた1台がすぐに見つかります。</p>
+    <p>対応カテゴリはサーキュレーター、扇風機、除湿機、空気清浄機、加湿器、暖房器具、コードレス掃除機、ロボット掃除機、炊飯器、電気ケトル、ドライヤー、電動歯ブラシ、布団乾燥機、電子レンジ、衣類スチーマー・アイロン、電気シェーバーの16ジャンル・<span id="pcount">224</span>商品。専門メディアや価格比較サイトの評価を参考に、毎週確認している楽天市場の実勢価格とあわせて掲載しています。静音性重視、お手入れのしやすさ重視、省エネ重視など、こだわりに合わせた1台がすぐに見つかります。</p>
   </section>
 </main>
 
@@ -560,6 +562,7 @@ const CAT_NAMES = {
   futon: "布団乾燥機",
   microwave: "電子レンジ",
   steamer: "衣類スチーマー・アイロン",
+  shaver: "電気シェーバー",
 };
 
 // カテゴリ→質問グループ
@@ -570,10 +573,11 @@ const CAT_GROUPS = {
   dryer:"beauty", toothbrush:"beauty",
   futon:"futon",
   steamer:"steamer",
+  shaver:"shaver",
 };
 
 // 結果画面で「2問目」を何と呼ぶか（2026-11-20: 炊飯器などでも「部屋の広さ」と出ていたのを、グループごとの言葉に直した）
-const SIZE_WORD = { air:"部屋の広さ", clean:"住まいの広さ", kitchen:"使う人数", beauty:"使う人数", futon:"布団の大きさ", steamer:"使い方" };
+const SIZE_WORD = { air:"部屋の広さ", clean:"住まいの広さ", kitchen:"使う人数", beauty:"使う人数", futon:"布団の大きさ", steamer:"使い方", shaver:"使う場所" };
 function sizeWord() { return SIZE_WORD[CAT_GROUPS[answers.cat]] || "部屋の広さ"; }
 
 // Q2: 規模(s/m/l) — グループごとに聞き方を変える
@@ -609,6 +613,12 @@ const SIZE_Q = {
     { label:"ハンガーにかけたまま", sub:"着る前に、サッとシワを伸ばしたい", value:"s" },
     { label:"アイロン台でしっかり", sub:"シャツやズボンをまとめて仕上げたい", value:"m" },
     { label:"1台で両方", sub:"ふだんは吊るして、ときどきプレスも", value:"l" },
+  ]},
+  // 電気シェーバー（2026-12-25追加）: 広さの代わりに、使う場所を聞く（s=外出先、m=家、l=両方。lは約165gまでの軽い機種）
+  shaver: { title:"おもにどこで使いますか？", opts:[
+    { label:"家で毎日", sub:"洗面所やお風呂で、しっかり剃りたい", value:"m" },
+    { label:"外出先・旅行で", sub:"カバンに入れて持ち歩きたい", value:"s" },
+    { label:"家でも外でも", sub:"1台で両方使いたい", value:"l" },
   ]},
 };
 
@@ -675,6 +685,15 @@ const FOCUS_Q = {
     { label:"続けて使える長さ", sub:"水を足さずに何着もかけたい", value:"care" },
     { label:"コスパ", sub:"価格と性能のバランス", value:"eco" },
     { label:"機能の多さ", sub:"コードレス・温度調節・折り目つけなど", value:"multi" },
+  ]},
+  // 電気シェーバー（2026-12-25追加）。点数の根拠は automation/focus-spec.json（使える時間・刃の枚数・重さ）
+  shaver: { title:"いちばん重視するポイントは？", opts:[
+    { label:"濃いヒゲに向くこと", sub:"刃の枚数が多い・上位の機種がいい", value:"power" },
+    { label:"手入れのラクさ", sub:"自動で洗う機械つき・替刃の交換が少ない", value:"care" },
+    { label:"充電の持ち", sub:"充電の回数を減らしたい", value:"quiet" },
+    { label:"軽さ", sub:"小さくて軽いものがいい", value:"compact" },
+    { label:"コスパ", sub:"価格と性能のバランス", value:"eco" },
+    { label:"機能の多さ", sub:"パワーの自動調整・残量表示など", value:"multi" },
   ]},
 };
 
@@ -775,6 +794,7 @@ const CAT_BUDGETS = {
   futon:[12000,16000,25000],
   microwave:[15000,40000,90000],
   steamer:[7000,10000,17000],
+  shaver:[10000,25000,50000],
 };
 
 function fmtYen(n) {
@@ -812,6 +832,7 @@ const CAT_Q = { title:"どの家電をお探しですか？", key:"cat", grid:tr
   { label:"布団乾燥機", sub:"冷えた布団・ダニ・花粉の季節に", value:"futon" },
   { label:"電子レンジ", sub:"単機能からオーブンレンジまで", value:"microwave" },
   { label:"衣類スチーマー", sub:"服のシワ伸ばしに。アイロンも", value:"steamer" },
+  { label:"電気シェーバー", sub:"毎日のヒゲ剃り・持ち運びに", value:"shaver" },
 ]};
 
 // ===== 状態 =====
@@ -927,6 +948,8 @@ function fitTier(p) {
   if (answers.cat === "futon") return (answers.size === "l" && !p.size.includes("l")) ? 1 : 0;
   // 衣類スチーマー・アイロン（2026-12-25）: 吊るして使う専用の機種はプレスができず、アイロンは吊るしたままの使い方が主ではない。使い方に合わない機種は後ろへ回す
   if (answers.cat === "steamer") return p.size.includes(answers.size) ? 0 : 1;
+  // 電気シェーバー（2026-12-25）: 持ち歩きたい人に200g超の据え置き機、家で毎日使う人に2台目用の小型機が出ないようにする
+  if (answers.cat === "shaver") return p.size.includes(answers.size) ? 0 : 1;
   if (!AIR_CATS[answers.cat]) return 0;
   // 2026-11-12: 「パワー・性能」を1番目か2番目に選んだ人にも、体を暖める器具は答えにならないので後ろへ回す。
   if (p.spot) return (answers.size === "s" && answers.focus !== "power" && answers.focus2 !== "power") ? 0 : 1;

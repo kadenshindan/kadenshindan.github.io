@@ -6314,5 +6314,461 @@ const PRODUCTS = [
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2Fxt113%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamazenkaden%2Fxt113%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E5%B1%B1%E5%96%84%20%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%20YRM-HF171&tag=tanosiikitaic-22",
     "officialUrl": "https://yamazenbizcom.jp/client_info/YAMAZEN/itemimage/manual/XT113.pdf"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-L512W",
+    "name": "電気シェーバー ラムダッシュPRO 5枚刃 START",
+    "price": 27974,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.7,
+      "power": 2.8,
+      "care": 2,
+      "eco": 2,
+      "compact": 1,
+      "multi": 2
+    },
+    "rank": 1,
+    "point": "5枚刃と全方位に動くヘッドで2万円台。2026年9月発売の新モデル",
+    "features": [
+      "5枚刃（往復式）・約14,000ストローク/分",
+      "ヒゲの濃さに合わせてパワーを変えるラムダッシュAI＋",
+      "満充電で約14日（1日3分）・約1時間充電",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "本体約200g・キワゾリ刃・ポーチつき"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001972/4550719482278_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719482278%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719482278%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-L512W&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-L512W.html"
+  },
+  {
+    "cat": "shaver",
+    "maker": "ブラウン",
+    "model": "8663cc",
+    "name": "電気シェーバー シリーズ8（洗浄器つき）",
+    "price": 24533,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 2.6,
+      "power": 1.8,
+      "care": 3,
+      "eco": 2,
+      "compact": 0.9,
+      "multi": 2
+    },
+    "rank": 2,
+    "point": "アルコールで自動洗浄する機械がついて2万円台",
+    "features": [
+      "置くだけで洗浄・乾燥・充電する5in1アルコール洗浄器つき",
+      "4+1カットシステム（往復式）・ヘッドが前後40°動く",
+      "満充電で最大60分・60分で充電・5分で1回分",
+      "お風呂で剃れる",
+      "本体約207g・ケースと洗浄液つき"
+    ],
+    "img": "https://tshop.r10s.jp/try3/cabinet/11147956/13468151/4987176269911.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3%2F4987176269911%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3%2F4987176269911%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%208663cc&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.braun.jp/ja-jp/male-grooming/shavers-for-men/series-8/series-8-8663cc"
+  },
+  {
+    "cat": "shaver",
+    "maker": "IZUMI",
+    "model": "IZF-E863R",
+    "name": "電気シェーバー everedge 6枚刃",
+    "price": 19800,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 3,
+      "power": 3,
+      "care": 3,
+      "eco": 3,
+      "compact": 0.6,
+      "multi": 3
+    },
+    "rank": 3,
+    "point": "6枚刃で1万円台。刃と本体が5年保証で、替刃の出費が少ない",
+    "features": [
+      "6枚刃（往復式）・日本製",
+      "メーカーの試験で切れ味が5年持続。刃と本体を5年保証",
+      "満充電で約1か月（1日3分）・約2時間充電",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "本体約250g・ハードケースと充電用アダプターつき"
+    ],
+    "img": "https://tshop.r10s.jp/a-price/cabinet/pics/606/4906274014926.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4906274014926%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4906274014926%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=IZUMI%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20IZF-E863R&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.izumi.maxell.co.jp/kaden/products/izf_e863/"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-L342W",
+    "name": "電気シェーバー ラムダッシュ 3枚刃",
+    "price": 12760,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.7,
+      "power": 1.8,
+      "care": 2,
+      "eco": 3,
+      "compact": 2,
+      "multi": 2
+    },
+    "point": "約155gと軽い3枚刃。充電スタンドつきで1万円台前半",
+    "features": [
+      "3枚刃（往復式）・約13,000ストローク/分",
+      "ヒゲの濃さに合わせてパワーを変えるラムダッシュAI",
+      "満充電で約14日（1日3分）・約1時間充電",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "本体約155g・キワゾリ刃・充電スタンドつき"
+    ],
+    "img": "https://tshop.r10s.jp/kaden-sakura/cabinet/gazou90/es-l342w-k.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550719178287%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaden-sakura%2F4550719178287%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-L342W&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-L342W.html"
+  },
+  {
+    "cat": "shaver",
+    "maker": "ブラウン",
+    "model": "53-N52000s",
+    "name": "電気シェーバー シリーズ5+",
+    "price": 12345,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 1.8,
+      "care": 2,
+      "eco": 3,
+      "compact": 1.6,
+      "multi": 2
+    },
+    "point": "前後に動くヘッドの3枚刃が1万円台前半",
+    "features": [
+      "3連の密着ブレード（往復式）・前後に動くヘッド",
+      "パワーを2段階で切り替えられる",
+      "満充電で最大約50分・5分の充電で1回分",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "本体約182g・もみあげ用のトリマーつき"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001706/4987176328748_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176328748%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176328748%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%2053-N52000s&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.braun.jp/ja-jp/male-grooming/shavers-for-men/series-5plus-levant/series-5-53-n52000s"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-L650U",
+    "name": "電気シェーバー ラムダッシュPRO 6枚刃",
+    "price": 41300,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 1.7,
+      "power": 3,
+      "care": 2,
+      "eco": 1,
+      "compact": 0.9,
+      "multi": 3
+    },
+    "point": "「とても濃いヒゲ」向けにメーカーが案内する6枚刃",
+    "features": [
+      "6枚刃（往復式）・約14,000ストローク/分",
+      "メーカーの区分は「とても濃いヒゲ」向け",
+      "5段階の充電残量表示・スイッチロック",
+      "お風呂で剃れる・USB Type-Cで充電（アダプターは別売）",
+      "本体約215g・満充電で約14日（1日3分）"
+    ],
+    "img": "https://tshop.r10s.jp/a-price/cabinet/pics/777/4549980852385.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4549980852385%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4549980852385%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-L650U&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-L650U.html"
+  },
+  {
+    "cat": "shaver",
+    "maker": "ブラウン",
+    "model": "9657cc",
+    "name": "電気シェーバー シリーズ9 Pro+（洗浄器つき）",
+    "price": 43780,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 2.6,
+      "power": 2.6,
+      "care": 3,
+      "eco": 1,
+      "compact": 0.9,
+      "multi": 3
+    },
+    "point": "ブラウンの最上位。アルコール洗浄器で手入れを任せられる",
+    "features": [
+      "5+1カットシステム（往復式）・長いヒゲ用のトリマー内蔵",
+      "置くだけで洗浄・乾燥・充電する5in1アルコール洗浄器つき",
+      "満充電で最大60分・60分で充電・5分で1回分",
+      "お風呂で剃れる",
+      "本体約207g・ケースと洗浄液つき"
+    ],
+    "img": "https://tshop.r10s.jp/jism/cabinet/0018/4987176269775.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4987176269775-23-8314-n%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4987176269775-23-8314-n%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%209657cc&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.braun.jp/ja-jp/male-grooming/shavers-for-men/series-9/series-9-pro-plus-9657cc"
+  },
+  {
+    "cat": "shaver",
+    "maker": "フィリップス",
+    "model": "X5012/05",
+    "name": "電気シェーバー 5000Xシリーズ",
+    "price": 13586,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 1.8,
+      "care": 2,
+      "eco": 3,
+      "compact": 1.9,
+      "multi": 1
+    },
+    "point": "円を描くように剃る回転式。替刃は約2年に1回",
+    "features": [
+      "27枚刃の回転式・360°動くヘッド",
+      "満充電で約50分・約1時間で充電",
+      "お風呂で剃れる・丸洗いできる",
+      "替刃の交換は約2年に1回・オイル差し不要",
+      "本体約161g・USBで充電（アダプターは別売）"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000000792/8720689012317_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689012317%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689012317%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20X5012/05&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.philips.co.jp/c-p/X5012_05/shaver-5000x-series-wet-dry-electric-shaver"
+  },
+  {
+    "cat": "shaver",
+    "maker": "フィリップス",
+    "model": "XP9204/30",
+    "name": "電気シェーバー i9000 プレステージ（洗浄器つき）",
+    "price": 44800,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 2.6,
+      "power": 2.8,
+      "care": 3,
+      "eco": 1,
+      "compact": 0.8,
+      "multi": 3
+    },
+    "point": "回転式の上位機。洗浄ポッドと充電スタンドがそろう",
+    "features": [
+      "72枚刃の回転式・360°動くヘッド",
+      "置いて洗う「クイッククリーンポッド」つき",
+      "満充電で約60分・約1時間で充電",
+      "押しつけすぎを光で知らせる・お風呂で剃れる",
+      "本体約226g・充電スタンドとケースつき（アダプターは別売）"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001454/8720689030823_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689030823%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689030823%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20XP9204/30&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.philips.co.jp/c-p/XP9204_30/i9000-prestige-wet-dry-electric-shaver-with-skiniq"
+  },
+  {
+    "cat": "shaver",
+    "maker": "フィリップス",
+    "model": "X3052/00",
+    "name": "電気シェーバー 3000Xシリーズ",
+    "price": 6570,
+    "size": [
+      "m"
+    ],
+    "focus": {
+      "quiet": 2,
+      "power": 0.8,
+      "care": 2,
+      "eco": 3,
+      "compact": 1.6,
+      "multi": 1
+    },
+    "point": "6千円台の回転式。替刃は約2年に1回",
+    "features": [
+      "27枚刃の回転式",
+      "満充電で約50分・約1時間で充電・5分で約1回分",
+      "お風呂で剃れる・丸洗いできる",
+      "長いヒゲ用のトリマー内蔵",
+      "本体約186g・USBで充電（アダプターは別売）"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000000954/8720689024570_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689024570%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689024570%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20X3052/00&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.philips.co.jp/c-p/X3052_00/shaver-3000x-series-wet-dry-electric-shaver"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-RT1AU",
+    "name": "電気シェーバー エントリー 3枚刃",
+    "price": 4642,
+    "size": [
+      "m",
+      "l"
+    ],
+    "focus": {
+      "quiet": 0.8,
+      "power": 1,
+      "care": 2,
+      "eco": 3,
+      "compact": 1.9,
+      "multi": 1
+    },
+    "point": "4千円台でお風呂でも使える3枚刃",
+    "features": [
+      "3枚刃（往復式）",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "満充電で約7日（1日3分）・充電は8時間",
+      "USBで充電（アダプターは別売）",
+      "本体約160g"
+    ],
+    "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000014/4549980676325_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4549980676325%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4549980676325%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-RT1AU&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-RT1AU.html"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-P330U",
+    "name": "電気シェーバー ラムダッシュ パームイン LITE",
+    "price": 19600,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.7,
+      "power": 1.8,
+      "care": 2,
+      "eco": 2,
+      "compact": 2.7,
+      "multi": 2
+    },
+    "point": "手のひらに収まる約130g。1万円台のパームイン",
+    "features": [
+      "高さ約6cm・約130gで、手のひらに収まる",
+      "3枚刃（往復式）・約13,000ストローク/分",
+      "満充電で約14日（1日3分）・約2時間充電",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "ケースつき・USB Type-Cで充電（アダプターは別売）"
+    ],
+    "img": "https://tshop.r10s.jp/a-price/cabinet/orj/53/0-4549980885529.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4549980885529%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4549980885529%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-P330U&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-P330U.html"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-P530U",
+    "name": "電気シェーバー ラムダッシュ パームイン 5枚刃",
+    "price": 33968,
+    "size": [
+      "s",
+      "l"
+    ],
+    "focus": {
+      "quiet": 1.7,
+      "power": 2.8,
+      "care": 2,
+      "eco": 1,
+      "compact": 2.7,
+      "multi": 2
+    },
+    "point": "約135gに5枚刃を載せたパームイン。2026年9月発売",
+    "features": [
+      "高さ約5.7cm・約135gで、手のひらに収まる",
+      "5枚刃（往復式）・約14,000ストローク/分",
+      "満充電で約14日（1日3分）・約2時間充電",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "ケースつき・USB Type-Cで充電（アダプターは別売）"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001848/4550719178447_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719178447%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4550719178447%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-P530U&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-P530U.html"
+  },
+  {
+    "cat": "shaver",
+    "maker": "ブラウン",
+    "model": "M-1012",
+    "name": "モバイルシェーバー Braun mini",
+    "price": 6129,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 1.6,
+      "power": 0.9,
+      "care": 2,
+      "eco": 2,
+      "compact": 2.6,
+      "multi": 1
+    },
+    "point": "2台目向けの小型機。5分の充電で1回使える",
+    "features": [
+      "2枚刃（往復式）・約11cm×6cm×2.7cm",
+      "満充電で約40分・5分の充電で1回分",
+      "お風呂で剃れる・丸ごと水洗いできる",
+      "本体約150g・刃を守るキャップつき"
+    ],
+    "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001674/4987176357151_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176357151%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176357151%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20M-1012&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.braun.jp/ja-jp/male-grooming/shavers-for-men-old/mini-shaver/mini-shaver-m-1012"
+  },
+  {
+    "cat": "shaver",
+    "maker": "パナソニック",
+    "model": "ES-RS10",
+    "name": "カードサイズ 乾電池式シェーバー",
+    "price": 1680,
+    "size": [
+      "s"
+    ],
+    "focus": {
+      "quiet": 3,
+      "power": 0.6,
+      "care": 1,
+      "eco": 3,
+      "compact": 3,
+      "multi": 1
+    },
+    "point": "乾電池で動く約75g。旅行や防災の備えに",
+    "features": [
+      "乾電池式で約30日（1日3分・アルカリ乾電池）",
+      "厚さ約2.3cm・約75g（電池を除く）",
+      "1枚刃・ポーチつき",
+      "水洗いはできない・お風呂では使えない"
+    ],
+    "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000004/4547441959857_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4547441959857%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4547441959857%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20ES-RS10&tag=tanosiikitaic-22",
+    "officialUrl": "https://panasonic.jp/shaver/products/ES-RS10.html"
   }
 ];
