@@ -345,7 +345,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "EE-DG35",
     "name": "スチーム式加湿器 3.0L",
-    "price": 18700,
+    "price": 18000,
     "size": [
       "s"
     ],
@@ -527,7 +527,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "KC-U50",
     "name": "加湿空気清浄機 プラズマクラスター",
-    "price": 25778,
+    "price": 25560,
     "size": [
       "s",
       "m"
@@ -542,7 +542,7 @@ const PRODUCTS = [
     },
     "rank": 1,
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/12627487/4550556176194_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4550556176194%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkichiweb%2F4550556176194%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisiadenki%2F4550556176194%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisiadenki%2F4550556176194%2F",
     "point": "迷ったらこれ、加湿もできる国民的定番機",
     "features": [
       "空気清浄＋加湿の1台2役",
@@ -3038,7 +3038,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "EE-RV35",
     "name": "スチーム式加湿器 ベーシック 2.2L",
-    "price": 14980,
+    "price": 14197,
     "size": [
       "s"
     ],
@@ -3051,7 +3051,7 @@ const PRODUCTS = [
       "multi": 1
     },
     "img": "https://tshop.r10s.jp/jetprice/cabinet/cz8/6242ba.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974305232557%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974305232557%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjhb-trade%2F4974305232557%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fjhb-trade%2F4974305232557%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HGFBYKPN?tag=tanosiikitaic-22",
     "point": "象印スチーム式の入門ベーシック機。1万円台半ばで買える",
     "features": [
@@ -4198,7 +4198,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "DB-U12T",
     "name": "電気しき毛布 シングルSサイズ",
-    "price": 7327,
+    "price": 7184,
     "spot": true,
     "size": [
       "s"

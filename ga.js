@@ -33,7 +33,8 @@ if (GA_ID) {
     const item = a.closest(".item");
     if (item) {
       const mk = item.querySelector(".mk");
-      if (mk) return clean(mk.textContent);
+      // 記事の冒頭に置いた小さいカード（class="item extra"）は、下のカードと分けて数える（2026-12-26）。
+      if (mk) return clean((item.classList.contains("extra") ? "冒頭 " : "") + mk.textContent);
     }
     // 選び方・電気代ガイドの商品カード（.product 内の .maker / .name）
     const product = a.closest(".product");

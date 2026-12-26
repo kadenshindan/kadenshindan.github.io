@@ -42,6 +42,10 @@ main td [style*="0.8em"] { font-size:.75rem !important; }
 main small, main a small {  font-size:.78rem; }
 footer a { display:inline-block; padding:6px 0; }
 
+/* --- よくある質問：各ページに指定が無いときだけ効く --- */
+:where(.faq dt) { font-weight:bold; margin-top:16px; }
+:where(.faq dd) { margin-top:4px; }
+
 /* --- 商品カード --- */
 .item .rk:not([style]) { color:var(--on-gold); }
 .btns .am, a.amazon, .cta.amazon, .buy.amazon, .rank-ctas .am { background:#f3a52c; color:#2b1b00; }
@@ -93,3 +97,23 @@ table + p:not([style*="margin"]), .spec-table-wrap + p:not([style*="margin"]) { 
   .opts.grid2 .opt .sub { font-size:.78rem !important; }
   header p { font-size:.86rem; }
 }
+
+/* --- 記事の冒頭に置く「迷ったらこれ」の小さいカード（2026-12-26） --- */
+.first-pick { margin:0 0 24px; }
+.container > section.first-pick { font-size:1rem !important; }
+.first-pick h2 { margin:18px 0 12px; }
+.first-pick h3 { margin:22px 0 10px; font-size:1.05rem; }
+.first-pick .item.extra { display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:14px; align-content:start; padding:14px; margin-bottom:12px; }
+.item.extra > .fp-tag { grid-column:1/-1; justify-self:start; background:var(--main); color:#fff; font-size:.82rem; font-weight:bold; line-height:1.5; padding:3px 12px; border-radius:6px; margin-bottom:10px; }
+.item.extra > img, .item.extra > div[role="img"] { grid-column:1; grid-row:2 / span 4; width:104px; height:104px; min-height:0 !important; margin:0; }
+.item.extra > .mk, .item.extra > .nm, .item.extra > .pr, .item.extra > .pt { grid-column:2; }
+.item.extra > .mk { font-size:.8rem; line-height:1.5; }
+.item.extra > .nm { font-size:.98rem; line-height:1.5; margin:0 0 2px; font-weight:bold; }
+.item.extra > .pr { font-size:1rem; line-height:1.6; color:var(--accent); font-weight:bold; }
+.item.extra > .pt { font-size:.88rem; line-height:1.65; margin:4px 0 0; color:var(--text); background:none; padding:0; border:0; }
+.item.extra > .btns { grid-column:1/-1; margin-top:12px; }
+.container > section.first-pick > p { font-size:.9rem; line-height:1.7; margin:0 0 10px; color:var(--text); }
+.first-pick > .fp-no { background:#fff7f0; border-left:4px solid var(--accent); border-radius:0 10px 10px 0; padding:10px 14px; }
+.first-pick > .fp-koe { background:#f0faf8; border-left:4px solid var(--main); border-radius:0 10px 10px 0; padding:10px 14px; }
+.first-pick > .fp-links a { display:block; padding:7px 0; color:var(--main-dark); font-weight:bold; }
+/* 冒頭ここまで */
