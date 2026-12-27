@@ -214,7 +214,7 @@ const PRODUCTS = [
       "消費電力最小1.5Wの省エネ性",
       "デザイン性が高くインテリアに映える"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0BTSDKZF5?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%83%80%20%E6%89%87%E9%A2%A8%E6%A9%9F%20EGF-1800&tag=tanosiikitaic-22",
     "officialUrl": "https://www.balmuda.com/jp/greenfan/spec"
   },
   {
@@ -274,7 +274,7 @@ const PRODUCTS = [
       "1〜8時間の入・切タイマー",
       "最大消費電力18W"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0GLF1G26L?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E5%B1%B1%E5%96%84%20%E6%89%87%E9%A2%A8%E6%A9%9F%20YLX-AJD30E&tag=tanosiikitaic-22",
     "officialUrl": "https://book.yamazen.co.jp/product/detail/I00005376"
   },
   {
@@ -681,7 +681,7 @@ const PRODUCTS = [
     "maker": "日立",
     "model": "PV-BL3P",
     "name": "ラクかるスティック",
-    "price": 39340,
+    "price": 32280,
     "size": [
       "s",
       "m"
@@ -696,7 +696,7 @@ const PRODUCTS = [
     },
     "rank": 1,
     "img": "https://tshop.r10s.jp/ec-current/cabinet/9174/4549873218595.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4549873218595%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4549873218595%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmagoden%2Fpvbl3pc%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmagoden%2Fpvbl3pc%2F",
     "point": "スティック時1.1kg（本体のみ0.8kg）の軽さで毎日の掃除が苦にならない",
     "features": [
       "スティック時1.1kg・ハンディ時0.8kg",
@@ -1126,7 +1126,7 @@ const PRODUCTS = [
       "1.2Lでファミリーにも十分",
       "消費電力1,250W"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0DC6Z38NP?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E9%9B%BB%E6%B0%97%E3%82%B1%E3%83%88%E3%83%AB%20%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%20%E3%83%AD%E3%83%83%E3%82%AF%201.2L&tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/kettle/products/justine-lock-7211419308/"
   },
   {
@@ -1725,7 +1725,7 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 2
     },
-    "rank": 2,
+    "rank": 3,
     "point": "上からも注げる「どっちも給水」。ハイブリッド式で電気代も控えめ",
     "features": [
       "加湿量 強550mL/h／静音200mL/h・タンク約4.0L",
@@ -1808,7 +1808,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "CV-UH160",
     "name": "ハイブリッド式除湿機 プラズマクラスター",
-    "price": 65617,
+    "price": 64800,
     "size": [
       "m",
       "l"
@@ -1829,7 +1829,7 @@ const PRODUCTS = [
       "移動しやすいキャスター付き"
     ],
     "img": "https://tshop.r10s.jp/nanahachi/cabinet/kadencamera/cv-uh160-w.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-price%2Fcv-uh160-w%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiga-web%2F68242%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiga-web%2F68242%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0H5JZZKD7?tag=tanosiikitaic-22",
     "officialUrl": "https://jp.sharp/joshitsu/products/cv-uh160/"
   },
@@ -2077,7 +2077,7 @@ const PRODUCTS = [
     "maker": "アイロボット",
     "model": "Roomba Mini Slim",
     "name": "ルンバ Mini Slim（SlimCharge 充電スタンド付き）",
-    "price": 36880,
+    "price": 39800,
     "size": [
       "s",
       "m"
@@ -2099,7 +2099,7 @@ const PRODUCTS = [
       "立てて置けるSlimCharge充電スタンド（自動ゴミ収集なし）"
     ],
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_540/0885155053633_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgs-trade%2Ff115060%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fgs-trade%2Ff115060%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0885155053633%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0885155053633%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0GN2RTSP1?tag=tanosiikitaic-22",
     "officialUrl": "https://store.irobot-jp.com/item/F115060.html"
   },
@@ -2108,7 +2108,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "NX-AB10",
     "name": "炎舞炊き 圧力IH 5.5合",
-    "price": 106000,
+    "price": 107600,
     "size": [
       "m",
       "l"
@@ -2129,7 +2129,7 @@ const PRODUCTS = [
       "食感は15通りに炊き分け・保温は最長40時間"
     ],
     "img": "https://tshop.r10s.jp/asahiprocureace/cabinet/zojirushi/nx/nx-ab10-bz_top.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurprise-shop%2Fnx-ab10-bz%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurprise-shop%2Fnx-ab10-bz%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiga-web%2F67844%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiga-web%2F67844%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0H1VZDQ7G?tag=tanosiikitaic-22",
     "officialUrl": "https://www.zojirushi.co.jp/syohin/rice/ricecooker/nx-ab/"
   },
@@ -2480,7 +2480,6 @@ const PRODUCTS = [
       "compact": 1,
       "multi": 3
     },
-    "rank": 3,
     "point": "大容量×静音×お手入れ簡単の最上位",
     "features": [
       "広いリビング向けの大加湿量",
@@ -2610,7 +2609,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/select-rainbow/cabinet/12791086/12971895/0622356295550_.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fwv516j%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fwv516j%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0DG1X8TGB?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A3%E3%83%BC%E3%82%AF%20%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC%20WV516J&tag=tanosiikitaic-22",
     "officialUrl": "https://www.sharkninja.jp/products/wv516j"
   },
   {
@@ -3092,7 +3091,7 @@ const PRODUCTS = [
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/998/0-4573637000485.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4573637000485%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpremoa%2F4573637000485%2F",
     "officialUrl": "https://www.mitsubishielectric.co.jp/home/jyoshitsuki/product/mj-m120zx/",
-    "amazon": "https://www.amazon.co.jp/dp/B0HCMD5HLL?tag=tanosiikitaic-22"
+    "amazon": "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%8F%B1%E9%9B%BB%E6%A9%9F%20%E9%99%A4%E6%B9%BF%E6%A9%9F%20MJ-M120ZX&tag=tanosiikitaic-22"
   },
   {
     "cat": "dehumidifier",
@@ -3385,7 +3384,7 @@ const PRODUCTS = [
       "メーカー保証1年"
     ],
     "img": "https://tshop.r10s.jp/holistic-cures/cabinet/mg/0000mg_0001.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pcfreak%2Fhcd-g07cb%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pcfreak%2Fhcd-g07cb%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-zoa%2Fitm0015863791%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-zoa%2Fitm0015863791%2F",
     "officialUrl": "https://item.rakuten.co.jp/holistic-cures/mhp-dryer0/",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%83%98%E3%82%A2%E3%83%97%E3%83%AD%20%E3%83%89%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC&tag=tanosiikitaic-22"
   },
@@ -3520,6 +3519,7 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 1
     },
+    "rank": 2,
     "point": "上から注ぐだけ、6千円以下の手軽さ",
     "features": [
       "上から注ぐだけの上給水・タンク約4.0L",
@@ -3559,7 +3559,7 @@ const PRODUCTS = [
       "外形寸法 37.5×37.5×19cm・約4.5kg"
     ],
     "img": "https://tshop.r10s.jp/jetprice/cabinet/cz8/6117ba.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapplied2%2F4951272036241%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fapplied2%2F4951272036241%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flife-ma%2Fhd-c500h-h%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Flife-ma%2Fhd-c500h-h%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0FH9XNYMQ?tag=tanosiikitaic-22",
     "officialUrl": "https://www.dainichi-net.co.jp/products/humidifier/lineup/c2025/"
   },
@@ -3591,7 +3591,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/ecjoy/cabinet/image1439/22249226.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasanios%2Fpanasonic-fe-kf07d-w%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasanios%2Fpanasonic-fe-kf07d-w%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B08R1X3PFP?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E5%8A%A0%E6%B9%BF%E5%99%A8%20FE-KF07D&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/kashitsu/products/FE-KF07D.html"
   },
   {
@@ -3651,7 +3651,7 @@ const PRODUCTS = [
     "img": "https://tshop.r10s.jp/winkstore/cabinet/269000/268918.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fec-ar11-b%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fec-ar11-b%2F",
     "officialUrl": "https://jp.sharp/souji/products/ecar11/spec/",
-    "amazon": "https://www.amazon.co.jp/dp/B0HM2KMRL2?tag=tanosiikitaic-22"
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%97%20%E6%8E%83%E9%99%A4%E6%A9%9F%20EC-AR11&tag=tanosiikitaic-22"
   },
   {
     "cat": "robot",
@@ -3853,7 +3853,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_167/4549980052068_ll.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3461890012%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F3461890012%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B07BMR45R8?tag=tanosiikitaic-22"
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E9%9B%BB%E5%8B%95%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7%20%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%89%E3%83%AB%E3%83%84&tag=tanosiikitaic-22"
   },
   {
     "cat": "robot",
@@ -3882,7 +3882,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/arc-market-kaden/cabinet/10911043/4571411226663.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4571411226663%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4571411226663%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0CPHYJRRP?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=Anker%20Eufy%20%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E6%8E%83%E9%99%A4%E6%A9%9F%20X10%20Pro%20Omni&tag=tanosiikitaic-22",
     "officialUrl": "https://www.ankerjapan.com/products/t2351"
   },
   {
@@ -4211,6 +4211,7 @@ const PRODUCTS = [
       "compact": 3,
       "multi": 1
     },
+    "rank": 2,
     "img": "https://tshop.r10s.jp/konan/cabinet/sa020/4549077646163_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonan%2F4549077646163%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonan%2F4549077646163%2F",
     "point": "1時間 約1.0円。部屋ごと暖めない省エネ暖房",
@@ -4304,7 +4305,6 @@ const PRODUCTS = [
       "compact": 0.6,
       "multi": 1
     },
-    "rank": 3,
     "img": "https://tshop.r10s.jp/delonghi/cabinet/06618479/item/0108156301/imgrc0107005791.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0108156301%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0108156301%2F",
     "point": "風が出ないから乾燥しにくい。表面温度 約80℃のやけどしにくい設計",
@@ -4336,7 +4336,7 @@ const PRODUCTS = [
       "compact": 1.8,
       "multi": 1
     },
-    "rank": 2,
+    "rank": 3,
     "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_500/4906128560937_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-rainbow%2F4906128560937%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-rainbow%2F4906128560937%2F",
     "point": "シーズヒーターの遠赤外線でからだのしんまで温かい。省エネ機能も充実",
@@ -4449,7 +4449,7 @@ const PRODUCTS = [
     "maker": "アイリスオーヤマ",
     "model": "FK-W3",
     "name": "ふとん乾燥機 カラリエ ツインノズル",
-    "price": 16280,
+    "price": 16250,
     "size": [
       "s",
       "l"
@@ -4471,7 +4471,7 @@ const PRODUCTS = [
       "最大880W・タイマー15〜180分"
     ],
     "img": "https://tshop.r10s.jp/etre/cabinet/itemimage43/1304694.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fetre%2F1304694%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fetre%2F1304694%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4967576863414%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4967576863414%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HPSMTP4Y?tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/kararie/futon/fk-w3-product/"
   },
@@ -4919,7 +4919,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/pc-bomber-shop/cabinet/mastertool91/253950008799300.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmellow%2Fpk-18s03-h%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmellow%2Fpk-18s03-h%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0G57DLW1D?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%97%20%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%20PK-18S03&tag=tanosiikitaic-22",
     "officialUrl": "https://jp.sharp/pci_fan/products/pk-18s03/"
   },
   {
@@ -5277,7 +5277,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/winkstore/cabinet/278000/277612.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530146558%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4904530146558%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0HQ1BH5KR?tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E8%8A%9D%20%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%20ER-S6C&tag=tanosiikitaic-22",
     "officialUrl": "https://www.toshiba-lifestyle.com/jp/microwaves/er-s6c"
   },
   {
@@ -5710,7 +5710,7 @@ const PRODUCTS = [
     "maker": "ブルーエア",
     "model": "Blue Max 3350i",
     "name": "Blue Max 3350i 空気清浄機",
-    "price": 22900,
+    "price": 31900,
     "size": [
       "m",
       "l"
@@ -5723,7 +5723,7 @@ const PRODUCTS = [
       "compact": 2,
       "multi": 2
     },
-    "point": "42畳まで対応。広いLDKを2万円台でカバー",
+    "point": "42畳まで対応。広いLDKを3万円台でカバー",
     "features": [
       "空気清浄 〜42畳（69m²）・8畳を約7分",
       "運転音23〜50dB・消費電力4〜30W",
@@ -5859,7 +5859,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/denkichiweb/cabinet/09822940/3121040088777_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatie%2Ft-fal-238%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatie%2Ft-fal-238%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20DT7131J0&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0BWHL691P?tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/accesssteam-easy-1830008877/"
   },
   {
@@ -5890,7 +5890,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001659/4975058409814_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4975058409814%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4975058409814%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%84%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%83%89%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20SA-4098W&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0GGYVB58K?tag=tanosiikitaic-22",
     "officialUrl": "https://store.twinbird.jp/products/sa4098"
   },
   {
@@ -5920,7 +5920,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/dejikura/cabinet/ir039/3121040097823.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdejikura%2F3121040097823%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fdejikura%2F3121040097823%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20DT8732J0&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0H4XZNL1S?tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/pureforce-1830009782/"
   },
   {
@@ -5958,7 +5958,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "NI-FS40C",
     "name": "衣類スチーマー",
-    "price": 8270,
+    "price": 8778,
     "size": [
       "s",
       "l"
@@ -5980,8 +5980,8 @@ const PRODUCTS = [
       "温度は約160℃のみ・消費電力950W"
     ],
     "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000017/4550719157350_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisiadenki%2F4550719157350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisiadenki%2F4550719157350%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20NI-FS40C&tag=tanosiikitaic-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4550719157350%2F",
+    "amazon": "https://www.amazon.co.jp/dp/B0GHMH1BC5?tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-FS40C.html"
   },
   {
@@ -6042,7 +6042,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/ddshop/cabinet/16/3121040092231.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fddshop%2F3121040092231%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fddshop%2F3121040092231%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20DT1034J0&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0DH8DG265?tag=tanosiikitaic-22",
     "officialUrl": "https://www.t-fal.co.jp/irons-steamer/garment-steamer-1way/products/accesssteam-compact-1830009223/"
   },
   {
@@ -6587,7 +6587,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001454/8720689030823_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689030823%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689030823%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20XP9204/30&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0HTJC985C?tag=tanosiikitaic-22",
     "officialUrl": "https://www.philips.co.jp/c-p/XP9204_30/i9000-prestige-wet-dry-electric-shaver-with-skiniq"
   },
   {
@@ -6739,7 +6739,7 @@ const PRODUCTS = [
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001674/4987176357151_1.jpg",
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176357151%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4987176357151%2F",
-    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%20M-1012&tag=tanosiikitaic-22",
+    "amazon": "https://www.amazon.co.jp/dp/B0CJ4T53XP?tag=tanosiikitaic-22",
     "officialUrl": "https://www.braun.jp/ja-jp/male-grooming/shavers-for-men-old/mini-shaver/mini-shaver-m-1012"
   },
   {
