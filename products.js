@@ -1163,9 +1163,9 @@ const PRODUCTS = [
   {
     "cat": "kettle",
     "maker": "ティファール",
-    "model": "アプレシア ロック KO6403J0",
+    "model": "アプレシア ロック KO6401JP",
     "name": "アプレシア ロック 0.8L",
-    "price": 4639,
+    "price": 4003,
     "size": [
       "s"
     ],
@@ -1177,8 +1177,8 @@ const PRODUCTS = [
       "compact": 2.8,
       "multi": 1
     },
-    "img": "https://tshop.r10s.jp/actonlineshop/cabinet/onesell035/acton26e04ed6fcf9_0.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton26e04ed6fcf9%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton26e04ed6fcf9%2F",
+    "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000001/3045387293147_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F3045387293147%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F3045387293147%2F",
     "point": "コンパクトで一人暮らしにちょうどいい",
     "features": [
       "0.8Lの省スペースサイズ",
@@ -1186,8 +1186,8 @@ const PRODUCTS = [
       "軽くて扱いやすい",
       "本体約770gの軽さ"
     ],
-    "amazon": "https://www.amazon.co.jp/dp/B0FNPRPD54?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.t-fal.co.jp/kettle/products/aprecia-lock-7211419990/"
+    "amazon": "https://www.amazon.co.jp/s?k=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AB%20%E3%82%A2%E3%83%97%E3%83%AC%E3%82%B7%E3%82%A2%20%E3%83%AD%E3%83%83%E3%82%AF%20KO6401JP&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.t-fal.co.jp/kettle/products/aprecia-lock-7211419314/"
   },
   {
     "cat": "kettle",
