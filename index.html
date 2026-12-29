@@ -392,6 +392,7 @@
   }
 </style>
 <link rel="stylesheet" href="/ui.css">
+<script src="/season.js"></script>
 </head>
 <body>
 
@@ -482,7 +483,7 @@
   <section style="margin-top:32px; font-size:0.82rem; color:var(--muted); line-height:1.9;">
     <div class="linknav">
       <h3>カテゴリ別おすすめ記事</h3>
-      <div class="chips">
+      <div class="chips" id="catChips">
         <a href="/osusume-circulator.html">サーキュレーター</a>
         <a href="/osusume-fan.html">扇風機</a>
         <a href="/osusume-dehumidifier.html">除湿機</a>
@@ -504,16 +505,17 @@
 
     <div class="linknav">
       <h3>人気の比較記事</h3>
-      <p class="chipgroup">冬の暖房・加湿</p>
+      <div id="pickGroups">
+      <div data-season="winter"><p class="chipgroup">冬の暖房・加湿</p>
       <div class="chips">
         <a href="/kataban-corona-coreheat.html">コロナの遠赤外線ヒーターの違い</a>
-        <a href="/hikaku-eedf35-eeru35.html">象印の加湿器 DG35とRU35の違い</a>
+        <a href="/hikaku-eedf35-eeru35.html">象印の加湿器 DG35とRV35の違い</a>
         <a href="/kashitsuki-vs-kashitsu-purifier.html">加湿器と加湿空気清浄機の違い</a>
         <a href="/hikaku-hxtk12-dsftx1201.html">加湿つきと薄型ファンヒーターの違い</a>
         <a href="/hikaku-chkc12b-dh1225r.html">コロナの壁掛けと床置きヒーターの違い</a>
         <a href="/hikaku-hdlx1025-eetb60.html">大容量加湿器 ダイニチと象印の違い</a>
-      </div>
-      <p class="chipgroup">型番・買い替えの疑問</p>
+      </div></div>
+      <div><p class="chipgroup">型番・買い替えの疑問</p>
       <div class="chips">
         <a href="/kataban-sharp-purifier.html">シャープ空気清浄機の型番の見方</a>
         <a href="/kataban-daikin-purifier.html">ダイキン空気清浄機の型番の見方</a>
@@ -521,10 +523,28 @@
         <a href="/kaeba-shaver.html">シェーバーの替刃の品番早見表</a>
         <a href="/seisan-shuryo-kokeiki.html">世代交代した家電と後継機</a>
         <a href="/hikaku-roomba-105-205.html">ルンバMiniの2機種の違い</a>
+      </div></div>
+      <div data-season="summer"><p class="chipgroup">夏の除湿・扇風機</p>
+      <div class="chips">
         <a href="/hikaku-yhvx120-p180yx.html">パナソニックと三菱の除湿機の違い</a>
+        <a href="/kataban-iris-woozoo.html">アイリスオーヤマとWOOZOOの違い</a>
+        <a href="/hikaku-woozoo-greenfan.html">WOOZOOとバルミューダのサーキュレーターの違い</a>
+        <a href="/hikaku-greenfan-3dlite.html">バルミューダとツインバードの扇風機の違い</a>
+      </div></div>
       </div>
       <a class="allink" href="/kiji.html">記事一覧をすべて見る（全85本）→</a>
     </div>
+
+    <script>
+      // 季節の順に並べ替える（順番の表は season.js。HTMLの順番を手で変えなくてよい）
+      if (typeof seasonArrange === "function") {
+        seasonArrange(document.getElementById("catChips"));
+        (function (box) {
+          var off = box.querySelector('[data-season]:not([data-season="' + SEASON.pick + '"])'), on = box.querySelector('[data-season="' + SEASON.pick + '"]');
+          box.insertBefore(on, box.firstElementChild); box.appendChild(off);
+        })(document.getElementById("pickGroups"));
+      }
+    </script>
 
     <div class="accbox">
       <h3>交換フィルター・消耗品</h3>
@@ -834,6 +854,9 @@ const CAT_Q = { title:"どの家電をお探しですか？", key:"cat", grid:tr
   { label:"衣類スチーマー", sub:"服のシワ伸ばしに。アイロンも", value:"steamer" },
   { label:"電気シェーバー", sub:"毎日のヒゲ剃り・持ち運びに", value:"shaver" },
 ]};
+
+// 1問目のカテゴリは季節の順に並べる（順番の表は season.js。無ければ上の順のまま）
+if (typeof seasonSort === "function") CAT_Q.opts = seasonSort(CAT_Q.opts, o => o.value);
 
 // ===== 状態 =====
 let step = 0;
