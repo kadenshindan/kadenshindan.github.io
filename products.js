@@ -3331,9 +3331,9 @@ const PRODUCTS = [
   {
     "cat": "kettle",
     "maker": "象印",
-    "model": "CK-DC10",
+    "model": "CK-JA10",
     "name": "電気ケトル 1.0L",
-    "price": 6358,
+    "price": 5174,
     "size": [
       "s",
       "m"
@@ -3346,17 +3346,17 @@ const PRODUCTS = [
       "compact": 2.8,
       "multi": 1
     },
-    "point": "6千円台で象印の安心安全設計",
+    "point": "蒸気を本体の外に出さない「蒸気レス」で5千円台",
     "features": [
-      "転倒湯もれ防止構造（新安全基準適合品）",
-      "本体が熱くなりにくい二重構造",
-      "1.0Lの使いやすいサイズ",
-      "6千円台の高コスパ"
+      "蒸気レス構造（室温・水温23℃、満水時）",
+      "転倒湯もれ防止構造・本体二重構造・給湯ロック",
+      "1.0L・カップ1杯約60秒／満水約4分45秒",
+      "本体約0.8kg・注ぎ口ほこりブロックつき"
     ],
-    "img": "https://tshop.r10s.jp/ksdenki/cabinet/images/n0000000039/4974305230942_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4974305230942%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fksdenki%2F4974305230942%2F",
-    "amazon": "https://www.amazon.co.jp/dp/B0FH6FR9HR?tag=tanosiikitaic-22",
-    "officialUrl": "https://www.zojirushi-direct.com/category/ELECTRIC_KETTLE/CKDC10_WA.html"
+    "img": "https://tshop.r10s.jp/edion/cabinet/goods/ll/img_630/4974305232052_1.jpg",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4974305232052%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4974305232052%2F",
+    "amazon": "https://www.amazon.co.jp/s?k=%E8%B1%A1%E5%8D%B0%20%E9%9B%BB%E6%B0%97%E3%82%B1%E3%83%88%E3%83%AB%20CK-JA10&tag=tanosiikitaic-22",
+    "officialUrl": "https://www.zojirushi.co.jp/syohin/pot_kettle/kettle/ck-ja/"
   },
   {
     "cat": "dryer",

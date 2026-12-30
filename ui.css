@@ -117,3 +117,27 @@ table + p:not([style*="margin"]), .spec-table-wrap + p:not([style*="margin"]) { 
 .first-pick > .fp-koe { background:#f0faf8; border-left:4px solid var(--main); border-radius:0 10px 10px 0; padding:10px 14px; }
 .first-pick > .fp-links a { display:block; padding:7px 0; color:var(--main-dark); font-weight:bold; }
 /* 冒頭ここまで */
+
+/* --- 比較記事の2機種（冒頭に横並び）と、結論のあとのボタン（2026-12-30） --- */
+.item.extra { background:#fff; border:1px solid var(--line); border-radius:14px; }
+.item.extra > img { object-fit:contain; background:#f2f4f3; border-radius:10px; }
+.item.extra > .btns { display:flex; gap:8px; }
+.item.extra > .btns a { flex:1; text-align:center; color:#fff; text-decoration:none; font-weight:bold; font-size:.9rem; line-height:1.9; border-radius:9px; }
+.item.extra > .btns .am { background:#f3a52c; color:#2b1b00; }
+.item.extra > .btns .rk2 { background:#bf0000; }
+.duo-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.duo .item.extra { display:flex; flex-direction:column; padding:12px 10px; margin:0; }
+.duo .item.extra > .fp-tag { align-self:stretch; text-align:center; padding:4px 6px; font-size:.78rem; text-wrap:balance; word-break:auto-phrase; min-height:3.2em; display:flex; align-items:center; justify-content:center; }
+.duo .item.extra > img, .duo .item.extra > div[role="img"] { width:100%; height:96px; }
+.duo .item.extra > .mk { margin-top:8px; color:var(--text); font-weight:bold; font-size:.84rem; line-height:1.5; }
+.duo .item.extra > .pr { font-size:.92rem; margin-top:auto; padding-top:4px; }
+.duo .item.extra > .btns { flex-direction:column; gap:8px; margin-top:8px; }
+.duo .item.extra > .btns a { flex:none; padding:11px 4px; }
+.quick-buy { margin:16px 0; }
+.container > section.quick-buy { font-size:1rem !important; }
+.quick-buy .qb-t { margin:0 0 8px; font-size:.9rem; font-weight:bold; color:var(--text); }
+.quick-buy .item.extra.mini { display:block; padding:10px 12px 12px; margin:0 0 10px; }
+.quick-buy .item.extra.mini > .mk { font-size:.88rem; font-weight:bold; color:var(--text); }
+.quick-buy .item.extra.mini > .btns { margin-top:6px; }
+@media (min-width:600px) { .duo .item.extra > .btns { flex-direction:row; } .duo .item.extra > .btns a { flex:1; } .duo .item.extra > .fp-tag { min-height:0; } .duo .item.extra > img { height:130px; } }
+/* 2機種ここまで */
