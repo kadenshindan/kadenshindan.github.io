@@ -5376,7 +5376,7 @@ const PRODUCTS = [
     "cat": "microwave",
     "maker": "パナソニック",
     "model": "NE-BS5D",
-    "name": "ビストロ スチームオーブンレンジ 26L",
+    "name": "ビストロ オーブンレンジ 26L",
     "price": 54980,
     "size": [
       "m",
