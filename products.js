@@ -951,7 +951,7 @@ const PRODUCTS = [
     "maker": "象印",
     "model": "NW-QC10",
     "name": "IH炊飯ジャー 豪熱大火力 5.5合",
-    "price": 28200,
+    "price": 29045,
     "size": [
       "m",
       "l"
@@ -966,7 +966,7 @@ const PRODUCTS = [
     },
     "rank": 1,
     "img": "https://tshop.r10s.jp/yas-online/cabinet/11334967/4974305232342.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974305232342%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974305232342%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F6614975017%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F6614975017%2F",
     "point": "人気機NW-QB10と仕様が同じ2026年9月発売の後継機",
     "features": [
       "大火力IH・黒まる厚釜（1.7mm）・内釜3年保証",
@@ -1683,7 +1683,7 @@ const PRODUCTS = [
     "maker": "アイリスオーヤマ",
     "model": "LFD-307L",
     "name": "リモコン式DCリビング扇",
-    "price": 9871,
+    "price": 7980,
     "size": [
       "s",
       "m"
@@ -1704,7 +1704,7 @@ const PRODUCTS = [
       "コスパ最優先ならこれ"
     ],
     "img": "https://tshop.r10s.jp/emedama/cabinet/4574/4967576774574_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4967576774581%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4967576774581%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F538969%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkadenrand%2F538969%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0F5PZN96T?tag=tanosiikitaic-22",
     "officialUrl": "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/tower-fan-fan/living-fan/remote-controlled-living-fan"
   },
@@ -2047,7 +2047,7 @@ const PRODUCTS = [
     "maker": "SwitchBot",
     "model": "K11+",
     "name": "ロボット掃除機 K11+",
-    "price": 38290,
+    "price": 21998,
     "size": [
       "s"
     ],
@@ -2068,7 +2068,7 @@ const PRODUCTS = [
       "ゴミ収集ドック付きで一人暮らしのワンルームに最適"
     ],
     "img": "https://tshop.r10s.jp/biccamera/cabinet/product/13219/00000014193275_a01.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F0810150544824%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F0810150544824%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F0810150544824%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-current%2F0810150544824%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0F8VWZ2J6?tag=tanosiikitaic-22",
     "officialUrl": "https://www.switchbot.jp/products/switchbot-robot-vacuum-cleaner-k11"
   },
@@ -3628,7 +3628,7 @@ const PRODUCTS = [
     "maker": "シャープ",
     "model": "EC-AR11-B",
     "name": "SHARP RACTIVE Air EC-AR11",
-    "price": 31450,
+    "price": 29800,
     "size": [
       "s",
       "m"
@@ -3649,7 +3649,7 @@ const PRODUCTS = [
       "からみにく〜いブラシで髪の毛のお手入れが簡単"
     ],
     "img": "https://tshop.r10s.jp/winkstore/cabinet/269000/268918.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fec-ar11-b%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fec-ar11-b%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvictoryslife%2F4550556174084%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fvictoryslife%2F4550556174084%2F",
     "officialUrl": "https://jp.sharp/souji/products/ecar11/spec/",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%97%20%E6%8E%83%E9%99%A4%E6%A9%9F%20EC-AR11&tag=tanosiikitaic-22"
   },
@@ -5764,7 +5764,7 @@ const PRODUCTS = [
       "コード付き（約2.5m）・消費電力950W"
     ],
     "img": "https://tshop.r10s.jp/a-price/cabinet/pics/761/4550719157329.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4550719157329%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4550719157329%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Furiurishop%2F4550719157329%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Furiurishop%2F4550719157329%2F",
     "amazon": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E8%A1%A3%E9%A1%9E%E3%82%B9%E3%83%81%E3%83%BC%E3%83%9E%E3%83%BC%20NI-FS70C&tag=tanosiikitaic-22",
     "officialUrl": "https://panasonic.jp/iron/products/NI-FS70C.html"
   },
@@ -5958,7 +5958,7 @@ const PRODUCTS = [
     "maker": "パナソニック",
     "model": "NI-FS40C",
     "name": "衣類スチーマー",
-    "price": 8778,
+    "price": 6840,
     "size": [
       "s",
       "l"
@@ -5971,7 +5971,7 @@ const PRODUCTS = [
       "compact": 2.9,
       "multi": 1
     },
-    "point": "8千円台で、スチームとプレスの両方ができる",
+    "point": "6千円台で、スチームとプレスの両方ができる",
     "features": [
       "ハンガーのままスチーム、アイロン面でプレスもできる2WAY",
       "スチーム量 平均約11g/分",
@@ -6565,7 +6565,7 @@ const PRODUCTS = [
     "maker": "フィリップス",
     "model": "XP9204/30",
     "name": "電気シェーバー i9000 プレステージ（洗浄器つき）",
-    "price": 44800,
+    "price": 43060,
     "size": [
       "m"
     ],
@@ -6586,7 +6586,7 @@ const PRODUCTS = [
       "本体約226g・充電スタンドとケースつき（アダプターは別売）"
     ],
     "img": "https://tshop.r10s.jp/r-kojima/cabinet/n0000001454/8720689030823_1.jpg",
-    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689030823%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F8720689030823%2F",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5600500c.eee1bd55.5600500d.dffe8316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000911842%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-cutestyle%2Fp000000911842%2F",
     "amazon": "https://www.amazon.co.jp/dp/B0HTJC985C?tag=tanosiikitaic-22",
     "officialUrl": "https://www.philips.co.jp/c-p/XP9204_30/i9000-prestige-wet-dry-electric-shaver-with-skiniq"
   },
